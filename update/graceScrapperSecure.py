@@ -6,17 +6,23 @@ from datetime import datetime
 from utils import claveToDepto
 
 # URLs and constants
-loginUrl = "https://serviciosweb.itam.mx/EDSUP/twbkwbis.P_WWWLogin"
-loginForm = "https://serviciosweb.itam.mx/EDSUP/twbkwbis.P_ValLogin"
+# Desde nov 2026 Grace se movio de serviciosweb.itam.mx/EDSUP/ a serviciosalumnos.itam.mx/b9prod/edsup/
+# (serviciosweb.itam.mx ya no responde). La forma de login (sid/PIN) sigue en la nueva ruta.
+baseUrl = "https://serviciosalumnos.itam.mx/b9prod/edsup/"
+loginUrl = urljoin(baseUrl, "twbkwbis.P_WWWLogin")
+loginForm = urljoin(baseUrl, "twbkwbis.P_ValLogin")
 
 # Registration > Look-up Classes to Add
-termUrl = "https://serviciosweb.itam.mx/EDSUP/bwskfcls.p_sel_crse_search"
+termUrl = urljoin(baseUrl, "bwskfcls.p_sel_crse_search")
 
 # > Look-up Classes to Add
-deptosUrl = urljoin(loginUrl, "/EDSUP/bwckgens.p_proc_term_date")
+deptosUrl = urljoin(baseUrl, "bwckgens.p_proc_term_date")
 
 #
-courseUrl = urljoin(loginUrl, "/EDSUP/bwskfcls.P_GetCrse")
+courseUrl = urljoin(baseUrl, "bwskfcls.P_GetCrse")
+
+# Timeout (conexion, lectura) para no colgar la corrida si el servidor no responde.
+TIMEOUT = (20, 120)
 
 
 class GraceScrapperSecureArea:
@@ -45,6 +51,9 @@ class GraceScrapperSecureArea:
 
         # Sesion de requests para mantener cookies
         self.session = requests.Session()
+        # Aplicar timeout por defecto a todas las peticiones de la sesion
+        _request = self.session.request
+        self.session.request = lambda *a, **kw: _request(*a, **{"timeout": TIMEOUT, **kw})
 
         # Intentamos hacer login con usuario y passwd
         if self.login(usuario, passwd):

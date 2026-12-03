@@ -72,13 +72,23 @@ if __name__ == "__main__":
     # Scrapeamos Grace entrando a Secure Area
 
     # Leer usuario y passwd de grace
-    if len(sys.argv) == 1:
+    loginData = None
+    if len(sys.argv) == 3 and sys.argv[1] and sys.argv[2]:
+        loginData = {"sid": sys.argv[1], "PIN": sys.argv[2]}
+    elif len(sys.argv) == 1 and os.path.exists(credsFile):
         with open(credsFile, "r") as f:
             loginData = json.loads(f.read())
-    elif len(sys.argv) == 3:
-        loginData = {"sid": sys.argv[1], "PIN": sys.argv[2]}
 
-    secure = GraceScrapperSecureArea(loginData["sid"], loginData["PIN"])
+    # Si el area segura falla (login, sitio caido, etc.) seguimos solo con nonSecure,
+    # que es publico y no requiere credenciales.
+    secure = None
+    if loginData:
+        try:
+            secure = GraceScrapperSecureArea(loginData["sid"], loginData["PIN"])
+        except Exception as e:
+            print(f"No se pudo usar el area segura de Grace ({e!r}). Usando solo nonSecure.")
+    else:
+        print("Sin credenciales de Grace. Usando solo nonSecure.")
 
     # Scrapeamos Grace en Servicios No Personalizados
     nonSecure = GraceScrapper()
