@@ -1,9 +1,9 @@
-let actualizado="1794078579008.7402";
+let actualizado="1796330778146.8433";
 let periodo="OTOÑO 2026 LICENCIATURA";
 let secure=false;
 let sGrace="3077";
-let dropDownUrl="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077";
-let formPostUrl="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios2";
+let dropDownUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077";
+let formPostUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios2";
 let clases={
   "ACT-11300": {
     "nombre": "ACT-11300-CALCULO ACTUARIAL I",
@@ -19780,13 +19780,13 @@ let misProfesData={
   },
   "CLAUDIA NOEMI GONZALEZ BRAMBILA": {
     "link": "https://www.misprofesores.com/profesores/Claudia-Noem\u00ed-Gonz\u00e1lez-Brambila_10719",
-    "general": 7.5556,
-    "n": 18
+    "general": 7.2632,
+    "n": 19
   },
   "JOSE FRANCISCO TUDON MALDONADO": {
     "link": "https://www.misprofesores.com/profesores/JOSE-FRANCISCO-TUDON-MALDONADO_107298",
-    "general": 6.3478,
-    "n": 23
+    "general": 6.5,
+    "n": 24
   },
   "XIMENA ARGUELLES SACRISTAN": {
     "link": "https://www.misprofesores.com/profesores/Ximena-Arguelles_150289",
@@ -19815,8 +19815,8 @@ let misProfesData={
   },
   "JULIETA MARIA SARRALDE VERA": {
     "link": "https://www.misprofesores.com/profesores/Julieta-Mar\u00eda-Sarralde-Vera_10718",
-    "general": 7.2273,
-    "n": 66
+    "general": 7.1642,
+    "n": 67
   },
   "JULIETA IRMA GUIZA PEREZ": {
     "link": "https://www.misprofesores.com/profesores/Julieta-Irma-Guiza-P\u00e9rez_10729",
@@ -19959,9 +19959,9 @@ let misProfesData={
     "n": 29
   },
   "FELIPE LOPEZ GAMINO": {
-    "link": "https://www.misprofesores.com/profesores/Felipe-L\u00f3pez-Gamino_10845",
-    "general": 0.0,
-    "n": 0
+    "link": "https://www.misprofesores.com/profesores/Felipe-L\u00f3pez-Gamino_16211",
+    "general": 6.4318,
+    "n": 44
   },
   "JOSE ALBERTO DOMINGO INCERA DIEGUEZ": {
     "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Alberto-Domingo-Incera-Dieguez_10871",
@@ -20074,9 +20074,9 @@ let misProfesData={
     "n": 32
   },
   "MA. EUGENIA VILLA ESCOBOSA": {
-    "link": "https://www.misprofesores.com/profesores/Maria-Eugenia-Villa-Escobosa_168089",
-    "general": 0.0,
-    "n": 0
+    "link": "https://www.misprofesores.com/profesores/Maria-Eugenia-Villa-Escobosa_19630",
+    "general": 8.7455,
+    "n": 55
   },
   "MARCELA GONZALEZ MARTINEZ": {
     "link": "https://www.misprofesores.com/profesores/MARCELA-GONZALEZ-MARTINEZ_102814",
@@ -20190,13 +20190,13 @@ let misProfesData={
   },
   "ERIC MAGAR MEURS": {
     "link": "https://www.misprofesores.com/profesores/Eric-Magar-Meurs_10805",
-    "general": 8.1481,
-    "n": 27
+    "general": 8.1429,
+    "n": 28
   },
   "JESUS ALEJANDRO MORENO ALVAREZ": {
     "link": "https://www.misprofesores.com/profesores/Jes\u00fas-Alejandro-Moreno-Alvarez_10800",
-    "general": 9.0,
-    "n": 20
+    "general": 9.0476,
+    "n": 21
   },
   "DENISE EUGENIA DRESSER GUERRA": {
     "link": "https://www.misprofesores.com/profesores/Denise-Dresser-Guerra_10801",
@@ -20240,8 +20240,8 @@ let misProfesData={
   },
   "LUIS ENRIQUE PEREDA TREJO": {
     "link": "https://www.misprofesores.com/profesores/Luis-Enrique-Pereda-Trejo_131154",
-    "general": 8.3333,
-    "n": 3
+    "general": 6.75,
+    "n": 4
   },
   "MARIANA AGUILAR AGUILAR": {
     "link": "https://www.misprofesores.com/profesores/Mariana-Aguilar-Aguilar_194993",
@@ -20461,7 +20461,7 @@ let misProfesData={
   "JAVIER LAYNEZ POTISEK": {
     "link": "https://www.misprofesores.com/profesores/Javier-Laynez-Potisek_191534",
     "general": 10.0,
-    "n": 2
+    "n": 3
   },
   "ROSA MARIA ROJAS VERTIZ CONTRERAS": {
     "link": "https://www.misprofesores.com/profesores/Rosa-Mar\u00eda-Rojas-V\u00e9rtiz_84442",
@@ -20775,8 +20775,8 @@ let misProfesData={
   },
   "GERARDO FERNANDEZ FERNANDEZ": {
     "link": "https://www.misprofesores.com/profesores/Gerardo-Fernandez-Fernandez_79716",
-    "general": 6.4483,
-    "n": 58
+    "general": 6.3898,
+    "n": 59
   },
   "ANTONIO LOPEZ VEGA": {
     "link": "https://www.misprofesores.com/profesores/Antonio-L\u00f3pez-Vega_186030",
@@ -20865,8 +20865,8 @@ let misProfesData={
   },
   "WEIFENG JIN": {
     "link": "https://www.misprofesores.com/profesores/Weifeng-Jin_190580",
-    "general": 9.75,
-    "n": 4
+    "general": 9.8,
+    "n": 5
   },
   "LILIANA DE LA TORRE DESENTIS": {
     "link": "https://www.misprofesores.com/profesores/Liliana-De-la-Torre-Desentis_70279",
@@ -20950,8 +20950,8 @@ let misProfesData={
   },
   "JORGE FRANCISCO DE LA VEGA GONGORA": {
     "link": "https://www.misprofesores.com/profesores/Jorge-De-la-Vega-Gongora_100220",
-    "general": 8.0,
-    "n": 6
+    "general": 8.2857,
+    "n": 7
   },
   "JOSE EZEQUIEL SOTO SANCHEZ": {
     "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Ezequiel-Soto-S\u00e1nchez_152631",
@@ -21034,9 +21034,9 @@ let misProfesData={
     "n": 34
   },
   "ANA TAMARIT AMIEVA": {
-    "link": "https://www.misprofesores.com/profesores/Ana-Tamarit-Amieva_140981",
-    "general": 6.8571,
-    "n": 7
+    "link": "https://www.misprofesores.com/profesores/Ana-Tamarin-Amieva_140980",
+    "general": 0.0,
+    "n": 0
   },
   "SAMARI PAULINA GARCIA Y COLOME GONGORA": {
     "link": "https://www.misprofesores.com/profesores/SAMARI-PAULINA-GARCIA-Y-COLOME-GONGORA_190329",
@@ -21045,8 +21045,8 @@ let misProfesData={
   },
   "PAULINA MORALES LOPEZ SANTIBA\u00d1EZ": {
     "link": "https://www.misprofesores.com/profesores/PAULINA-MORALES-LOPEZ-SANTIBA\u00d1EZ_99563",
-    "general": 8.0,
-    "n": 10
+    "general": 7.6364,
+    "n": 11
   },
   "SANDRA LORENA VILLALOBOS OROZCO": {
     "link": "https://www.misprofesores.com/profesores/Sandra-Lorena-Villalobos_104333",
@@ -21175,8 +21175,8 @@ let misProfesData={
   },
   "MAIRA MADRIZ MENDOZA": {
     "link": "https://www.misprofesores.com/profesores/Maira-Madriz-Mendoza_67451",
-    "general": 7.1887,
-    "n": 53
+    "general": 7.2407,
+    "n": 54
   },
   "CESAR LUIS GARCIA GARCIA": {
     "link": "https://www.misprofesores.com/profesores/C\u00e9sar-Luis-Garc\u00eda-Garc\u00eda_10701",
@@ -21265,8 +21265,8 @@ let misProfesData={
   },
   "EDITH MIREYA VARGAS GARCIA": {
     "link": "https://www.misprofesores.com/profesores/Edith-Mireya-Vargas-Garc\u00eda_94164",
-    "general": 6.6538,
-    "n": 26
+    "general": 6.7037,
+    "n": 27
   },
   "SERGIO IVAN ARROYO GILES": {
     "link": "https://www.misprofesores.com/profesores/Sergio-Ivan-Arroyo-Giles_189130",
