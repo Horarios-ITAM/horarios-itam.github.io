@@ -38,8 +38,10 @@ class GraceScrapper:
         abiertos: bool [Opcional].
             Si se scrappean "Grupos que continúan abiertos".
         """
-        # URL de serviciosweb/Grace
-        baseURL = "https://servicios.itam.mx/"
+        # URL de la pagina de inicio de Grace (Banner).
+        # Desde nov 2026 (tras el ciberataque) servicios.itam.mx es solo un portal de links
+        # y Grace se movio de itaca2.itam.mx:8443 / serviciosweb.itam.mx a serviciosalumnos.itam.mx.
+        baseURL = "https://serviciosalumnos.itam.mx/b9prod/edsup/twbkwbis.P_GenMenu?name=homepage"
         self.abiertos = abiertos
         self.verbose = verbose
 
@@ -87,7 +89,7 @@ class GraceScrapper:
         # Si no se encontro por texto, intenta por 'ServNoPers' en link
         if urlServiciosNoPersonalizados is None:
             for link in soup.find_all("a"):
-                if "ServNoPers" in link.attrs["href"]:
+                if "ServNoPers" in link.attrs.get("href", ""):
                     urlServiciosNoPersonalizados = urljoin(baseURL, link.attrs["href"])
                     break
 
@@ -256,7 +258,9 @@ class GraceScrapper:
         Devuelve un diccionario con la información de la clase.
         """
         response = requests.post(
-            url=self.formURL, data={"s": self.clavePeriodo, "txt_materia": txt_materia}
+            url=self.formURL,
+            data={"s": self.clavePeriodo, "txt_materia": txt_materia},
+            timeout=utils.TIMEOUT,
         )
         return self._getClaseInfo(response.text)
 
@@ -269,13 +273,7 @@ class GraceScrapper:
         self._print("Scrappeando clases ...")
         clases = []
         for nombre in self.listaClases:
-            info = self._getClaseInfo(
-                requests.post(
-                    url=self.formURL,
-                    data={"s": self.clavePeriodo, "txt_materia": nombre},
-                ).text
-            )
-            clases.append(info)
+            clases.append(self.scrap_clase(nombre))
 
         # Formatea clases
         self.clases = self._formateaClases(clases)
@@ -297,8 +295,8 @@ class GraceScrapper:
 
 if __name__ == "__main__":
     g = GraceScrapper(
-        # dropDownURL="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios1?s=2595",
-        # formURL="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios2",
+        # dropDownURL="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077",
+        # formURL="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios2",
         # s = "2595",
         abiertos=True,
         verbose=True,

@@ -1,4 +1,3 @@
-import urllib.request
 import json
 import os
 import re
@@ -34,18 +33,20 @@ def normalize_text(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Timeout (conexion, lectura) en segundos para todas las peticiones a sitios del ITAM.
+# Sin timeout una corrida puede quedarse colgada horas si el servidor no responde.
+TIMEOUT = (20, 120)
+
+
 def getHTML(url):
     """
     Regresa el contenido HTML del url.
+    Usamos requests (no urllib): Cloudflare, que ahora esta frente a los
+    sitios del ITAM, responde 403 al User-Agent por defecto de urllib.
     """
-    try:
-        with urllib.request.urlopen(url) as u:
-            html = u.read().decode("utf-8", "ignore")
-    except:
-        response = requests.get(url, verify=False)
-        html = response.content.decode("utf-8", "ignore")
-
-    return html
+    response = requests.get(url, timeout=TIMEOUT)
+    response.raise_for_status()
+    return response.content.decode("utf-8", "ignore")
 
 
 def dic2js(d):
@@ -70,7 +71,7 @@ def descargaArchivo(path, url):
     """
     dir = os.path.dirname(path)
     os.makedirs(dir, exist_ok=True)
-    response = requests.get(url)
+    response = requests.get(url, timeout=TIMEOUT)
     if response.status_code != 200:
         raise Exception(f"Not found @ {url}")
     else:

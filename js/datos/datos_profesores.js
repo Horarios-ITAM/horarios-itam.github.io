@@ -1,9 +1,9 @@
-let actualizado="1794078579014.6287";
+let actualizado="1796340331814.992";
 let periodo="OTOÑO 2026 LICENCIATURA";
 let secure=false;
 let sGrace="3077";
-let dropDownUrl="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077";
-let formPostUrl="https://itaca2.itam.mx:8443/b9prod/edsup/BWZKSENP.P_Horarios2";
+let dropDownUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077";
+let formPostUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios2";
 let profesores={
   "SERGIO GARCIA ALQUICIRA": {
     "link": "https://www.misprofesores.com/profesores/Sergio-Garcia-Alquicira_37538",
@@ -1251,8 +1251,8 @@ let profesores={
   },
   "CLAUDIA NOEMI GONZALEZ BRAMBILA": {
     "link": "https://www.misprofesores.com/profesores/Claudia-Noem\u00ed-Gonz\u00e1lez-Brambila_10719",
-    "general": 7.5556,
-    "n": 18,
+    "general": 7.2632,
+    "n": 19,
     "grupos": {
       "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
         {
@@ -1365,8 +1365,8 @@ let profesores={
   },
   "JOSE FRANCISCO TUDON MALDONADO": {
     "link": "https://www.misprofesores.com/profesores/JOSE-FRANCISCO-TUDON-MALDONADO_107298",
-    "general": 6.3478,
-    "n": 23,
+    "general": 6.5,
+    "n": 24,
     "grupos": {
       "ADM-12302-TOPICOS DE NEGOCIOS II": [
         {
@@ -1776,8 +1776,8 @@ let profesores={
   },
   "JULIETA MARIA SARRALDE VERA": {
     "link": "https://www.misprofesores.com/profesores/Julieta-Mar\u00eda-Sarralde-Vera_10718",
-    "general": 7.2273,
-    "n": 66,
+    "general": 7.1642,
+    "n": 67,
     "grupos": {
       "ADM-15501-FINANZAS, I": [
         {
@@ -6338,8 +6338,8 @@ let profesores={
   },
   "ERIC MAGAR MEURS": {
     "link": "https://www.misprofesores.com/profesores/Eric-Magar-Meurs_10805",
-    "general": 8.1481,
-    "n": 27,
+    "general": 8.1429,
+    "n": 28,
     "grupos": {
       "CSO-10001-INTRO. A LA CIENCIA POLITICA": [
         {
@@ -6396,8 +6396,8 @@ let profesores={
   },
   "JESUS ALEJANDRO MORENO ALVAREZ": {
     "link": "https://www.misprofesores.com/profesores/Jes\u00fas-Alejandro-Moreno-Alvarez_10800",
-    "general": 9.0,
-    "n": 20,
+    "general": 9.0476,
+    "n": 21,
     "grupos": {
       "CSO-10100-ESTADO Y SOCIEDAD I": [
         {
@@ -7204,8 +7204,8 @@ let profesores={
   },
   "LUIS ENRIQUE PEREDA TREJO": {
     "link": "https://www.misprofesores.com/profesores/Luis-Enrique-Pereda-Trejo_131154",
-    "general": 8.3333,
-    "n": 3,
+    "general": 6.75,
+    "n": 4,
     "grupos": {
       "DER-10003-INST. DE DERECHO PUB. MEX.,I": [
         {
@@ -9633,7 +9633,7 @@ let profesores={
   "JAVIER LAYNEZ POTISEK": {
     "link": "https://www.misprofesores.com/profesores/Javier-Laynez-Potisek_191534",
     "general": 10.0,
-    "n": 2,
+    "n": 3,
     "grupos": {
       "DER-15704-PROCEDIM. CONSTITUCIONALES": [
         {
@@ -13325,8 +13325,8 @@ let profesores={
   },
   "GERARDO FERNANDEZ FERNANDEZ": {
     "link": "https://www.misprofesores.com/profesores/Gerardo-Fernandez-Fernandez_79716",
-    "general": 6.4483,
-    "n": 58,
+    "general": 6.3898,
+    "n": 59,
     "grupos": {
       "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
         {
@@ -14278,8 +14278,8 @@ let profesores={
   },
   "WEIFENG JIN": {
     "link": "https://www.misprofesores.com/profesores/Weifeng-Jin_190580",
-    "general": 9.75,
-    "n": 4,
+    "general": 9.8,
+    "n": 5,
     "grupos": {
       "EST-10101-ESTADISTICA.,I": [
         {
@@ -15263,8 +15263,8 @@ let profesores={
   },
   "JORGE FRANCISCO DE LA VEGA GONGORA": {
     "link": "https://www.misprofesores.com/profesores/Jorge-De-la-Vega-Gongora_100220",
-    "general": 8.0,
-    "n": 6,
+    "general": 8.2857,
+    "n": 7,
     "grupos": {
       "EST-24107-SIMULACION": [
         {
@@ -16516,8 +16516,8 @@ let profesores={
   },
   "PAULINA MORALES LOPEZ SANTIBA\u00d1EZ": {
     "link": "https://www.misprofesores.com/profesores/PAULINA-MORALES-LOPEZ-SANTIBA\u00d1EZ_99563",
-    "general": 8.0,
-    "n": 10,
+    "general": 7.6364,
+    "n": 11,
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
@@ -18757,8 +18757,8 @@ let profesores={
   },
   "MAIRA MADRIZ MENDOZA": {
     "link": "https://www.misprofesores.com/profesores/Maira-Madriz-Mendoza_67451",
-    "general": 7.1887,
-    "n": 53,
+    "general": 7.2407,
+    "n": 54,
     "grupos": {
       "MAT-12200-CALCULO UNIVARIADO": [
         {
@@ -20083,8 +20083,8 @@ let profesores={
   },
   "EDITH MIREYA VARGAS GARCIA": {
     "link": "https://www.misprofesores.com/profesores/Edith-Mireya-Vargas-Garc\u00eda_94164",
-    "general": 6.6538,
-    "n": 26,
+    "general": 6.7037,
+    "n": 27,
     "grupos": {
       "MAT-14280-PENSAMIENTO MATEMATICO": [
         {
@@ -21094,8 +21094,8 @@ let mejoresPorDepto={
     "DANTE GABRIEL CAMPOS SALIDO",
     "BRAULIO PI\u00d1A AMAROS",
     "MARTIN MAGRIS",
-    "SIMON LUNAGOMEZ CORIA",
     "JORGE FRANCISCO DE LA VEGA GONGORA",
+    "SIMON LUNAGOMEZ CORIA",
     "JOSE EZEQUIEL SOTO SANCHEZ",
     "ERICK MIER MORENO",
     "ENRIQUE CUERVO GUZMAN"
