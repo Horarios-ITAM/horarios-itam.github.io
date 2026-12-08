@@ -1,10 +1,34 @@
-let actualizado="1796595014216.8054";
-let periodo="OTOÑO 2026 LICENCIATURA";
+let actualizado="1796701763422.626";
+let periodo="PRIMAVERA 2027 LICENCIATURA";
 let secure=false;
-let sGrace="3077";
-let dropDownUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios1?s=3077";
+let sGrace="3159";
+let dropDownUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios1?s=3159";
 let formPostUrl="https://serviciosalumnos.itam.mx/b9prod/edsup/BWZKSENP.P_Horarios2";
 let profesores={
+  "HUGO CUEVAS BRAVO": {
+    "link": "https://www.misprofesores.com/profesores/Hugo-Cuevas-Bravo_155789",
+    "general": 6.8261,
+    "n": 23,
+    "grupos": {
+      "ACT-11300-CALCULO ACTUARIAL I": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-11300-CALCULO ACTUARIAL I",
+          "profesor": "HUGO CUEVAS BRAVO",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
   "SERGIO GARCIA ALQUICIRA": {
     "link": "https://www.misprofesores.com/profesores/Sergio-Garcia-Alquicira_37538",
     "general": 7.5,
@@ -12,7 +36,7 @@ let profesores={
     "grupos": {
       "ACT-11300-CALCULO ACTUARIAL I": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "ACT-11300-CALCULO ACTUARIAL I",
           "profesor": "SERGIO GARCIA ALQUICIRA",
           "creditos": "6",
@@ -21,8 +45,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -38,8 +62,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -53,7 +77,7 @@ let profesores={
     "grupos": {
       "ACT-11300-CALCULO ACTUARIAL I": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "ACT-11300-CALCULO ACTUARIAL I",
           "profesor": "PEDRO DANIEL TREJO SOLIS",
           "creditos": "6",
@@ -62,68 +86,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        }
-      ],
-      "ACT-15352-PLANES DE BENEFICIOS": [
-        {
-          "grupo": "001",
-          "nombre": "ACT-15352-PLANES DE BENEFICIOS",
-          "profesor": "PEDRO DANIEL TREJO SOLIS",
-          "creditos": "6",
-          "horario": "20:30-22:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "20:30",
-          "fin": "22:00"
-        }
-      ]
-    }
-  },
-  "HUGO CUEVAS BRAVO": {
-    "link": "https://www.misprofesores.com/profesores/Hugo-Cuevas-Bravo_155789",
-    "general": 6.8261,
-    "n": 23,
-    "grupos": {
-      "ACT-11300-CALCULO ACTUARIAL I": [
-        {
-          "grupo": "003",
-          "nombre": "ACT-11300-CALCULO ACTUARIAL I",
-          "profesor": "HUGO CUEVAS BRAVO",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "EST-11101-PROBABILIDAD": [
-        {
-          "grupo": "004",
-          "nombre": "EST-11101-PROBABILIDAD",
-          "profesor": "HUGO CUEVAS BRAVO",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
         }
       ]
     }
@@ -144,100 +110,25 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        }
-      ],
-      "ACT-15357-PRINCIPIOS DEL SEGURO": [
-        {
-          "grupo": "001",
-          "nombre": "ACT-15357-PRINCIPIOS DEL SEGURO",
-          "profesor": "ERIKA GEORGINA CHAVEZ PIEDRA BUENA",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ],
-      "ACT-15360-INTRODUCCION A LA ACTUARIA": [
-        {
-          "grupo": "003",
-          "nombre": "ACT-15360-INTRODUCCION A LA ACTUARIA",
-          "profesor": "ERIKA GEORGINA CHAVEZ PIEDRA BUENA",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA": {
-    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-de-los-\u00c1ngeles-Ya\u00f1ez-Acosta_20034",
-    "general": 8.3889,
-    "n": 18,
-    "grupos": {
-      "ACT-11301-CALCULO ACTUARIAL II": [
+        },
         {
           "grupo": "002",
           "nombre": "ACT-11301-CALCULO ACTUARIAL II",
-          "profesor": "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
+          "profesor": "ERIKA GEORGINA CHAVEZ PIEDRA BUENA",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "19:00-20:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ACT-15360-INTRODUCCION A LA ACTUARIA": [
-        {
-          "grupo": "001",
-          "nombre": "ACT-15360-INTRODUCCION A LA ACTUARIA",
-          "profesor": "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ACT-15360-INTRODUCCION A LA ACTUARIA",
-          "profesor": "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
         }
       ]
     }
@@ -249,7 +140,7 @@ let profesores={
     "grupos": {
       "ACT-11302-CALCULO ACTUARIAL III": [
         {
-          "grupo": "01",
+          "grupo": "001",
           "nombre": "ACT-11302-CALCULO ACTUARIAL III",
           "profesor": "DAVID RUELAS RODRIGUEZ",
           "creditos": "6",
@@ -258,102 +149,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "JOSE DAVID SANTOS SALAZAR": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-David-Santos-Salazar_108016",
-    "general": 7.1034,
-    "n": 29,
-    "grupos": {
-      "ACT-11310-INTROD. AL CALCULO ACTUARIAL": [
-        {
-          "grupo": "001",
-          "nombre": "ACT-11310-INTROD. AL CALCULO ACTUARIAL",
-          "profesor": "JOSE DAVID SANTOS SALAZAR",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ],
-      "EST-11103-ECONOMETRIA I": [
-        {
-          "grupo": "002",
-          "nombre": "EST-11103-ECONOMETRIA I",
-          "profesor": "JOSE DAVID SANTOS SALAZAR",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "EST-11104-ECONOMETRIA": [
-        {
-          "grupo": "002",
-          "nombre": "EST-11104-ECONOMETRIA",
-          "profesor": "JOSE DAVID SANTOS SALAZAR",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "EST-11105-PRINCIPIOS DE REGRESION LINEAL": [
-        {
-          "grupo": "002",
-          "nombre": "EST-11105-PRINCIPIOS DE REGRESION LINEAL",
-          "profesor": "JOSE DAVID SANTOS SALAZAR",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "MAT-22600-MATEMATICAS FINANCIERAS I": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-22600-MATEMATICAS FINANCIERAS I",
-          "profesor": "JOSE DAVID SANTOS SALAZAR",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
         }
       ]
     }
@@ -365,7 +164,7 @@ let profesores={
     "grupos": {
       "ACT-11310-INTROD. AL CALCULO ACTUARIAL": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "ACT-11310-INTROD. AL CALCULO ACTUARIAL",
           "profesor": "ERNESTO ANTONIO GOMEZ VELAZQUEZ",
           "creditos": "6",
@@ -374,27 +173,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
-        }
-      ],
-      "ACT-15353-PRACTICA ACTUAR. Y MARCO INST.": [
-        {
-          "grupo": "001",
-          "nombre": "ACT-15353-PRACTICA ACTUAR. Y MARCO INST.",
-          "profesor": "ERNESTO ANTONIO GOMEZ VELAZQUEZ",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
         }
       ],
       "ACT-15358-SISTEMAS DE SEGUROS": [
@@ -408,15 +190,15 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
       ],
       "MAT-22600-MATEMATICAS FINANCIERAS I": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "MAT-22600-MATEMATICAS FINANCIERAS I",
           "profesor": "ERNESTO ANTONIO GOMEZ VELAZQUEZ",
           "creditos": "6",
@@ -425,8 +207,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -449,8 +231,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         },
@@ -464,10 +246,2360 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH313",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "": {
+    "grupos": {
+      "ACT-15352-PLANES DE BENEFICIOS": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-15352-PLANES DE BENEFICIOS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "ACT-22309-MATEMATICAS FINANCIERAS, III": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-22309-MATEMATICAS FINANCIERAS, III",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS": [
+        {
+          "grupo": "002",
+          "nombre": "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ],
+      "ADM-11013-ADMON. INTERNACIONAL": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-11013-ADMON. INTERNACIONAL",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ],
+      "ADM-12092-CONSULTORIA (OP)": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-12092-CONSULTORIA (OP)",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-12303-TOPICOS DE NEGOCIOS": [
+        {
+          "grupo": "003",
+          "nombre": "ADM-12303-TOPICOS DE NEGOCIOS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ADM-12470-EST. GLOB.:EL FENOMENO CHINA": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-12470-EST. GLOB.:EL FENOMENO CHINA",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-20:30",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "20:30"
+        }
+      ],
+      "ADM-12939-NEGOCIACION (OP)": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-12939-NEGOCIACION (OP)",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ],
+      "ADM-13115-ADMON. DE EMPRESAS FAMILIARES": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-13115-ADMON. DE EMPRESAS FAMILIARES",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:00-22:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
+        }
+      ],
+      "ADM-14401-COMPORTAMIENTO HUMANO, I": [
+        {
+          "grupo": "003",
+          "nombre": "ADM-14401-COMPORTAMIENTO HUMANO, I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-13:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "13:00"
+        }
+      ],
+      "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I": [
+        {
+          "grupo": "003",
+          "nombre": "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-13:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "13:00"
+        }
+      ],
+      "ADM-14413-DESAR. DE HABILID. GERENCIALES": [
+        {
+          "grupo": "003",
+          "nombre": "ADM-14413-DESAR. DE HABILID. GERENCIALES",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "004",
+          "nombre": "ADM-14413-DESAR. DE HABILID. GERENCIALES",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL": [
+        {
+          "grupo": "003",
+          "nombre": "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-13:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "13:00"
+        }
+      ],
+      "ADM-15507-FUNDAMENTOS DE FINANZAS": [
+        {
+          "grupo": "004",
+          "nombre": "ADM-15507-FUNDAMENTOS DE FINANZAS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-15561-FINANZAS EN LOS NEGOCIOS I": [
+        {
+          "grupo": "002",
+          "nombre": "ADM-15561-FINANZAS EN LOS NEGOCIOS I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
+        {
+          "grupo": "004",
+          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CLE-10201-INGLES INTENSIVO": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10201-INGLES INTENSIVO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "08:00-11:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "11:00"
+        }
+      ],
+      "CLE-10202-INGLES AVANZADO": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10202-INGLES AVANZADO",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "08:00-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "10:00"
+        }
+      ],
+      "CLE-10311-FRANCES, I": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10311-FRANCES, I",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "CLE-10311-FRANCES, I",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "12:00-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "CLE-10312-FRANCES II": [
+        {
+          "grupo": "20",
+          "nombre": "CLE-10312-FRANCES II",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "12:00-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "CLE-10331-ALEMAN, I": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10331-ALEMAN, I",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "12:00-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "CLE-10331-ALEMAN, I",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "CLE-10516-COMMUNICATION IN SPANISH I-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "CLE-10516-COMMUNICATION IN SPANISH I-LAB",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "15:30-16:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "15:30",
+          "fin": "16:00"
+        }
+      ],
+      "CLE-10516-COMMUNICATION IN SPANISH I": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10516-COMMUNICATION IN SPANISH I",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "14:00-15:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "14:00",
+          "fin": "15:30"
+        }
+      ],
+      "CLE-10517-COMMUNICATION IN SPANISH II-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II-LAB",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "15:30-16:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "15:30",
+          "fin": "16:00"
+        }
+      ],
+      "CLE-10517-COMMUNICATION IN SPANISH II": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "14:00-15:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "14:00",
+          "fin": "15:30"
+        }
+      ],
+      "CLE-10518-COMMUNICATION IN SPANISH III-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "CLE-10518-COMMUNICATION IN SPANISH III-LAB",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "15:30-16:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "15:30",
+          "fin": "16:00"
+        }
+      ],
+      "CLE-10518-COMMUNICATION IN SPANISH III": [
+        {
+          "grupo": "001",
+          "nombre": "CLE-10518-COMMUNICATION IN SPANISH III",
+          "profesor": "",
+          "creditos": "7",
+          "horario": "14:00-15:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "14:00",
+          "fin": "15:30"
+        }
+      ],
+      "CLE-10603-ESTUDIA CON EXITO EN EL ITAM-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "CLE-10603-ESTUDIA CON EXITO EN EL ITAM-LAB",
+          "profesor": "",
+          "creditos": "0",
+          "horario": "14:30-16:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "14:30",
+          "fin": "16:00"
+        }
+      ],
+      "COM-23115-CIENCIA DE DATOS APLICADA I": [
+        {
+          "grupo": "001",
+          "nombre": "COM-23115-CIENCIA DE DATOS APLICADA I",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "COM-23116-CIENCIA DE DATOS APLICADA II": [
+        {
+          "grupo": "001",
+          "nombre": "COM-23116-CIENCIA DE DATOS APLICADA II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:00-22:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
+        }
+      ],
+      "COM-23120-MINERIA DATOS Y APREND. DE MAQ": [
+        {
+          "grupo": "001",
+          "nombre": "COM-23120-MINERIA DATOS Y APREND. DE MAQ",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "12:30-14:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "COM-23122-MARK DEPORT BASADO EN DATOS": [
+        {
+          "grupo": "001",
+          "nombre": "COM-23122-MARK DEPORT BASADO EN DATOS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ],
+      "COM-23701-APRENDIZAJE DE MAQUINA": [
+        {
+          "grupo": "002",
+          "nombre": "COM-23701-APRENDIZAJE DE MAQUINA",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "COM-25705-SEG INFORMATICA Y HACKEO ETICO": [
+        {
+          "grupo": "001",
+          "nombre": "COM-25705-SEG INFORMATICA Y HACKEO ETICO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHCC101",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-10001-PROCESO CONTABLE": [
+        {
+          "grupo": "002",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "006",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ],
+      "CON-10100-CONTABILIDAD, I": [
+        {
+          "grupo": "007",
+          "nombre": "CON-10100-CONTABILIDAD, I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
+        {
+          "grupo": "007",
+          "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "CON-14112-CONTADUR ANALITICA CORPORATIVA": [
+        {
+          "grupo": "001",
+          "nombre": "CON-14112-CONTADUR ANALITICA CORPORATIVA",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "18:00-20:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "CON-15001-IMPUESTOS CORPORATIVOS, I": [
+        {
+          "grupo": "002",
+          "nombre": "CON-15001-IMPUESTOS CORPORATIVOS, I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-15125-CONTABILIDAD FISCAL": [
+        {
+          "grupo": "002",
+          "nombre": "CON-15125-CONTABILIDAD FISCAL",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-18002-ESTR. Y CONTROL DE RIESGOS FIN": [
+        {
+          "grupo": "001",
+          "nombre": "CON-18002-ESTR. Y CONTROL DE RIESGOS FIN",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "DER-10003-INST. DE DERECHO PUB. MEX.,I": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10003-INST. DE DERECHO PUB. MEX.,I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "DER-10011-REGIMEN FISCAL MEXICANO (CP)": [
+        {
+          "grupo": "001",
+          "nombre": "DER-10011-REGIMEN FISCAL MEXICANO (CP)",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "DER-10013-FUNDAMENTOS JURIDICOS": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10013-FUNDAMENTOS JURIDICOS",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "DER-10015-DERECHO EMPRESARIAL": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10015-DERECHO EMPRESARIAL",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "09:00-11:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "004",
+          "nombre": "DER-10015-DERECHO EMPRESARIAL",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "19:00-21:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:30"
+        }
+      ],
+      "DER-10019-DERECHO EMPRESARIAL II": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10019-DERECHO EMPRESARIAL II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        },
+        {
+          "grupo": "004",
+          "nombre": "DER-10019-DERECHO EMPRESARIAL II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ],
+      "DER-10022-DERECHO EMPRESARIAL": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10022-DERECHO EMPRESARIAL",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "DER-10022-DERECHO EMPRESARIAL",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ],
+      "DER-10113-DERECHO PUBLICO": [
+        {
+          "grupo": "002",
+          "nombre": "DER-10113-DERECHO PUBLICO",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "DER-10114-SEM LEG Y ETICA EN CIENC DATOS": [
+        {
+          "grupo": "001",
+          "nombre": "DER-10114-SEM LEG Y ETICA EN CIENC DATOS",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "10:00-12:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "DER-11112-TALLER DISERT JURID EN CONTRAT-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "DER-11112-TALLER DISERT JURID EN CONTRAT-LAB",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "DER-11114-HABILIDADES JURID. GLOBALES II-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "DER-11114-HABILIDADES JURID. GLOBALES II-LAB",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "10:00-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
+        }
+      ],
+      "DER-11114-HABILIDADES JURID. GLOBALES II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11114-HABILIDADES JURID. GLOBALES II",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "11:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "11:30"
+        }
+      ],
+      "DER-11120-TALLER DISER JUR TEC ARGUM JUR": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11120-TALLER DISER JUR TEC ARGUM JUR",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-19:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "19:30"
+        }
+      ],
+      "DER-11307-TALLER ESCRIT  P/ DER PRIVADO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11307-TALLER ESCRIT  P/ DER PRIVADO",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "DER-11400-TALLER ESCRIT. P/ DER PUBLICO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11400-TALLER ESCRIT. P/ DER PUBLICO",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "DER-11400-TALLER ESCRIT. P/ DER PUBLICO",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "DER-11907-TECNICAS DE ARGUM. JURID.": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11907-TECNICAS DE ARGUM. JURID.",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "DER-12204-INTROD. AL DERECHO MEXICANO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-12204-INTROD. AL DERECHO MEXICANO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "DER-13406-TEORIA GENERAL DEL PROCESO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-13406-TEORIA GENERAL DEL PROCESO",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "DER-13617-PROCEDIMIENTOS MERCANTILES": [
+        {
+          "grupo": "001",
+          "nombre": "DER-13617-PROCEDIMIENTOS MERCANTILES",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "18:00-20:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "DER-14402-TEORIAS DEL DELITO": [
+        {
+          "grupo": "002",
+          "nombre": "DER-14402-TEORIAS DEL DELITO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "DER-14606-DERECHO PROCESAL PENAL": [
+        {
+          "grupo": "001",
+          "nombre": "DER-14606-DERECHO PROCESAL PENAL",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "DER-14607-JUICIO ORAL PENAL-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "DER-14607-JUICIO ORAL PENAL-LAB",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "16:00-18:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "DER-16927-FIN. Y OFERTAS DE VALORES": [
+        {
+          "grupo": "001",
+          "nombre": "DER-16927-FIN. Y OFERTAS DE VALORES",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:00-22:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
+        }
+      ],
+      "DER-16928-FIN. Y OFERTAS DE VALORES": [
+        {
+          "grupo": "001",
+          "nombre": "DER-16928-FIN. Y OFERTAS DE VALORES",
+          "profesor": "",
+          "creditos": "4",
+          "horario": "20:00-22:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:00",
+          "fin": "22:00"
+        }
+      ],
+      "DER-17702-DERECHO ADMINISTRATIVO II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-17702-DERECHO ADMINISTRATIVO II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "DER-17703-DERECHO FISCAL I": [
+        {
+          "grupo": "002",
+          "nombre": "DER-17703-DERECHO FISCAL I",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ],
+      "DER-17804-DERECHO FISCAL II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-17804-DERECHO FISCAL II",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:30-21:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:30",
+          "fin": "21:30"
+        }
+      ],
+      "DER-17806-DERECHO FISCAL II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-17806-DERECHO FISCAL II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:30-21:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:30",
+          "fin": "21:00"
+        }
+      ],
+      "DER-17807-DERECHO FISCAL I": [
+        {
+          "grupo": "002",
+          "nombre": "DER-17807-DERECHO FISCAL I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ],
+      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
+        {
+          "grupo": "007",
+          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        },
+        {
+          "grupo": "008",
+          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "ECO-12102-ECONOMIA, II": [
+        {
+          "grupo": "007",
+          "nombre": "ECO-12102-ECONOMIA, II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        },
+        {
+          "grupo": "008",
+          "nombre": "ECO-12102-ECONOMIA, II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "ECO-15101-FINANZAS PUBLICAS": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-15101-FINANZAS PUBLICAS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ECO-17103-SEMINARIO DE LA ECO. DE MEX.": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-17103-SEMINARIO DE LA ECO. DE MEX.",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "18:00-21:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "21:00"
+        }
+      ],
+      "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
+        {
+          "grupo": "010",
+          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "18:00-19:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH206",
+          "campus": "RIO HONDO",
+          "inicio": "18:00",
+          "fin": "19:00"
+        }
+      ],
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        {
+          "grupo": "015",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "13:00-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH205",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ],
+      "EGN-17123-IDEAS E INST. POL. Y SOC. III": [
+        {
+          "grupo": "005",
+          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "12:00-13:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH203",
+          "campus": "RIO HONDO",
+          "inicio": "12:00",
+          "fin": "13:00"
+        }
+      ],
+      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
+        {
+          "grupo": "008",
+          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:00-18:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "17:00",
+          "fin": "18:00"
+        }
+      ],
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "021",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-17:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:00"
+        }
+      ],
+      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
+        {
+          "grupo": "011",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH210",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.": [
+        {
+          "grupo": "003",
+          "nombre": "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "EIN-12201-HIST. DE LAS RELACS. INTER. I": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-12201-HIST. DE LAS RELACS. INTER. I",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "EIN-14102-TEORIA DE LAS REL. INT.": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-14102-TEORIA DE LAS REL. INT.",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "EST-10101-ESTADISTICA.,I": [
+        {
+          "grupo": "003",
+          "nombre": "EST-10101-ESTADISTICA.,I",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "EST-10102-ESTADISTICA.,II": [
+        {
+          "grupo": "001",
+          "nombre": "EST-10102-ESTADISTICA.,II",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "EST-10102-ESTADISTICA.,II",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ],
+      "EST-11101-PROBABILIDAD": [
+        {
+          "grupo": "006",
+          "nombre": "EST-11101-PROBABILIDAD",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "18:30-20:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
+          "fin": "20:30"
+        }
+      ],
+      "EST-11102-INFERENCIA ESTADISTICA": [
+        {
+          "grupo": "004",
+          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ],
+      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
+        {
+          "grupo": "002",
+          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        }
+      ],
+      "EST-14103-ESTADISTICA MATEMATICA": [
+        {
+          "grupo": "002",
+          "nombre": "EST-14103-ESTADISTICA MATEMATICA",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "20:00-22:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:00",
+          "fin": "22:00"
+        }
+      ],
+      "EST-14107-PROCESOS ESTOCASTICOS,I": [
+        {
+          "grupo": "001",
+          "nombre": "EST-14107-PROCESOS ESTOCASTICOS,I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "18:30-20:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
+          "fin": "20:00"
+        }
+      ],
+      "EST-24126-CALCULO DE PROBABILIDADES I": [
+        {
+          "grupo": "002",
+          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        }
+      ],
+      "EST-24129-FUNDAM. DE VISUALIZAC DE DATOS": [
+        {
+          "grupo": "001",
+          "nombre": "EST-24129-FUNDAM. DE VISUALIZAC DE DATOS",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        }
+      ],
+      "EST-25134-APRENDIZAJE ESTADISTICO": [
+        {
+          "grupo": "001",
+          "nombre": "EST-25134-APRENDIZAJE ESTADISTICO",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "IIO-15140-CIENCIAS DE LOS MATERIALES-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "IIO-15140-CIENCIAS DE LOS MATERIALES-LAB",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "16:00-19:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ],
+      "IIO-15140-CIENCIAS DE LOS MATERIALES": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15140-CIENCIAS DE LOS MATERIALES",
+          "profesor": "",
+          "creditos": "9",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "IIO-15141-CIENC DE LOS MATERIALES Y COMP-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "IIO-15141-CIENC DE LOS MATERIALES Y COMP-LAB",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "RHLCMAT",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "IIO-15141-CIENC DE LOS MATERIALES Y COMP": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15141-CIENC DE LOS MATERIALES Y COMP",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLCMAT",
           "campus": "RIO HONDO",
           "inicio": "08:30",
           "fin": "10:00"
+        }
+      ],
+      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
+        {
+          "grupo": "003",
+          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "12:00-13:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "13:00-14:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "010",
+          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "12:00-13:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "011",
+          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "13:00-14:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ],
+      "LEN-12711-COMUNIC. ESCRITA PARA DERECHO": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12711-COMUNIC. ESCRITA PARA DERECHO",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "08:00-09:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12711-COMUNIC. ESCRITA PARA DERECHO",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "09:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:00"
+        }
+      ],
+      "LEN-12751-COMUNIC. PROFESIONAL PARA DER.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12751-COMUNIC. PROFESIONAL PARA DER.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "17:00-18:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "18:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12751-COMUNIC. PROFESIONAL PARA DER.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "18:00-19:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:00"
+        }
+      ],
+      "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:00"
+        }
+      ],
+      "LEN-12755-COMUN. PROFESIONAL PARA C. POL": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12755-COMUN. PROFESIONAL PARA C. POL",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "16:00-17:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:00"
+        }
+      ],
+      "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN": [
+        {
+          "grupo": "002",
+          "nombre": "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "08:00-09:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "07:00-08:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "RHASHAK",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "18:00-19:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "18:00",
+          "fin": "19:00"
+        }
+      ],
+      "LEN-12758-COMUNIC. PROFESIONAL PARA ECON": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "07:00-08:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "19:00",
+          "fin": "20:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "RHASHAK",
+          "campus": "RIO HONDO",
+          "inicio": "19:00",
+          "fin": "20:00"
+        }
+      ],
+      "LEN-12759-COMUNIC. PROFES. PARA MAT. APL": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12759-COMUNIC. PROFES. PARA MAT. APL",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "07:00-08:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:00"
+        }
+      ],
+      "LEN-12765-COM. PROFES. PARA ING. EN MECA": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12765-COM. PROFES. PARA ING. EN MECA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "17:30-18:30",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "18:30"
+        }
+      ],
+      "LEN-12766-COM. PROFES. PARA ING. EN NEG.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12766-COM. PROFES. PARA ING. EN NEG.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "19:00",
+          "fin": "20:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12766-COM. PROFES. PARA ING. EN NEG.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "20:00-21:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "20:00",
+          "fin": "21:00"
+        }
+      ],
+      "LEN-12767-COM. PROFES. PARA ING. INDUS.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12767-COM. PROFES. PARA ING. INDUS.",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "07:00-08:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:00"
+        }
+      ],
+      "LEN-12771-COM PROF ING MECATR Y ROBOTICA": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12771-COM PROF ING MECATR Y ROBOTICA",
+          "profesor": "",
+          "creditos": "2",
+          "horario": "17:30-18:30",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "18:30"
+        }
+      ],
+      "MAT-14102-CALCULO DIF. E INT., III": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "17:00-18:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "18:30"
+        }
+      ],
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "MAT-24630-MATEM. APLICADAS A LA ECONOMIA": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24630-MATEM. APLICADAS A LA ECONOMIA",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:30-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:30",
+          "fin": "18:00"
+        }
+      ],
+      "MAT-24632-METODOS DINAMICOS PARA LA ECON": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24632-METODOS DINAMICOS PARA LA ECON",
+          "profesor": "",
+          "creditos": "6",
+          "horario": "16:30-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:30",
+          "fin": "18:00"
+        }
+      ],
+      "SDI-11561-PRINCIPIOS DE MECATRONICA-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-11561-PRINCIPIOS DE MECATRONICA-LAB",
+          "profesor": "",
+          "creditos": "10",
+          "horario": "09:00-11:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "RHLFIEL",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "SDI-13782-DISE\u00d1O Y ARQUITECT. DE REDES": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-13782-DISE\u00d1O Y ARQUITECT. DE REDES",
+          "profesor": "",
+          "creditos": "8",
+          "horario": "10:30-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "JOSE DAVID SANTOS SALAZAR": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-David-Santos-Salazar_108016",
+    "general": 7.1034,
+    "n": 29,
+    "grupos": {
+      "ACT-15353-PRACTICA ACTUAR. Y MARCO INST.": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-15353-PRACTICA ACTUAR. Y MARCO INST.",
+          "profesor": "JOSE DAVID SANTOS SALAZAR",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ],
+      "ACT-22306-MATEMATICAS FINANCIERAS II": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-22306-MATEMATICAS FINANCIERAS II",
+          "profesor": "JOSE DAVID SANTOS SALAZAR",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "ACT-22320-ACTIVOS Y PASIVOS ACTUARIALES": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-22320-ACTIVOS Y PASIVOS ACTUARIALES",
+          "profesor": "JOSE DAVID SANTOS SALAZAR",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "EST-14102-CALCULO DE PROBABILIDADES.,II": [
+        {
+          "grupo": "004",
+          "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
+          "profesor": "JOSE DAVID SANTOS SALAZAR",
+          "creditos": "6",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        }
+      ],
+      "EST-24127-CALCULO DE PROBABILIDADES II": [
+        {
+          "grupo": "004",
+          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
+          "profesor": "JOSE DAVID SANTOS SALAZAR",
+          "creditos": "6",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        }
+      ]
+    }
+  },
+  "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA": {
+    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-de-los-\u00c1ngeles-Ya\u00f1ez-Acosta_20034",
+    "general": 8.3889,
+    "n": 18,
+    "grupos": {
+      "ACT-15357-PRINCIPIOS DEL SEGURO": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-15357-PRINCIPIOS DEL SEGURO",
+          "profesor": "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ACT-15360-INTRODUCCION A LA ACTUARIA": [
+        {
+          "grupo": "001",
+          "nombre": "ACT-15360-INTRODUCCION A LA ACTUARIA",
+          "profesor": "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
@@ -479,34 +2611,34 @@ let profesores={
     "grupos": {
       "ACT-22306-MATEMATICAS FINANCIERAS II": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "ACT-22306-MATEMATICAS FINANCIERAS II",
           "profesor": "MIGUEL ANGEL AVILA DEL BOSQUE",
           "creditos": "6",
           "horario": "20:30-22:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "20:30",
           "fin": "22:00"
         }
       ],
       "ACT-22320-ACTIVOS Y PASIVOS ACTUARIALES": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "ACT-22320-ACTIVOS Y PASIVOS ACTUARIALES",
           "profesor": "MIGUEL ANGEL AVILA DEL BOSQUE",
           "creditos": "6",
           "horario": "20:30-22:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "20:30",
           "fin": "22:00"
         }
@@ -517,78 +2649,114 @@ let profesores={
           "nombre": "EST-10101-ESTADISTICA.,I",
           "profesor": "MIGUEL ANGEL AVILA DEL BOSQUE",
           "creditos": "8",
-          "horario": "18:00-20:00",
+          "horario": "20:00-22:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "20:00",
+          "fin": "22:00"
         }
       ]
     }
   },
-  "GERARDO HERNANDEZ DEL VALLE": {
-    "link": "https://www.misprofesores.com/profesores/Gerardo-Hern\u00e1ndez-Del-Valle_118747",
-    "general": 9.0,
-    "n": 2,
+  "LEONARDO ROJAS NANDAYAPA": {
+    "link": "https://www.misprofesores.com/profesores/Leonardo-Rojas_19570",
+    "general": 5.1724,
+    "n": 29,
     "grupos": {
-      "ACT-22309-MATEMATICAS FINANCIERAS, III": [
+      "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS": [
         {
           "grupo": "001",
-          "nombre": "ACT-22309-MATEMATICAS FINANCIERAS, III",
-          "profesor": "GERARDO HERNANDEZ DEL VALLE",
-          "creditos": "7",
+          "nombre": "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS",
+          "profesor": "LEONARDO ROJAS NANDAYAPA",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "EST-14102-CALCULO DE PROBABILIDADES.,II": [
+        {
+          "grupo": "001",
+          "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
+          "profesor": "LEONARDO ROJAS NANDAYAPA",
+          "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "EST-24127-CALCULO DE PROBABILIDADES II": [
+        {
+          "grupo": "001",
+          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
+          "profesor": "LEONARDO ROJAS NANDAYAPA",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
       ]
     }
   },
-  "FRANCISCO GERARDO CESAR MEDINA": {
-    "link": "https://www.misprofesores.com/profesores/Francisco-Gerardo-Cesar-Medina_185794",
-    "general": 6.0,
-    "n": 1,
+  "CLAUDIA NOEMI GONZALEZ BRAMBILA": {
+    "link": "https://www.misprofesores.com/profesores/Claudia-Noem\u00ed-Gonz\u00e1lez-Brambila_10719",
+    "general": 7.2632,
+    "n": 19,
     "grupos": {
-      "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS": [
+      "ADM-11002-INNOV Y DISE\u00d1O DE MODEL DE NEG": [
         {
           "grupo": "001",
-          "nombre": "ACT-25354-ADMON. CUANTITATIVA DE RIESGOS",
-          "profesor": "FRANCISCO GERARDO CESAR MEDINA",
+          "nombre": "ADM-11002-INNOV Y DISE\u00d1O DE MODEL DE NEG",
+          "profesor": "CLAUDIA NOEMI GONZALEZ BRAMBILA",
           "creditos": "6",
-          "horario": "16:00-19:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "VI"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
-        }
-      ],
-      "ADM-15528-INSTRUMENTOS FINANCIEROS": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15528-INSTRUMENTOS FINANCIEROS",
-          "profesor": "FRANCISCO GERARDO CESAR MEDINA",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
+          "profesor": "CLAUDIA NOEMI GONZALEZ BRAMBILA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -597,19 +2765,18 @@ let profesores={
     "grupos": {
       "ADM-11002-INNOV Y DISE\u00d1O DE MODEL DE NEG": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "ADM-11002-INNOV Y DISE\u00d1O DE MODEL DE NEG",
           "profesor": "MARTHA BELDEN LANKENAU",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "10:00-13:00",
           "dias": [
-            "LU",
-            "MI"
+            "VI"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
-          "fin": "11:30"
+          "fin": "13:00"
         }
       ]
     }
@@ -629,8 +2796,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -646,8 +2813,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -663,167 +2830,25 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
-        },
+        }
+      ],
+      "ADM-16734-ANAL ESTRAT DE REDES SOCIALES": [
         {
-          "grupo": "002",
-          "nombre": "ADM-16601-MERCADOTECNIA, I",
+          "grupo": "001",
+          "nombre": "ADM-16734-ANAL ESTRAT DE REDES SOCIALES",
           "profesor": "MARIA CRUZ MERINO SANZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
+          "creditos": "4",
+          "horario": "08:00-10:00",
           "dias": [
-            "LU",
             "MI"
           ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-16602-MERCADOTECNIA, II": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-16602-MERCADOTECNIA, II",
-          "profesor": "MARIA CRUZ MERINO SANZ",
-          "creditos": "7",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ],
-      "ADM-16610-INVESTIGACION DE MERCADOS": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-16610-INVESTIGACION DE MERCADOS",
-          "profesor": "MARIA CRUZ MERINO SANZ",
-          "creditos": "7",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "MARIA TERESA FREITAS DOS SANTOS": {
-    "grupos": {
-      "ADM-11013-ADMON. INTERNACIONAL": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-11013-ADMON. INTERNACIONAL",
-          "profesor": "MARIA TERESA FREITAS DOS SANTOS",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "CARLOS ARTURO SERNA GARCINI": {
-    "link": "https://www.misprofesores.com/profesores/Carlos-Arturo-Serna-Garcini_35622",
-    "general": 4.8322,
-    "n": 298,
-    "grupos": {
-      "ADM-11017-METODOS DE PRONOSTICO": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-11017-METODOS DE PRONOSTICO",
-          "profesor": "CARLOS ARTURO SERNA GARCINI",
-          "creditos": "7",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "ADM-11101-PRONOSTICOS DE NEGOCIOS": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-11101-PRONOSTICOS DE NEGOCIOS",
-          "profesor": "CARLOS ARTURO SERNA GARCINI",
-          "creditos": "7",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "ADM-12013-DISE\u00d1O Y CAMBIO ORGANIZACIONAL": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-12013-DISE\u00d1O Y CAMBIO ORGANIZACIONAL",
-          "profesor": "CARLOS ARTURO SERNA GARCINI",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ],
-      "ADM-16602-MERCADOTECNIA, II": [
-        {
-          "grupo": "002",
-          "nombre": "ADM-16602-MERCADOTECNIA, II",
-          "profesor": "CARLOS ARTURO SERNA GARCINI",
-          "creditos": "7",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ADM-16610-INVESTIGACION DE MERCADOS": [
-        {
-          "grupo": "002",
-          "nombre": "ADM-16610-INVESTIGACION DE MERCADOS",
-          "profesor": "CARLOS ARTURO SERNA GARCINI",
-          "creditos": "7",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
           "fin": "10:00"
         }
       ]
@@ -836,33 +2861,61 @@ let profesores={
     "grupos": {
       "ADM-11017-METODOS DE PRONOSTICO": [
         {
+          "grupo": "001",
+          "nombre": "ADM-11017-METODOS DE PRONOSTICO",
+          "profesor": "KRZYSZTOF ZAREMBA",
+          "creditos": "7",
+          "horario": "08:00-09:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        },
+        {
           "grupo": "002",
           "nombre": "ADM-11017-METODOS DE PRONOSTICO",
           "profesor": "KRZYSZTOF ZAREMBA",
           "creditos": "7",
-          "horario": "08:00-11:30",
+          "horario": "10:00-11:30",
           "dias": [
-            "MA"
+            "MI"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
           "fin": "11:30"
         }
       ],
       "ADM-11101-PRONOSTICOS DE NEGOCIOS": [
         {
+          "grupo": "001",
+          "nombre": "ADM-11101-PRONOSTICOS DE NEGOCIOS",
+          "profesor": "KRZYSZTOF ZAREMBA",
+          "creditos": "7",
+          "horario": "08:00-09:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        },
+        {
           "grupo": "002",
           "nombre": "ADM-11101-PRONOSTICOS DE NEGOCIOS",
           "profesor": "KRZYSZTOF ZAREMBA",
           "creditos": "7",
-          "horario": "08:00-11:30",
+          "horario": "10:00-11:30",
           "dias": [
-            "MA"
+            "MI"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
           "fin": "11:30"
         }
       ]
@@ -878,10 +2931,10 @@ let profesores={
           "creditos": "6",
           "horario": "19:00-22:00",
           "dias": [
-            "MA"
+            "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "22:00"
         }
@@ -903,24 +2956,10 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-11120-TRAYECT. EN ADM: PROPOS Y PROG",
-          "profesor": "ADRIANA MALDONADO TORRES",
-          "creditos": "2",
-          "horario": "10:30-11:30",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "11:30"
         }
       ],
       "ADM-12311-TRAYECTORIAS EN NEG. I": [
@@ -933,8 +2972,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:00"
         }
@@ -945,17 +2984,88 @@ let profesores={
           "nombre": "ADM-12312-TRAYECTORIAS EN NEGOCIOS II",
           "profesor": "ADRIANA MALDONADO TORRES",
           "creditos": "2",
+          "horario": "13:00-14:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "ADM-12312-TRAYECTORIAS EN NEGOCIOS II",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "2",
+          "horario": "10:00-11:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "ADM-12312-TRAYECTORIAS EN NEGOCIOS II",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "2",
+          "horario": "11:00-12:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "ADM-12312-TRAYECTORIAS EN NEGOCIOS II",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "2",
           "horario": "12:00-13:00",
           "dias": [
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:00"
+        },
+        {
+          "grupo": "005",
+          "nombre": "ADM-12312-TRAYECTORIAS EN NEGOCIOS II",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "2",
+          "horario": "13:00-14:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:00"
         }
       ],
       "ADM-14401-COMPORTAMIENTO HUMANO, I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-14401-COMPORTAMIENTO HUMANO, I",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
         {
           "grupo": "002",
           "nombre": "ADM-14401-COMPORTAMIENTO HUMANO, I",
@@ -966,13 +3076,28 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
       ],
       "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
         {
           "grupo": "002",
           "nombre": "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I",
@@ -983,13 +3108,28 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
       ],
       "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL",
+          "profesor": "ADRIANA MALDONADO TORRES",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
         {
           "grupo": "002",
           "nombre": "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL",
@@ -1000,8 +3140,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -1012,70 +3152,88 @@ let profesores={
           "nombre": "ADM-15568-TRAYECT EN FINAN: PROP Y PROGR",
           "profesor": "ADRIANA MALDONADO TORRES",
           "creditos": "2",
-          "horario": "11:00-12:00",
+          "horario": "13:00-14:00",
           "dias": [
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "CARLOS ARTURO SERNA GARCINI": {
+    "link": "https://www.misprofesores.com/profesores/Carlos-Arturo-Serna-Garcini_35622",
+    "general": 4.8322,
+    "n": 298,
+    "grupos": {
+      "ADM-12013-DISE\u00d1O Y CAMBIO ORGANIZACIONAL": [
         {
-          "grupo": "002",
-          "nombre": "ADM-15568-TRAYECT EN FINAN: PROP Y PROGR",
-          "profesor": "ADRIANA MALDONADO TORRES",
-          "creditos": "2",
-          "horario": "13:00-14:00",
+          "grupo": "001",
+          "nombre": "ADM-12013-DISE\u00d1O Y CAMBIO ORGANIZACIONAL",
+          "profesor": "CARLOS ARTURO SERNA GARCINI",
+          "creditos": "6",
+          "horario": "07:00-10:00",
           "dias": [
             "MA"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        },
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-16602-MERCADOTECNIA, II": [
         {
-          "grupo": "003",
-          "nombre": "ADM-15568-TRAYECT EN FINAN: PROP Y PROGR",
-          "profesor": "ADRIANA MALDONADO TORRES",
-          "creditos": "2",
-          "horario": "13:00-14:00",
+          "grupo": "001",
+          "nombre": "ADM-16602-MERCADOTECNIA, II",
+          "profesor": "CARLOS ARTURO SERNA GARCINI",
+          "creditos": "7",
+          "horario": "08:30-10:00",
           "dias": [
-            "JU"
-          ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        },
-        {
-          "grupo": "004",
-          "nombre": "ADM-15568-TRAYECT EN FINAN: PROP Y PROGR",
-          "profesor": "ADRIANA MALDONADO TORRES",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
+            "LU",
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        },
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-16610-INVESTIGACION DE MERCADOS": [
         {
-          "grupo": "005",
-          "nombre": "ADM-15568-TRAYECT EN FINAN: PROP Y PROGR",
-          "profesor": "ADRIANA MALDONADO TORRES",
-          "creditos": "2",
-          "horario": "10:30-11:30",
+          "grupo": "001",
+          "nombre": "ADM-16610-INVESTIGACION DE MERCADOS",
+          "profesor": "CARLOS ARTURO SERNA GARCINI",
+          "creditos": "7",
+          "horario": "08:30-10:00",
           "dias": [
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-16739-MET. DE INVESTIG.  DE MERCADOS": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-16739-MET. DE INVESTIG.  DE MERCADOS",
+          "profesor": "CARLOS ARTURO SERNA GARCINI",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -1096,30 +3254,15 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
       ],
       "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
         {
-          "grupo": "007",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "ANTONIO RODOLFO LLORET CARRILLO",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "008",
+          "grupo": "004",
           "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
           "profesor": "ANTONIO RODOLFO LLORET CARRILLO",
           "creditos": "6",
@@ -1128,8 +3271,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -1145,69 +3288,27 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
-      ]
-    }
-  },
-  "ADRIAN RUBLI ORNELAS": {
-    "link": "https://www.misprofesores.com/profesores/Adri\u00e1n-Rubl\u00ed-Ornelas_109506",
-    "general": 9.1875,
-    "n": 16,
-    "grupos": {
-      "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
+      ],
+      "ADM-12315-NEGOCIOS SUSTENTABLES": [
         {
           "grupo": "001",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "ADRIAN RUBLI ORNELAS",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "ADRIAN RUBLI ORNELAS",
+          "nombre": "ADM-12315-NEGOCIOS SUSTENTABLES",
+          "profesor": "ANTONIO RODOLFO LLORET CARRILLO",
           "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "MARIA LUCIA DEL CARPIO ROMERO": {
-    "grupos": {
-      "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
-        {
-          "grupo": "003",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "MARIA LUCIA DEL CARPIO ROMERO",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
         }
       ]
     }
@@ -1219,7 +3320,7 @@ let profesores={
     "grupos": {
       "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
         {
-          "grupo": "004",
+          "grupo": "002",
           "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
           "profesor": "FELIPE BRUGUES RODRIGUEZ",
           "creditos": "6",
@@ -1227,13 +3328,13 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "13:00"
         },
         {
-          "grupo": "010",
+          "grupo": "003",
           "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
           "profesor": "FELIPE BRUGUES RODRIGUEZ",
           "creditos": "6",
@@ -1241,88 +3342,10 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "CLAUDIA NOEMI GONZALEZ BRAMBILA": {
-    "link": "https://www.misprofesores.com/profesores/Claudia-Noem\u00ed-Gonz\u00e1lez-Brambila_10719",
-    "general": 7.2632,
-    "n": 19,
-    "grupos": {
-      "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
-        {
-          "grupo": "006",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "CLAUDIA NOEMI GONZALEZ BRAMBILA",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-12302-TOPICOS DE NEGOCIOS II": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-12302-TOPICOS DE NEGOCIOS II",
-          "profesor": "CLAUDIA NOEMI GONZALEZ BRAMBILA",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHPB3",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-13126-NEGOCS EN ACCION: DIS DE PROD": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-13126-NEGOCS EN ACCION: DIS DE PROD",
-          "profesor": "CLAUDIA NOEMI GONZALEZ BRAMBILA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JANA CITLALI BOLTVINIK ALCAYAGA": {
-    "grupos": {
-      "ADM-12107-ESTRATEGIA DE NEGOCIOS I": [
-        {
-          "grupo": "009",
-          "nombre": "ADM-12107-ESTRATEGIA DE NEGOCIOS I",
-          "profesor": "JANA CITLALI BOLTVINIK ALCAYAGA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
         }
       ]
     }
@@ -1337,10 +3360,10 @@ let profesores={
           "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
-            "MI"
+            "LU"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -1353,11 +3376,157 @@ let profesores={
           "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "JULIETA IRMA GUIZA PEREZ": {
+    "link": "https://www.misprofesores.com/profesores/Julieta-Irma-Guiza-P\u00e9rez_10729",
+    "general": 5.2353,
+    "n": 34,
+    "grupos": {
+      "ADM-12301-TOPICOS DE NEGOCIOS I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-12301-TOPICOS DE NEGOCIOS I",
+          "profesor": "JULIETA IRMA GUIZA PEREZ",
+          "creditos": "6",
+          "horario": "13:00-14:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
+        }
+      ],
+      "ADM-15501-FINANZAS, I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15501-FINANZAS, I",
+          "profesor": "JULIETA IRMA GUIZA PEREZ",
+          "creditos": "7",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-15110-EVALUACION DE PROYECTOS": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-15110-EVALUACION DE PROYECTOS",
+          "profesor": "JULIETA IRMA GUIZA PEREZ",
+          "creditos": "6",
+          "horario": "13:00-14:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
+        }
+      ]
+    }
+  },
+  "JULIETA MARIA SARRALDE VERA": {
+    "link": "https://www.misprofesores.com/profesores/Julieta-Mar\u00eda-Sarralde-Vera_10718",
+    "general": 7.1642,
+    "n": 67,
+    "grupos": {
+      "ADM-12303-TOPICOS DE NEGOCIOS": [
+        {
+          "grupo": "002",
+          "nombre": "ADM-12303-TOPICOS DE NEGOCIOS",
+          "profesor": "JULIETA MARIA SARRALDE VERA",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
             "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "004",
+          "nombre": "ADM-12303-TOPICOS DE NEGOCIOS",
+          "profesor": "JULIETA MARIA SARRALDE VERA",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
+      "ADM-15561-FINANZAS EN LOS NEGOCIOS I": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15561-FINANZAS EN LOS NEGOCIOS I",
+          "profesor": "JULIETA MARIA SARRALDE VERA",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "003",
+          "nombre": "ADM-15561-FINANZAS EN LOS NEGOCIOS I",
+          "profesor": "JULIETA MARIA SARRALDE VERA",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
+      "ADM-15750-FINANZAS Y SISTEM FINANC. MEX.": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15750-FINANZAS Y SISTEM FINANC. MEX.",
+          "profesor": "JULIETA MARIA SARRALDE VERA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         }
       ]
@@ -1368,21 +3537,21 @@ let profesores={
     "general": 6.5,
     "n": 24,
     "grupos": {
-      "ADM-12302-TOPICOS DE NEGOCIOS II": [
+      "ADM-12305-TOPICOS DE NEGOCIOS CON DATOS": [
         {
-          "grupo": "002",
-          "nombre": "ADM-12302-TOPICOS DE NEGOCIOS II",
+          "grupo": "001",
+          "nombre": "ADM-12305-TOPICOS DE NEGOCIOS CON DATOS",
           "profesor": "JOSE FRANCISCO TUDON MALDONADO",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ADM-12350-DECIS. NEGOC. BASADAS EN DATOS": [
@@ -1391,28 +3560,13 @@ let profesores={
           "nombre": "ADM-12350-DECIS. NEGOC. BASADAS EN DATOS",
           "profesor": "JOSE FRANCISCO TUDON MALDONADO",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-12350-DECIS. NEGOC. BASADAS EN DATOS",
-          "profesor": "JOSE FRANCISCO TUDON MALDONADO",
-          "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -1423,73 +3577,120 @@ let profesores={
           "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
           "profesor": "JOSE FRANCISCO TUDON MALDONADO",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
-          "profesor": "JOSE FRANCISCO TUDON MALDONADO",
-          "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
       ]
     }
   },
-  "SERGIO SAN SEBASTIAN CHELALA": {
+  "ANTONIO VIVANCO CASAMADRID": {
+    "link": "https://www.misprofesores.com/profesores/Antonio-Vivanco-Casamadrid_131190",
+    "general": 8.75,
+    "n": 16,
     "grupos": {
-      "ADM-12470-EST. GLOB.:EL FENOMENO CHINA": [
+      "ADM-12372-ESTRATEGIA Y ORGANIZACIONES": [
         {
           "grupo": "001",
-          "nombre": "ADM-12470-EST. GLOB.:EL FENOMENO CHINA",
-          "profesor": "SERGIO SAN SEBASTIAN CHELALA",
+          "nombre": "ADM-12372-ESTRATEGIA Y ORGANIZACIONES",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
           "creditos": "6",
-          "horario": "17:30-20:30",
+          "horario": "08:30-10:00",
           "dias": [
-            "LU"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "XIMENA ARGUELLES SACRISTAN": {
-    "link": "https://www.misprofesores.com/profesores/Ximena-Arguelles_150289",
-    "general": 6.3333,
-    "n": 3,
-    "grupos": {
-      "ADM-12939-NEGOCIACION (OP)": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-12939-NEGOCIACION (OP)",
-          "profesor": "XIMENA ARGUELLES SACRISTAN",
-          "creditos": "6",
-          "horario": "16:00-19:00",
-          "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RH203",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
+        {
+          "grupo": "007",
+          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "008",
+          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-11101-ECONOMIA, I": [
+        {
+          "grupo": "007",
+          "nombre": "ECO-11101-ECONOMIA, I",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "008",
+          "nombre": "ECO-11101-ECONOMIA, I",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-14501-ECONOMIA DE LA EMPRESA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-14501-ECONOMIA DE LA EMPRESA",
+          "profesor": "ANTONIO VIVANCO CASAMADRID",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -1506,154 +3707,46 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "22:00"
         }
       ],
-      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
+      "ADM-13450-EMPRENDIMIENTO": [
         {
           "grupo": "001",
-          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
+          "nombre": "ADM-13450-EMPRENDIMIENTO",
           "profesor": "DIEGO OCEJO DEL VILLAR",
           "creditos": "6",
           "horario": "19:00-22:00",
           "dias": [
             "MI"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "22:00"
         }
       ]
     }
   },
-  "JOSE JAVIER MEDRANO PEREZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Javier-Medrano-P\u00e9rez_117846",
-    "general": 9.3333,
-    "n": 6,
+  "FEDERICO MAXIME ANTONI LOAEZA": {
     "grupos": {
-      "ADM-13125-NEGOCIOS, EMPRENDIM Y SOCIEDAD": [
+      "ADM-13127-NEG EN ACC: LANZAM PROD DIGITA": [
         {
           "grupo": "001",
-          "nombre": "ADM-13125-NEGOCIOS, EMPRENDIM Y SOCIEDAD",
-          "profesor": "JOSE JAVIER MEDRANO PEREZ",
+          "nombre": "ADM-13127-NEG EN ACC: LANZAM PROD DIGITA",
+          "profesor": "FEDERICO MAXIME ANTONI LOAEZA",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "19:00-22:00",
           "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-13125-NEGOCIOS, EMPRENDIM Y SOCIEDAD",
-          "profesor": "JOSE JAVIER MEDRANO PEREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ADM-16608-PRINCIPIOS DE MERCADOTECNIA": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-16608-PRINCIPIOS DE MERCADOTECNIA",
-          "profesor": "JOSE JAVIER MEDRANO PEREZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
             "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ADM-16731-FUNDAMENTOS DE MERCADOTECNIA": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-16731-FUNDAMENTOS DE MERCADOTECNIA",
-          "profesor": "JOSE JAVIER MEDRANO PEREZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MARIA DE LA CRUZ TORRES MANTECON": {
-    "link": "https://www.misprofesores.com/profesores/Marycruz-Torres-Mantecon_20290",
-    "general": 7.381,
-    "n": 42,
-    "grupos": {
-      "ADM-14401-COMPORTAMIENTO HUMANO, I": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-14401-COMPORTAMIENTO HUMANO, I",
-          "profesor": "MARIA DE LA CRUZ TORRES MANTECON",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-14405-ESTRUC.,PROC. Y COMPORT.ORG I",
-          "profesor": "MARIA DE LA CRUZ TORRES MANTECON",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-14431-COMPORTAMIENTO ORGANIZACIONAL",
-          "profesor": "MARIA DE LA CRUZ TORRES MANTECON",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ]
     }
@@ -1674,8 +3767,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -1691,8 +3784,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -1712,8 +3805,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         },
@@ -1727,131 +3820,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "MARIANA CONTRERAS AREVALO": {
-    "link": "https://www.misprofesores.com/profesores/Mariana-Contreras-Ar\u00e9valo_120948",
-    "general": 10.0,
-    "n": 2,
-    "grupos": {
-      "ADM-14413-DESAR. DE HABILID. GERENCIALES": [
-        {
-          "grupo": "003",
-          "nombre": "ADM-14413-DESAR. DE HABILID. GERENCIALES",
-          "profesor": "MARIANA CONTRERAS AREVALO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "ADM-14413-DESAR. DE HABILID. GERENCIALES",
-          "profesor": "MARIANA CONTRERAS AREVALO",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "JULIETA MARIA SARRALDE VERA": {
-    "link": "https://www.misprofesores.com/profesores/Julieta-Mar\u00eda-Sarralde-Vera_10718",
-    "general": 7.1642,
-    "n": 67,
-    "grupos": {
-      "ADM-15501-FINANZAS, I": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15501-FINANZAS, I",
-          "profesor": "JULIETA MARIA SARRALDE VERA",
-          "creditos": "7",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ADM-15561-FINANZAS EN LOS NEGOCIOS I": [
-        {
-          "grupo": "002",
-          "nombre": "ADM-15561-FINANZAS EN LOS NEGOCIOS I",
-          "profesor": "JULIETA MARIA SARRALDE VERA",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ADM-15750-FINANZAS Y SISTEM FINANC. MEX.": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15750-FINANZAS Y SISTEM FINANC. MEX.",
-          "profesor": "JULIETA MARIA SARRALDE VERA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JULIETA IRMA GUIZA PEREZ": {
-    "link": "https://www.misprofesores.com/profesores/Julieta-Irma-Guiza-P\u00e9rez_10729",
-    "general": 5.2353,
-    "n": 34,
-    "grupos": {
-      "ADM-15501-FINANZAS, I": [
-        {
-          "grupo": "002",
-          "nombre": "ADM-15501-FINANZAS, I",
-          "profesor": "JULIETA IRMA GUIZA PEREZ",
-          "creditos": "7",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
         }
       ]
     }
@@ -1872,8 +3844,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         },
@@ -1887,8 +3859,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -1904,8 +3876,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         },
@@ -1919,8 +3891,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -1943,8 +3915,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         },
@@ -1958,8 +3930,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -1970,15 +3942,15 @@ let profesores={
           "nombre": "ADM-15562-FINANZAS EN LOS NEGOCIOS II",
           "profesor": "MARIA DE LAS MERCEDES ADAMUZ PE\u00d1A",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "11:30-13:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "ADM-15593-INGENIERIA FINANCIERA": [
@@ -1992,8 +3964,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         },
@@ -2007,8 +3979,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -2026,33 +3998,18 @@ let profesores={
           "nombre": "ADM-15507-FUNDAMENTOS DE FINANZAS",
           "profesor": "JULIANA GUDI\u00d1O ANTILLON",
           "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-15507-FUNDAMENTOS DE FINANZAS",
-          "profesor": "JULIANA GUDI\u00d1O ANTILLON",
-          "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "ADM-15507-FUNDAMENTOS DE FINANZAS",
           "profesor": "JULIANA GUDI\u00d1O ANTILLON",
           "creditos": "6",
@@ -2061,10 +4018,25 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "ADM-15507-FUNDAMENTOS DE FINANZAS",
+          "profesor": "JULIANA GUDI\u00d1O ANTILLON",
+          "creditos": "6",
+          "horario": "13:00-14:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ]
     }
@@ -2080,14 +4052,14 @@ let profesores={
           "nombre": "ADM-15514-ADMON. DE PORTAF. DE INVERSION",
           "profesor": "PEDRO ANGEL GARCIA ARES",
           "creditos": "6",
-          "horario": "10:00-13:00",
+          "horario": "11:30-14:30",
           "dias": [
-            "LU"
+            "MA"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "14:30"
         }
       ]
     }
@@ -2108,8 +4080,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -2132,8 +4104,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         },
@@ -2147,8 +4119,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -2166,30 +4138,30 @@ let profesores={
           "nombre": "ADM-15522-TEORIA DE LAS FINANZAS",
           "profesor": "FERNANDO DIEGO PEREZ CERVANTES",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         },
         {
           "grupo": "002",
           "nombre": "ADM-15522-TEORIA DE LAS FINANZAS",
           "profesor": "FERNANDO DIEGO PEREZ CERVANTES",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "ADM-15760-SEMINARIO TIT": [
@@ -2202,10 +4174,68 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "22:00"
+        }
+      ]
+    }
+  },
+  "FELIX HEINRICH ALBERT MATTHYS": {
+    "link": "https://www.misprofesores.com/profesores/Felix-Heinrich-Matthys_117315",
+    "general": 4.875,
+    "n": 8,
+    "grupos": {
+      "ADM-15528-INSTRUMENTOS FINANCIEROS": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15528-INSTRUMENTOS FINANCIEROS",
+          "profesor": "FELIX HEINRICH ALBERT MATTHYS",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-15564-RENTA FIJA Y DERIVADOS": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15564-RENTA FIJA Y DERIVADOS",
+          "profesor": "FELIX HEINRICH ALBERT MATTHYS",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-15571-RENTA FIJA": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15571-RENTA FIJA",
+          "profesor": "FELIX HEINRICH ALBERT MATTHYS",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -2221,46 +4251,30 @@ let profesores={
           "nombre": "ADM-15531-MERCADOS E INSTITUCS. FINANCS.",
           "profesor": "ANURAG SINGH",
           "creditos": "6",
-          "horario": "11:30-14:30",
+          "horario": "19:00-22:00",
           "dias": [
-            "MA"
+            "JU"
           ],
-          "salon": "PF104",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "14:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ],
-      "ADM-15560-INTRO A FINA E INTERMED FINANC": [
+      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
         {
-          "grupo": "001",
-          "nombre": "ADM-15560-INTRO A FINA E INTERMED FINANC",
+          "grupo": "005",
+          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
           "profesor": "ANURAG SINGH",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "19:00-22:00",
           "dias": [
-            "MA",
             "JU"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "004",
-          "nombre": "ADM-15560-INTRO A FINA E INTERMED FINANC",
-          "profesor": "ANURAG SINGH",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ]
     }
@@ -2281,8 +4295,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
@@ -2296,8 +4310,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -2315,30 +4329,13 @@ let profesores={
           "nombre": "ADM-15532-FINANZAS CORPORATIVAS",
           "profesor": "RENATA HERRERIAS FRANCO",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ADM-15561-FINANZAS EN LOS NEGOCIOS I": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15561-FINANZAS EN LOS NEGOCIOS I",
-          "profesor": "RENATA HERRERIAS FRANCO",
-          "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -2356,30 +4353,30 @@ let profesores={
           "nombre": "ADM-15533-MODELOS FINANCIEROS I",
           "profesor": "MATHIAS JOSEF SCHNEIDER",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         },
         {
           "grupo": "002",
           "nombre": "ADM-15533-MODELOS FINANCIEROS I",
           "profesor": "MATHIAS JOSEF SCHNEIDER",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ADM-15535-DERIVADOS": [
@@ -2388,19 +4385,51 @@ let profesores={
           "nombre": "ADM-15535-DERIVADOS",
           "profesor": "MATHIAS JOSEF SCHNEIDER",
           "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        },
+        {
+          "grupo": "002",
+          "nombre": "ADM-15535-DERIVADOS",
+          "profesor": "MATHIAS JOSEF SCHNEIDER",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "ADM-15565-MODEL FINANC Y ADMON DE RIESG": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15565-MODEL FINANC Y ADMON DE RIESG",
+          "profesor": "MATHIAS JOSEF SCHNEIDER",
+          "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         },
         {
           "grupo": "002",
-          "nombre": "ADM-15535-DERIVADOS",
+          "nombre": "ADM-15565-MODEL FINANC Y ADMON DE RIESG",
           "profesor": "MATHIAS JOSEF SCHNEIDER",
           "creditos": "6",
           "horario": "10:00-11:30",
@@ -2408,8 +4437,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -2432,8 +4461,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         },
@@ -2447,42 +4476,27 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
       ],
       "ADM-15560-INTRO A FINA E INTERMED FINANC": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "ADM-15560-INTRO A FINA E INTERMED FINANC",
           "profesor": "JANKO HERNANDEZ CORTES",
           "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "ADM-15560-INTRO A FINA E INTERMED FINANC",
-          "profesor": "JANKO HERNANDEZ CORTES",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
         }
       ]
     }
@@ -2502,10 +4516,49 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "20:30"
+        }
+      ]
+    }
+  },
+  "DANIELA RUIZ MASSIEU SALINAS": {
+    "link": "https://www.misprofesores.com/profesores/Daniela-Ruiz-Massieu-Salinas_54674",
+    "general": 8.6538,
+    "n": 26,
+    "grupos": {
+      "ADM-15566-CAPITAL PRIVAD Y FIN EMPRENDED": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15566-CAPITAL PRIVAD Y FIN EMPRENDED",
+          "profesor": "DANIELA RUIZ MASSIEU SALINAS",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
+          "profesor": "DANIELA RUIZ MASSIEU SALINAS",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -2520,26 +4573,26 @@ let profesores={
           "creditos": "6",
           "horario": "17:30-20:30",
           "dias": [
-            "MI"
+            "LU"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "20:30"
         }
       ],
       "ADM-15582-FINZS. CORPORA. AVANZADAS": [
         {
-          "grupo": "004",
+          "grupo": "003",
           "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
           "profesor": "DONGHAN RYU",
           "creditos": "6",
           "horario": "17:30-20:30",
           "dias": [
-            "MI"
+            "LU"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "20:30"
         }
@@ -2554,14 +4607,14 @@ let profesores={
           "nombre": "ADM-15569-MODELAJE PARA CONTA Y FINANZAS",
           "profesor": "JESUS RODRIGO FENTON ONTA\u00d1ON",
           "creditos": "6",
-          "horario": "10:00-13:00",
+          "horario": "16:00-19:00",
           "dias": [
             "MA"
           ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
         },
         {
           "grupo": "002",
@@ -2570,167 +4623,48 @@ let profesores={
           "creditos": "6",
           "horario": "16:00-19:00",
           "dias": [
-            "MA"
+            "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "19:00"
         }
       ]
     }
   },
-  "FELIX HEINRICH ALBERT MATTHYS": {
-    "link": "https://www.misprofesores.com/profesores/Felix-Heinrich-Matthys_117315",
-    "general": 4.875,
-    "n": 8,
-    "grupos": {
-      "ADM-15571-RENTA FIJA": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15571-RENTA FIJA",
-          "profesor": "FELIX HEINRICH ALBERT MATTHYS",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-15571-RENTA FIJA",
-          "profesor": "FELIX HEINRICH ALBERT MATTHYS",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "JULIO SERRANO ESPINOSA": {
-    "link": "https://www.misprofesores.com/profesores/Julio-Serrano-Espinosa_139791",
-    "general": 9.0,
-    "n": 3,
-    "grupos": {
-      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
-        {
-          "grupo": "005",
-          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
-          "profesor": "JULIO SERRANO ESPINOSA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ADM-15585-CAPITAL PRIVADO": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15585-CAPITAL PRIVADO",
-          "profesor": "JULIO SERRANO ESPINOSA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "PABLO GARCIA AGUILAR": {
-    "link": "https://www.misprofesores.com/profesores/Pablo-Garc\u00eda-Aguilar_94287",
-    "general": 7.6,
-    "n": 5,
+  "HERNAN FERNANDEZ LAMADRID": {
     "grupos": {
       "ADM-15582-FINZS. CORPORA. AVANZADAS": [
         {
           "grupo": "006",
           "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
-          "profesor": "PABLO GARCIA AGUILAR",
+          "profesor": "HERNAN FERNANDEZ LAMADRID",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "19:00-22:00",
           "dias": [
-            "VI"
+            "LU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ],
-      "ADM-15630-FINANCIAMIENTO DE PROYECTOS": [
+      "ADM-15700-FINANC. DE LA INNOVAC Y CAPITA": [
         {
           "grupo": "001",
-          "nombre": "ADM-15630-FINANCIAMIENTO DE PROYECTOS",
-          "profesor": "PABLO GARCIA AGUILAR",
+          "nombre": "ADM-15700-FINANC. DE LA INNOVAC Y CAPITA",
+          "profesor": "HERNAN FERNANDEZ LAMADRID",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "19:00-22:00",
           "dias": [
-            "VI"
+            "LU"
           ],
-          "salon": "RH312",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MOISES EDUARDO RAMOS DE LA CAJIGA": {
-    "grupos": {
-      "ADM-15582-FINZS. CORPORA. AVANZADAS": [
-        {
-          "grupo": "007",
-          "nombre": "ADM-15582-FINZS. CORPORA. AVANZADAS",
-          "profesor": "MOISES EDUARDO RAMOS DE LA CAJIGA",
-          "creditos": "6",
-          "horario": "17:30-20:30",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
-        }
-      ],
-      "ADM-15610-INV.  EN ACTIVOS ALTERNATIVOS": [
-        {
-          "grupo": "001",
-          "nombre": "ADM-15610-INV.  EN ACTIVOS ALTERNATIVOS",
-          "profesor": "MOISES EDUARDO RAMOS DE LA CAJIGA",
-          "creditos": "6",
-          "horario": "17:30-20:30",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ]
     }
@@ -2746,30 +4680,32 @@ let profesores={
           "nombre": "ADM-16603-MERCADOTECNIA.,III",
           "profesor": "CECILIA MARIA ORTIZ AHLF",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-16603-MERCADOTECNIA.,III",
-          "profesor": "CECILIA MARIA ORTIZ AHLF",
-          "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
+        }
+      ],
+      "ADM-16611-COMPORTAMIENTO DEL CONSUMIDOR": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-16611-COMPORTAMIENTO DEL CONSUMIDOR",
+          "profesor": "CECILIA MARIA ORTIZ AHLF",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ADM-16644-MODELOS DE MERCADOTECNIA": [
@@ -2778,28 +4714,13 @@ let profesores={
           "nombre": "ADM-16644-MODELOS DE MERCADOTECNIA",
           "profesor": "CECILIA MARIA ORTIZ AHLF",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-16644-MODELOS DE MERCADOTECNIA",
-          "profesor": "CECILIA MARIA ORTIZ AHLF",
-          "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -2810,70 +4731,111 @@ let profesores={
           "nombre": "ADM-16735-ADMON ESTRATEGICA DE MARCAS",
           "profesor": "CECILIA MARIA ORTIZ AHLF",
           "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ADM-16735-ADMON ESTRATEGICA DE MARCAS",
-          "profesor": "CECILIA MARIA ORTIZ AHLF",
-          "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
       ]
     }
   },
-  "ANA MARIA VALDESPINO LOERA": {
+  "JOSE JAVIER MEDRANO PEREZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Javier-Medrano-P\u00e9rez_117846",
+    "general": 9.3333,
+    "n": 6,
     "grupos": {
-      "ADM-16733-ESTRATEGIAS DE MERCAD DIGITAL": [
+      "ADM-16608-PRINCIPIOS DE MERCADOTECNIA": [
         {
           "grupo": "001",
-          "nombre": "ADM-16733-ESTRATEGIAS DE MERCAD DIGITAL",
-          "profesor": "ANA MARIA VALDESPINO LOERA",
+          "nombre": "ADM-16608-PRINCIPIOS DE MERCADOTECNIA",
+          "profesor": "JOSE JAVIER MEDRANO PEREZ",
           "creditos": "6",
-          "horario": "17:30-20:30",
+          "horario": "08:30-10:00",
           "dias": [
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "ADM-16608-PRINCIPIOS DE MERCADOTECNIA",
+          "profesor": "JOSE JAVIER MEDRANO PEREZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ADM-16731-FUNDAMENTOS DE MERCADOTECNIA": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-16731-FUNDAMENTOS DE MERCADOTECNIA",
+          "profesor": "JOSE JAVIER MEDRANO PEREZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
   },
-  "MARIA JESUS LAMAS SARMIENTO": {
+  "JORGE EDUARDO ROMERO SEDAS": {
     "grupos": {
-      "ADM-16736-PUBL Y ESTR DE COMUNIC INTEGR": [
+      "ADM-16732-CREATIVID Y DESARR DE CONTENID": [
         {
           "grupo": "001",
-          "nombre": "ADM-16736-PUBL Y ESTR DE COMUNIC INTEGR",
-          "profesor": "MARIA JESUS LAMAS SARMIENTO",
-          "creditos": "6",
-          "horario": "16:00-19:00",
+          "nombre": "ADM-16732-CREATIVID Y DESARR DE CONTENID",
+          "profesor": "JORGE EDUARDO ROMERO SEDAS",
+          "creditos": "4",
+          "horario": "08:00-10:00",
           "dias": [
-            "LU"
+            "JU"
           ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "ALBERTO COLIN ARELLANO": {
+    "grupos": {
+      "ADM-16737-GESTION DEL CRECIM DEL NEGOCIO": [
+        {
+          "grupo": "001",
+          "nombre": "ADM-16737-GESTION DEL CRECIM DEL NEGOCIO",
+          "profesor": "ALBERTO COLIN ARELLANO",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -2893,8 +4855,8 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RH210",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "11:30"
         },
@@ -2907,281 +4869,10 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "PF104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "JOSE ANTONIO ZARATE CHAVIRA": {
-    "grupos": {
-      "CLE-10516-COMMUNICATION IN SPANISH I-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "CLE-10516-COMMUNICATION IN SPANISH I-LAB",
-          "profesor": "JOSE ANTONIO ZARATE CHAVIRA",
-          "creditos": "7",
-          "horario": "15:30-16:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "15:30",
-          "fin": "16:00"
-        }
-      ],
-      "CLE-10516-COMMUNICATION IN SPANISH I": [
-        {
-          "grupo": "001",
-          "nombre": "CLE-10516-COMMUNICATION IN SPANISH I",
-          "profesor": "JOSE ANTONIO ZARATE CHAVIRA",
-          "creditos": "7",
-          "horario": "14:00-15:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "14:00",
-          "fin": "15:30"
-        }
-      ]
-    }
-  },
-  "NORMA ARACELY AVILA MIRANDA": {
-    "grupos": {
-      "CLE-10517-COMMUNICATION IN SPANISH II-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II-LAB",
-          "profesor": "NORMA ARACELY AVILA MIRANDA",
-          "creditos": "7",
-          "horario": "15:30-16:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "15:30",
-          "fin": "16:00"
-        }
-      ],
-      "CLE-10517-COMMUNICATION IN SPANISH II": [
-        {
-          "grupo": "001",
-          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II",
-          "profesor": "NORMA ARACELY AVILA MIRANDA",
-          "creditos": "7",
-          "horario": "14:00-15:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "14:00",
-          "fin": "15:30"
-        }
-      ],
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "029",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "NORMA ARACELY AVILA MIRANDA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "REBECCA SOTO BUSTAMANTE": {
-    "grupos": {
-      "CLE-10517-COMMUNICATION IN SPANISH II-LAB": [
-        {
-          "grupo": "002L",
-          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II-LAB",
-          "profesor": "REBECCA SOTO BUSTAMANTE",
-          "creditos": "7",
-          "horario": "15:30-16:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "15:30",
-          "fin": "16:00"
-        }
-      ],
-      "CLE-10517-COMMUNICATION IN SPANISH II": [
-        {
-          "grupo": "002",
-          "nombre": "CLE-10517-COMMUNICATION IN SPANISH II",
-          "profesor": "REBECCA SOTO BUSTAMANTE",
-          "creditos": "7",
-          "horario": "14:00-15:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "14:00",
-          "fin": "15:30"
-        }
-      ],
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "032",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "REBECCA SOTO BUSTAMANTE",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "035",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "REBECCA SOTO BUSTAMANTE",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "ERIKA DEYANIRA BELTRAN TRENADO": {
-    "grupos": {
-      "CLE-10518-COMMUNICATION IN SPANISH III-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "CLE-10518-COMMUNICATION IN SPANISH III-LAB",
-          "profesor": "ERIKA DEYANIRA BELTRAN TRENADO",
-          "creditos": "7",
-          "horario": "15:30-16:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "15:30",
-          "fin": "16:00"
-        }
-      ],
-      "CLE-10518-COMMUNICATION IN SPANISH III": [
-        {
-          "grupo": "001",
-          "nombre": "CLE-10518-COMMUNICATION IN SPANISH III",
-          "profesor": "ERIKA DEYANIRA BELTRAN TRENADO",
-          "creditos": "7",
-          "horario": "14:00-15:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "14:00",
-          "fin": "15:30"
-        }
-      ]
-    }
-  },
-  "MARCELA RABADAN GALLARDO": {
-    "link": "https://www.misprofesores.com/profesores/Marcela-Rabad\u00e1n-Gallardo_10827",
-    "general": 9.5263,
-    "n": 19,
-    "grupos": {
-      "CLE-10603-ESTUDIA CON EXITO EN EL ITAM-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "CLE-10603-ESTUDIA CON EXITO EN EL ITAM-LAB",
-          "profesor": "MARCELA RABADAN GALLARDO",
-          "creditos": "0",
-          "horario": "14:30-16:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "14:30",
-          "fin": "16:00"
-        }
-      ],
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "004",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MARCELA RABADAN GALLARDO",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN": [
-        {
-          "grupo": "002",
-          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
-          "profesor": "MARCELA RABADAN GALLARDO",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
-          "profesor": "MARCELA RABADAN GALLARDO",
-          "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
         }
       ]
     }
@@ -3191,36 +4882,6 @@ let profesores={
     "general": 6.0755,
     "n": 53,
     "grupos": {
-      "COM-11102-ESTRUCTURAS DE DATOS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "COM-11102-ESTRUCTURAS DE DATOS-LAB",
-          "profesor": "ANDRES GOMEZ DE SILVA GARZA",
-          "creditos": "8",
-          "horario": "08:30-09:30",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "09:30"
-        },
-        {
-          "grupo": "002L",
-          "nombre": "COM-11102-ESTRUCTURAS DE DATOS-LAB",
-          "profesor": "ANDRES GOMEZ DE SILVA GARZA",
-          "creditos": "8",
-          "horario": "10:30-11:30",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "11:30"
-        }
-      ],
       "COM-11102-ESTRUCTURAS DE DATOS": [
         {
           "grupo": "001",
@@ -3236,21 +4897,6 @@ let profesores={
           "campus": "RIO HONDO",
           "inicio": "08:30",
           "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "COM-11102-ESTRUCTURAS DE DATOS",
-          "profesor": "ANDRES GOMEZ DE SILVA GARZA",
-          "creditos": "8",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
         }
       ],
       "COM-11114-ALGORITMOS Y ESTRUCT. DE DATOS-LAB": [
@@ -3259,27 +4905,27 @@ let profesores={
           "nombre": "COM-11114-ALGORITMOS Y ESTRUCT. DE DATOS-LAB",
           "profesor": "ANDRES GOMEZ DE SILVA GARZA",
           "creditos": "7",
-          "horario": "08:30-09:30",
+          "horario": "09:00-10:00",
           "dias": [
             "VI"
           ],
           "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "09:30"
+          "inicio": "09:00",
+          "fin": "10:00"
         },
         {
           "grupo": "002L",
           "nombre": "COM-11114-ALGORITMOS Y ESTRUCT. DE DATOS-LAB",
           "profesor": "ANDRES GOMEZ DE SILVA GARZA",
           "creditos": "7",
-          "horario": "10:30-11:30",
+          "horario": "10:00-11:30",
           "dias": [
             "VI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "10:30",
+          "inicio": "10:00",
           "fin": "11:30"
         }
       ],
@@ -3304,135 +4950,127 @@ let profesores={
           "nombre": "COM-11114-ALGORITMOS Y ESTRUCT. DE DATOS",
           "profesor": "ANDRES GOMEZ DE SILVA GARZA",
           "creditos": "7",
-          "horario": "10:00-11:30",
+          "horario": "11:30-13:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "COM-11308-INTR. A LA INTELIGENC ARTIFIC": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "COM-11308-INTR. A LA INTELIGENC ARTIFIC",
           "profesor": "ANDRES GOMEZ DE SILVA GARZA",
           "creditos": "6",
-          "horario": "12:00-14:00",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "PF104",
+          "salon": "RH",
           "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
       "COM-23101-INTELIGENCIA  ARTIFICIAL": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "COM-23101-INTELIGENCIA  ARTIFICIAL",
           "profesor": "ANDRES GOMEZ DE SILVA GARZA",
           "creditos": "8",
-          "horario": "12:00-14:00",
+          "horario": "16:00-18:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "PF104",
+          "salon": "RH",
           "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
   },
-  "CARLOS FERNANDO ESPONDA DARLINGTON": {
-    "link": "https://www.misprofesores.com/profesores/Carlos-Fernando-Esponda-Darlington_10851",
-    "general": 7.6071,
-    "n": 28,
+  "JOSE ALBERTO DOMINGO INCERA DIEGUEZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Alberto-Domingo-Incera-Dieguez_10871",
+    "general": 8.7059,
+    "n": 17,
     "grupos": {
-      "COM-11103-ESTRUCTURAS DE DATOS AVANZADAS-LAB": [
+      "COM-11111-ORG. Y ARQ. DE COMPUTADORAS": [
         {
-          "grupo": "001L",
-          "nombre": "COM-11103-ESTRUCTURAS DE DATOS AVANZADAS-LAB",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
+          "grupo": "001",
+          "nombre": "COM-11111-ORG. Y ARQ. DE COMPUTADORAS",
+          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH",
+          "campus": "RIO HONDO",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "COM-12104-VISUALIZACION DE INFORMACION": [
+        {
+          "grupo": "001",
+          "nombre": "COM-12104-VISUALIZACION DE INFORMACION",
+          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "12:30-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
-      "COM-11103-ESTRUCTURAS DE DATOS AVANZADAS": [
+      "COM-23114-ARQ. PARA GDES VOLUM. DE DATOS": [
         {
           "grupo": "001",
-          "nombre": "COM-11103-ESTRUCTURAS DE DATOS AVANZADAS",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
+          "nombre": "COM-23114-ARQ. PARA GDES VOLUM. DE DATOS",
+          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
           "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "COM-11112-ESTRUCTURAS DE DATOS AVANZADAS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "COM-11112-ESTRUCTURAS DE DATOS AVANZADAS-LAB",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
-          "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "10:00",
+          "fin": "11:30"
         }
-      ],
-      "COM-11112-ESTRUCTURAS DE DATOS AVANZADAS": [
-        {
-          "grupo": "001",
-          "nombre": "COM-11112-ESTRUCTURAS DE DATOS AVANZADAS",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
+      ]
+    }
+  },
+  "MARCO ANTONIO MORALES AGUIRRE": {
+    "link": "https://www.misprofesores.com/profesores/Marco-Antonio-Morales-Aguirre_10872",
+    "general": 4.8519,
+    "n": 27,
+    "grupos": {
       "COM-11113-ANAL ALGORITM Y COMPLEJ COMPUT-LAB": [
         {
           "grupo": "001L",
           "nombre": "COM-11113-ANAL ALGORITM Y COMPLEJ COMPUT-LAB",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
+          "profesor": "MARCO ANTONIO MORALES AGUIRRE",
           "creditos": "7",
           "horario": "12:00-13:00",
           "dias": [
-            "JU"
+            "VI"
           ],
-          "salon": "RHCC302",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
           "inicio": "12:00",
           "fin": "13:00"
@@ -3442,57 +5080,57 @@ let profesores={
         {
           "grupo": "001",
           "nombre": "COM-11113-ANAL ALGORITM Y COMPLEJ COMPUT",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
+          "profesor": "MARCO ANTONIO MORALES AGUIRRE",
           "creditos": "7",
-          "horario": "11:30-13:00",
+          "horario": "07:00-08:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ],
-      "COM-15126-CCIA DATOS Y TRANSF DE LA SOC": [
+      "COM-23701-APRENDIZAJE DE MAQUINA": [
         {
           "grupo": "001",
-          "nombre": "COM-15126-CCIA DATOS Y TRANSF DE LA SOC",
-          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
-          "creditos": "2",
-          "horario": "09:00-11:00",
+          "nombre": "COM-23701-APRENDIZAJE DE MAQUINA",
+          "profesor": "MARCO ANTONIO MORALES AGUIRRE",
+          "creditos": "6",
+          "horario": "08:30-10:00",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
   },
-  "JOSE RAMON RIOS SANCHEZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Ram\u00f3n-R\u00edos-S\u00e1nchez_10854",
-    "general": 8.3333,
-    "n": 18,
+  "CARLOS FERNANDO ESPONDA DARLINGTON": {
+    "link": "https://www.misprofesores.com/profesores/Carlos-Fernando-Esponda-Darlington_10851",
+    "general": 7.6071,
+    "n": 28,
     "grupos": {
-      "COM-11107-ORG. Y PROGRAM.DE COMPUTADORAS": [
+      "COM-11113-ANAL ALGORITM Y COMPLEJ COMPUT": [
         {
-          "grupo": "001",
-          "nombre": "COM-11107-ORG. Y PROGRAM.DE COMPUTADORAS",
-          "profesor": "JOSE RAMON RIOS SANCHEZ",
-          "creditos": "8",
-          "horario": "07:00-09:00",
+          "grupo": "002",
+          "nombre": "COM-11113-ANAL ALGORITM Y COMPLEJ COMPUT",
+          "profesor": "CARLOS FERNANDO ESPONDA DARLINGTON",
+          "creditos": "7",
+          "horario": "11:00-12:00",
           "dias": [
-            "LU",
-            "MI"
+            "JU"
           ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
         }
       ]
     }
@@ -3508,49 +5146,15 @@ let profesores={
           "nombre": "COM-11302-ALGORITMICA Y PROGRAMACION",
           "profesor": "LETICIA RENTERIA FERRAN",
           "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        }
-      ],
-      "COM-16303-MODELADO COMPUT. PARA NEGOCIOS": [
-        {
-          "grupo": "001",
-          "nombre": "COM-16303-MODELADO COMPUT. PARA NEGOCIOS",
-          "profesor": "LETICIA RENTERIA FERRAN",
-          "creditos": "9",
-          "horario": "12:00-14:00",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ],
-      "COM-16414-APLIC. TI EN LOS NEGOCIOS": [
-        {
-          "grupo": "002",
-          "nombre": "COM-16414-APLIC. TI EN LOS NEGOCIOS",
-          "profesor": "LETICIA RENTERIA FERRAN",
-          "creditos": "6",
-          "horario": "12:00-13:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -3560,74 +5164,35 @@ let profesores={
     "general": 10.0,
     "n": 3,
     "grupos": {
-      "COM-11304-PROGRAMACION AVANZADA": [
-        {
-          "grupo": "001",
-          "nombre": "COM-11304-PROGRAMACION AVANZADA",
-          "profesor": "JUAN SALVADOR MARMOL YAHYA",
-          "creditos": "6",
-          "horario": "18:00-21:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "PAULINA BUSTOS ARELLANO": {
-    "link": "https://www.misprofesores.com/profesores/Paulina-Bustos-Arellano_172159",
-    "general": 10.0,
-    "n": 2,
-    "grupos": {
       "COM-11308-INTR. A LA INTELIGENC ARTIFIC": [
         {
           "grupo": "001",
           "nombre": "COM-11308-INTR. A LA INTELIGENC ARTIFIC",
-          "profesor": "PAULINA BUSTOS ARELLANO",
+          "profesor": "JUAN SALVADOR MARMOL YAHYA",
           "creditos": "6",
-          "horario": "07:00-09:00",
+          "horario": "07:00-08:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "PF101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
           "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ],
-      "COM-22104-INGENIERIA DE SOFTWARE": [
-        {
-          "grupo": "001",
-          "nombre": "COM-22104-INGENIERIA DE SOFTWARE",
-          "profesor": "PAULINA BUSTOS ARELLANO",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
+          "fin": "08:30"
         }
       ],
       "COM-23101-INTELIGENCIA  ARTIFICIAL": [
         {
           "grupo": "001",
           "nombre": "COM-23101-INTELIGENCIA  ARTIFICIAL",
-          "profesor": "PAULINA BUSTOS ARELLANO",
+          "profesor": "JUAN SALVADOR MARMOL YAHYA",
           "creditos": "8",
           "horario": "07:00-09:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "PF101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "09:00"
@@ -3639,19 +5204,19 @@ let profesores={
     "grupos": {
       "COM-11308-INTR. A LA INTELIGENC ARTIFIC": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "COM-11308-INTR. A LA INTELIGENC ARTIFIC",
           "profesor": "MARIO VAZQUEZ CORTE",
           "creditos": "6",
-          "horario": "16:00-18:00",
+          "horario": "12:00-13:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC202",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "inicio": "12:00",
+          "fin": "13:30"
         }
       ],
       "COM-12103-FUENTES DE DATOS": [
@@ -3660,40 +5225,40 @@ let profesores={
           "nombre": "COM-12103-FUENTES DE DATOS",
           "profesor": "MARIO VAZQUEZ CORTE",
           "creditos": "6",
-          "horario": "19:00-20:30",
+          "horario": "18:00-19:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
         }
       ],
       "COM-23101-INTELIGENCIA  ARTIFICIAL": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "COM-23101-INTELIGENCIA  ARTIFICIAL",
           "profesor": "MARIO VAZQUEZ CORTE",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "12:00-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC202",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ]
     }
   },
   "ALEXANDER PERELMAN ARCQ": {
     "link": "https://www.misprofesores.com/profesores/Alexander-Perelman_195099",
-    "general": 0.0,
-    "n": 0,
+    "general": 10.0,
+    "n": 1,
     "grupos": {
       "COM-11310-I.A. AGENTICA Y DES. ASISTIDO": [
         {
@@ -3705,7 +5270,23 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RHCC201",
+          "salon": "RHCC202",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "COM-12102-ANALISIS Y DIS. DE SIS.DE INFO": [
+        {
+          "grupo": "001",
+          "nombre": "COM-12102-ANALISIS Y DIS. DE SIS.DE INFO",
+          "profesor": "ALEXANDER PERELMAN ARCQ",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "10:00"
@@ -3713,146 +5294,43 @@ let profesores={
       ]
     }
   },
-  "ALEJANDRA FLORES MOSRI": {
-    "link": "https://www.misprofesores.com/profesores/Alejandra-Flores-Mosri_20881",
-    "general": 7.9655,
-    "n": 29,
+  "ANA LIDIA FRANZONI VELAZQUEZ": {
+    "link": "https://www.misprofesores.com/profesores/Ana-Lidia-Franzoni-Vel\u00e1zquez_10856",
+    "general": 8.2264,
+    "n": 53,
     "grupos": {
       "COM-12101-BASES DE DATOS": [
         {
           "grupo": "001",
           "nombre": "COM-12101-BASES DE DATOS",
-          "profesor": "ALEJANDRA FLORES MOSRI",
+          "profesor": "ANA LIDIA FRANZONI VELAZQUEZ",
           "creditos": "8",
-          "horario": "07:00-09:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "MARCO AUGUSTO VASQUEZ BELTRAN": {
-    "grupos": {
-      "COM-12101-BASES DE DATOS": [
-        {
-          "grupo": "002",
-          "nombre": "COM-12101-BASES DE DATOS",
-          "profesor": "MARCO AUGUSTO VASQUEZ BELTRAN",
-          "creditos": "8",
-          "horario": "12:00-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ],
-      "COM-22102-BASES DE DATOS NO RELACIONALES": [
-        {
-          "grupo": "001",
-          "nombre": "COM-22102-BASES DE DATOS NO RELACIONALES",
-          "profesor": "MARCO AUGUSTO VASQUEZ BELTRAN",
-          "creditos": "6",
-          "horario": "17:30-20:30",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "FELIPE LOPEZ GAMINO": {
-    "link": "https://www.misprofesores.com/profesores/Felipe-L\u00f3pez-Gamino_10845",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "COM-12101-BASES DE DATOS": [
-        {
-          "grupo": "003",
-          "nombre": "COM-12101-BASES DE DATOS",
-          "profesor": "FELIPE LOPEZ GAMINO",
-          "creditos": "8",
-          "horario": "18:00-20:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
-        }
-      ]
-    }
-  },
-  "JOSE ALBERTO DOMINGO INCERA DIEGUEZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Alberto-Domingo-Incera-Dieguez_10871",
-    "general": 8.7059,
-    "n": 17,
-    "grupos": {
-      "COM-12104-VISUALIZACION DE INFORMACION": [
-        {
-          "grupo": "001",
-          "nombre": "COM-12104-VISUALIZACION DE INFORMACION",
-          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        }
-      ],
-      "COM-23114-ARQ. PARA GDES VOLUM. DE DATOS": [
-        {
-          "grupo": "001",
-          "nombre": "COM-23114-ARQ. PARA GDES VOLUM. DE DATOS",
-          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
-          "creditos": "6",
-          "horario": "12:30-14:00",
+          "horario": "10:00-12:00",
           "dias": [
             "MA",
             "JU"
           ],
           "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ],
-      "COM-25708-TOPICOS AV. DE CIBERSEGURIDAD": [
+      "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "001",
-          "nombre": "COM-25708-TOPICOS AV. DE CIBERSEGURIDAD",
-          "profesor": "JOSE ALBERTO DOMINGO INCERA DIEGUEZ",
+          "grupo": "011",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "ANA LIDIA FRANZONI VELAZQUEZ",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "12:00-13:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH203",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "inicio": "12:00",
+          "fin": "13:30"
         }
       ]
     }
@@ -3870,8 +5348,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "09:00"
         }
@@ -3882,15 +5360,63 @@ let profesores={
           "nombre": "COM-16414-APLIC. TI EN LOS NEGOCIOS",
           "profesor": "ISRAEL LOPEZ AVILA",
           "creditos": "6",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "RODOLFO CONDE MARTINEZ": {
+    "link": "https://www.misprofesores.com/profesores/Rodolfo-Conde-martinez_90450",
+    "general": 8.8,
+    "n": 20,
+    "grupos": {
+      "COM-14101-FUNDAMENTOS MAT. DE LA COMPU.": [
+        {
+          "grupo": "001",
+          "nombre": "COM-14101-FUNDAMENTOS MAT. DE LA COMPU.",
+          "profesor": "RODOLFO CONDE MARTINEZ",
+          "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF101",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
+        }
+      ]
+    }
+  },
+  "JOSE RAMON RIOS SANCHEZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Ram\u00f3n-R\u00edos-S\u00e1nchez_10854",
+    "general": 8.3333,
+    "n": 18,
+    "grupos": {
+      "COM-14104-SISTEMAS OPERATIVOS": [
+        {
+          "grupo": "001",
+          "nombre": "COM-14104-SISTEMAS OPERATIVOS",
+          "profesor": "JOSE RAMON RIOS SANCHEZ",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHCC102",
+          "campus": "RIO HONDO",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ]
     }
@@ -3903,70 +5429,32 @@ let profesores={
           "nombre": "COM-14105-ALGORITMOS NUM. POR COMPU.",
           "profesor": "MARCELO CARLOS MEJIA OLVERA",
           "creditos": "6",
-          "horario": "09:00-10:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "COM-14117-SIST. OPERAT. Y PROGR. DE SIST": [
-        {
-          "grupo": "001",
-          "nombre": "COM-14117-SIST. OPERAT. Y PROGR. DE SIST",
-          "profesor": "MARCELO CARLOS MEJIA OLVERA",
-          "creditos": "8",
-          "horario": "07:00-09:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "ALBERTO ELIAS PETRILLI BARCELO": {
-    "grupos": {
-      "COM-14106-GRAFICAS POR COMPUTADORA": [
-        {
-          "grupo": "001",
-          "nombre": "COM-14106-GRAFICAS POR COMPUTADORA",
-          "profesor": "ALBERTO ELIAS PETRILLI BARCELO",
-          "creditos": "6",
-          "horario": "18:00-19:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
-        }
-      ],
-      "COM-22108-MINERIA Y ANALISIS DE DATOS": [
-        {
-          "grupo": "002",
-          "nombre": "COM-22108-MINERIA Y ANALISIS DE DATOS",
-          "profesor": "ALBERTO ELIAS PETRILLI BARCELO",
-          "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "COM-16306-RAZONAMIENTO ALGORITMICO": [
+        {
+          "grupo": "002",
+          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "profesor": "MARCELO CARLOS MEJIA OLVERA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC202",
+          "campus": "RIO HONDO",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -3987,14 +5475,16 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
-        },
+        }
+      ],
+      "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "002",
-          "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
+          "grupo": "005",
+          "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "XOCHITL CHAVARRIA CRUZ",
           "creditos": "6",
           "horario": "07:00-08:30",
@@ -4002,8 +5492,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -4019,7 +5509,7 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
@@ -4034,7 +5524,7 @@ let profesores={
     "grupos": {
       "COM-14113-FUNDAMENTOS DE PROGRAMACION": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
           "profesor": "MONICA ZAVALA ESTRADA",
           "creditos": "6",
@@ -4043,13 +5533,13 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "08:30",
           "fin": "10:00"
         },
         {
-          "grupo": "004",
+          "grupo": "003",
           "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
           "profesor": "MONICA ZAVALA ESTRADA",
           "creditos": "6",
@@ -4058,7 +5548,24 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "PF104",
+          "salon": "RHCC202",
+          "campus": "RIO HONDO",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "COM-16306-RAZONAMIENTO ALGORITMICO": [
+        {
+          "grupo": "003",
+          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "profesor": "MONICA ZAVALA ESTRADA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
           "inicio": "08:30",
           "fin": "10:00"
@@ -4073,7 +5580,7 @@ let profesores={
     "grupos": {
       "COM-14113-FUNDAMENTOS DE PROGRAMACION": [
         {
-          "grupo": "005",
+          "grupo": "004",
           "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
           "profesor": "IRMA LOZANO MENDICUTI",
           "creditos": "6",
@@ -4082,42 +5589,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
           "inicio": "10:00",
           "fin": "11:30"
-        },
-        {
-          "grupo": "008",
-          "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
-          "profesor": "IRMA LOZANO MENDICUTI",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "011",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "IRMA LOZANO MENDICUTI",
-          "creditos": "6",
-          "horario": "12:00-13:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
         }
       ]
     }
@@ -4129,24 +5604,24 @@ let profesores={
     "grupos": {
       "COM-14113-FUNDAMENTOS DE PROGRAMACION": [
         {
-          "grupo": "006",
+          "grupo": "005",
           "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
           "profesor": "SILVIA RIOS MAGOS",
           "creditos": "6",
-          "horario": "13:00-14:30",
+          "horario": "12:30-14:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
       "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "008",
+          "grupo": "013",
           "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "SILVIA RIOS MAGOS",
           "creditos": "6",
@@ -4159,64 +5634,6 @@ let profesores={
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "019",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "SILVIA RIOS MAGOS",
-          "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        }
-      ]
-    }
-  },
-  "ALBERTO ISAAC RAMIREZ PEREZ": {
-    "link": "https://www.misprofesores.com/profesores/Alberto-Isaac-Ramirez-Perez_67481",
-    "general": 8.5714,
-    "n": 21,
-    "grupos": {
-      "COM-14113-FUNDAMENTOS DE PROGRAMACION": [
-        {
-          "grupo": "007",
-          "nombre": "COM-14113-FUNDAMENTOS DE PROGRAMACION",
-          "profesor": "ALBERTO ISAAC RAMIREZ PEREZ",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "005",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "ALBERTO ISAAC RAMIREZ PEREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
         }
       ]
     }
@@ -4237,24 +5654,103 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHCC202",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "18:00",
           "fin": "19:30"
         }
       ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
+      "COM-22105-SISTEMAS DISTRIBUIDOS": [
         {
-          "grupo": "013",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "grupo": "001",
+          "nombre": "COM-22105-SISTEMAS DISTRIBUIDOS",
           "profesor": "JOSE OCTAVIO GUTIERREZ GARCIA",
-          "creditos": "6",
-          "horario": "16:00-17:30",
+          "creditos": "8",
+          "horario": "16:00-18:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC201",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ]
+    }
+  },
+  "ALBERTO ELIAS PETRILLI BARCELO": {
+    "grupos": {
+      "COM-15300-MODELOS GRAFICOS PROBABILIST.": [
+        {
+          "grupo": "001",
+          "nombre": "COM-15300-MODELOS GRAFICOS PROBABILIST.",
+          "profesor": "ALBERTO ELIAS PETRILLI BARCELO",
+          "creditos": "6",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
+        }
+      ],
+      "COM-22108-MINERIA Y ANALISIS DE DATOS": [
+        {
+          "grupo": "001",
+          "nombre": "COM-22108-MINERIA Y ANALISIS DE DATOS",
+          "profesor": "ALBERTO ELIAS PETRILLI BARCELO",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHCC201",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "10:30"
+        }
+      ]
+    }
+  },
+  "WILMER EFREN PEREIRA GONZALEZ": {
+    "link": "https://www.misprofesores.com/profesores/Wilmer-Efr\u00e9n-Pereira-Gonz\u00e1lez_142587",
+    "general": 10.0,
+    "n": 3,
+    "grupos": {
+      "COM-16203-DES. DE APLICACS. INFORMATICAS": [
+        {
+          "grupo": "001",
+          "nombre": "COM-16203-DES. DE APLICACS. INFORMATICAS",
+          "profesor": "WILMER EFREN PEREIRA GONZALEZ",
+          "creditos": "8",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC201",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "COM-23113-ALGORITM. Y SIST. BIOINSPIRADO": [
+        {
+          "grupo": "001",
+          "nombre": "COM-23113-ALGORITM. Y SIST. BIOINSPIRADO",
+          "profesor": "WILMER EFREN PEREIRA GONZALEZ",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
@@ -4273,184 +5769,103 @@ let profesores={
           "nombre": "COM-16301-HERRAMIENTAS COMPU. Y ALGORIT.",
           "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
           "creditos": "7",
-          "horario": "08:30-10:00",
+          "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "002",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC102",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "inicio": "07:00",
+          "fin": "08:30"
         },
         {
-          "grupo": "012",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
-          "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        }
-      ]
-    }
-  },
-  "JOSE ALEJANDRO JARDI RAMOS": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Jardi-Ramos_22859",
-    "general": 8.6,
-    "n": 40,
-    "grupos": {
-      "COM-16301-HERRAMIENTAS COMPU. Y ALGORIT.": [
-        {
           "grupo": "002",
           "nombre": "COM-16301-HERRAMIENTAS COMPU. Y ALGORIT.",
-          "profesor": "JOSE ALEJANDRO JARDI RAMOS",
+          "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
           "creditos": "7",
-          "horario": "11:30-13:00",
+          "horario": "10:30-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "10:30",
+          "fin": "12:00"
         }
       ],
       "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "009",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "JOSE ALEJANDRO JARDI RAMOS",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC101",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "ISABEL ESPINO GUTIERREZ": {
-    "grupos": {
-      "COM-16301-HERRAMIENTAS COMPU. Y ALGORIT.": [
-        {
-          "grupo": "003",
-          "nombre": "COM-16301-HERRAMIENTAS COMPU. Y ALGORIT.",
-          "profesor": "ISABEL ESPINO GUTIERREZ",
-          "creditos": "7",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "014",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "ISABEL ESPINO GUTIERREZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "ROSARIO EDITH GARCIA MENDIOLA": {
-    "link": "https://www.misprofesores.com/profesores/Rosario-Edith-Garc\u00eda-Mendiola_20814",
-    "general": 8.3871,
-    "n": 62,
-    "grupos": {
-      "COM-16305-GESTION DE DATOS": [
         {
           "grupo": "001",
-          "nombre": "COM-16305-GESTION DE DATOS",
-          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
+          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ],
-      "CON-10002-CONTABILIDAD INTERMEDIA, I": [
+        },
         {
-          "grupo": "002",
-          "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
-          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
-          "creditos": "8",
-          "horario": "17:30-19:30",
+          "grupo": "005",
+          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "profesor": "ANA EUGENIA DIAZ ROSI\u00d1OL",
+          "creditos": "6",
+          "horario": "10:30-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH213",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
+          "inicio": "10:30",
+          "fin": "12:00"
         }
-      ],
-      "CON-10111-CONTABILIDAD FINANCIERA I": [
+      ]
+    }
+  },
+  "JUAN FERNANDO CALDERON CABELLO": {
+    "link": "https://www.misprofesores.com/profesores/Juan-Fernando-Calder\u00f3n_74264",
+    "general": 8.3846,
+    "n": 13,
+    "grupos": {
+      "COM-16303-MODELADO COMPUT. PARA NEGOCIOS": [
         {
-          "grupo": "002",
-          "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
-          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
-          "creditos": "8",
-          "horario": "17:30-19:30",
+          "grupo": "001",
+          "nombre": "COM-16303-MODELADO COMPUT. PARA NEGOCIOS",
+          "profesor": "JUAN FERNANDO CALDERON CABELLO",
+          "creditos": "9",
+          "horario": "10:00-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH213",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "CON-16100-SISTEMAS DE INFO. CONTABLE": [
+        {
+          "grupo": "001",
+          "nombre": "CON-16100-SISTEMAS DE INFO. CONTABLE",
+          "profesor": "JUAN FERNANDO CALDERON CABELLO",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -4462,7 +5877,7 @@ let profesores={
     "grupos": {
       "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "MIROSLAVA MENDOZA VIDAL",
           "creditos": "6",
@@ -4471,10 +5886,68 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHCC202",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
+        }
+      ]
+    }
+  },
+  "ROSARIO EDITH GARCIA MENDIOLA": {
+    "link": "https://www.misprofesores.com/profesores/Rosario-Edith-Garc\u00eda-Mendiola_20814",
+    "general": 8.3871,
+    "n": 62,
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "002",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC201",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "CON-10002-CONTABILIDAD INTERMEDIA, I": [
+        {
+          "grupo": "003",
+          "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
+          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
+          "creditos": "8",
+          "horario": "17:30-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:30"
+        }
+      ],
+      "CON-10111-CONTABILIDAD FINANCIERA I": [
+        {
+          "grupo": "003",
+          "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
+          "profesor": "ROSARIO EDITH GARCIA MENDIOLA",
+          "creditos": "8",
+          "horario": "17:30-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:30"
         }
       ]
     }
@@ -4495,10 +5968,70 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHPACE",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
+        }
+      ]
+    }
+  },
+  "DAVID HUMBERTO JIMENEZ SANCHEZ": {
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "004",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "DAVID HUMBERTO JIMENEZ SANCHEZ",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ]
+    }
+  },
+  "MARGARITA OLMEDO DE LA PE\u00d1A": {
+    "link": "https://www.misprofesores.com/profesores/Margarita-Olmedo-de-la-Pe\u00f1a_36749",
+    "general": 7.7857,
+    "n": 28,
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "006",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "MARGARITA OLMEDO DE LA PE\u00d1A",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "008",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "MARGARITA OLMEDO DE LA PE\u00d1A",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -4507,25 +6040,23 @@ let profesores={
     "grupos": {
       "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "004",
+          "grupo": "007",
           "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "MARIA DE LOURDES ALICIA DOMENZAIN ORTEGA",
           "creditos": "6",
-          "horario": "09:00-10:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHCC201",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
         {
-          "grupo": "008",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "grupo": "009",
+          "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "MARIA DE LOURDES ALICIA DOMENZAIN ORTEGA",
           "creditos": "6",
           "horario": "10:30-12:00",
@@ -4533,64 +6064,51 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:30",
           "fin": "12:00"
-        },
-        {
-          "grupo": "015",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "MARIA DE LOURDES ALICIA DOMENZAIN ORTEGA",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
         }
       ]
     }
   },
-  "ANA LIDIA FRANZONI VELAZQUEZ": {
-    "link": "https://www.misprofesores.com/profesores/Ana-Lidia-Franzoni-Vel\u00e1zquez_10856",
-    "general": 8.2264,
-    "n": 53,
+  "JOSE ALEJANDRO JARDI RAMOS": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Jardi-Ramos_22859",
+    "general": 8.6,
+    "n": 40,
     "grupos": {
       "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "005",
+          "grupo": "010",
           "nombre": "COM-16305-GESTION DE DATOS",
-          "profesor": "ANA LIDIA FRANZONI VELAZQUEZ",
+          "profesor": "JOSE ALEJANDRO JARDI RAMOS",
           "creditos": "6",
-          "horario": "09:00-10:30",
+          "horario": "13:00-14:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF102",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        },
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ],
+      "COM-16306-RAZONAMIENTO ALGORITMICO": [
         {
           "grupo": "006",
-          "nombre": "COM-16305-GESTION DE DATOS",
-          "profesor": "ANA LIDIA FRANZONI VELAZQUEZ",
+          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
+          "profesor": "JOSE ALEJANDRO JARDI RAMOS",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -4599,19 +6117,91 @@ let profesores={
     "grupos": {
       "COM-16305-GESTION DE DATOS": [
         {
-          "grupo": "007",
+          "grupo": "012",
           "nombre": "COM-16305-GESTION DE DATOS",
           "profesor": "DAVID ARMANDO FARIAS HERNANDEZ",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "12:30-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC101",
+          "campus": "RIO HONDO",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "TERESITA SOLA TREJO": {
+    "link": "https://www.misprofesores.com/profesores/Teresita-Sola-Trejo_54042",
+    "general": 9.1026,
+    "n": 39,
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "014",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "TERESITA SOLA TREJO",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "FERNANDO PURON CONTRERAS": {
+    "link": "https://www.misprofesores.com/profesores/Fernando-Pur\u00f3n-Contreras_158284",
+    "general": 6.0,
+    "n": 3,
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "015",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "FERNANDO PURON CONTRERAS",
+          "creditos": "6",
+          "horario": "17:30-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF102",
+          "salon": "RHCC202",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "ALBERTO ISAAC RAMIREZ PEREZ": {
+    "link": "https://www.misprofesores.com/profesores/Alberto-Isaac-Ramirez-Perez_67481",
+    "general": 8.5714,
+    "n": 21,
+    "grupos": {
+      "COM-16305-GESTION DE DATOS": [
+        {
+          "grupo": "016",
+          "nombre": "COM-16305-GESTION DE DATOS",
+          "profesor": "ALBERTO ISAAC RAMIREZ PEREZ",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHCC202",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
@@ -4623,21 +6213,6 @@ let profesores={
     "grupos": {
       "COM-16306-RAZONAMIENTO ALGORITMICO": [
         {
-          "grupo": "001",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "JOSE CALIXTO CANO",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        },
-        {
           "grupo": "004",
           "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
           "profesor": "JOSE CALIXTO CANO",
@@ -4647,171 +6222,26 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "FABIAN ORDU\u00d1A FERREIRA": {
-    "link": "https://www.misprofesores.com/profesores/Fabian-Ordu\u00f1a-Ferreira_190579",
-    "general": 8.5,
-    "n": 2,
-    "grupos": {
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "003",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "FABIAN ORDU\u00d1A FERREIRA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "TERESITA SOLA TREJO": {
-    "link": "https://www.misprofesores.com/profesores/Teresita-Sola-Trejo_54042",
-    "general": 9.1026,
-    "n": 39,
-    "grupos": {
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "006",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "TERESITA SOLA TREJO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "COM-16412-HERR. COMP. Y PROD. EMPRESAR.": [
-        {
-          "grupo": "001",
-          "nombre": "COM-16412-HERR. COMP. Y PROD. EMPRESAR.",
-          "profesor": "TERESITA SOLA TREJO",
-          "creditos": "9",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ]
-    }
-  },
-  "FERNANDO PURON CONTRERAS": {
-    "link": "https://www.misprofesores.com/profesores/Fernando-Pur\u00f3n-Contreras_158284",
-    "general": 6.0,
-    "n": 3,
-    "grupos": {
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "007",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "FERNANDO PURON CONTRERAS",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "010",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "FERNANDO PURON CONTRERAS",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "016",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "FERNANDO PURON CONTRERAS",
-          "creditos": "6",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC202",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "PAULINA GARZA ALLENDE": {
-    "grupos": {
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "017",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "PAULINA GARZA ALLENDE",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "DAVID HUMBERTO JIMENEZ SANCHEZ": {
-    "grupos": {
-      "COM-16306-RAZONAMIENTO ALGORITMICO": [
-        {
-          "grupo": "018",
-          "nombre": "COM-16306-RAZONAMIENTO ALGORITMICO",
-          "profesor": "DAVID HUMBERTO JIMENEZ SANCHEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
           "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "SDI-13782-DISE\u00d1O Y ARQUITECT. DE REDES-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-13782-DISE\u00d1O Y ARQUITECT. DE REDES-LAB",
+          "profesor": "JOSE CALIXTO CANO",
+          "creditos": "8",
+          "horario": "11:00-13:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLREDE",
+          "campus": "RIO HONDO",
+          "inicio": "11:00",
+          "fin": "13:00"
         }
       ]
     }
@@ -4831,7 +6261,7 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC201",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "10:00"
@@ -4848,7 +6278,7 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHCC101",
+          "salon": "RHCC102",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
@@ -4856,40 +6286,60 @@ let profesores={
       ]
     }
   },
-  "SAUL CABALLERO RAMIREZ": {
+  "ALBERTO ESPINOSA GONZALEZ": {
+    "link": "https://www.misprofesores.com/profesores/Alberto-Espinosa-Gonzalez_26205",
+    "general": 7.4118,
+    "n": 17,
     "grupos": {
-      "COM-22108-MINERIA Y ANALISIS DE DATOS": [
+      "COM-16412-HERR. COMP. Y PROD. EMPRESAR.": [
         {
           "grupo": "001",
-          "nombre": "COM-22108-MINERIA Y ANALISIS DE DATOS",
-          "profesor": "SAUL CABALLERO RAMIREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
+          "nombre": "COM-16412-HERR. COMP. Y PROD. EMPRESAR.",
+          "profesor": "ALBERTO ESPINOSA GONZALEZ",
+          "creditos": "9",
+          "horario": "16:00-18:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RHCC102",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "inicio": "16:00",
+          "fin": "18:00"
         }
-      ],
-      "COM-23106-MINERIA DE DATOS": [
+      ]
+    }
+  },
+  "MARCO AUGUSTO VASQUEZ BELTRAN": {
+    "grupos": {
+      "COM-22102-BASES DE DATOS NO RELACIONALES": [
         {
           "grupo": "001",
-          "nombre": "COM-23106-MINERIA DE DATOS",
-          "profesor": "SAUL CABALLERO RAMIREZ",
+          "nombre": "COM-22102-BASES DE DATOS NO RELACIONALES",
+          "profesor": "MARCO AUGUSTO VASQUEZ BELTRAN",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "18:00-21:00",
           "dias": [
-            "LU",
-            "MI"
+            "LU"
           ],
           "salon": "RHCC102",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "inicio": "18:00",
+          "fin": "21:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "COM-22102-BASES DE DATOS NO RELACIONALES",
+          "profesor": "MARCO AUGUSTO VASQUEZ BELTRAN",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHCC101",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "19:00"
         }
       ]
     }
@@ -4899,155 +6349,62 @@ let profesores={
     "general": 10.0,
     "n": 1,
     "grupos": {
-      "COM-23106-MINERIA DE DATOS": [
+      "COM-22108-MINERIA Y ANALISIS DE DATOS": [
         {
           "grupo": "002",
+          "nombre": "COM-22108-MINERIA Y ANALISIS DE DATOS",
+          "profesor": "EDGAR FRANCISCO ROMAN RANGEL",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHCC101",
+          "campus": "RIO HONDO",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "COM-23106-MINERIA DE DATOS": [
+        {
+          "grupo": "001",
           "nombre": "COM-23106-MINERIA DE DATOS",
           "profesor": "EDGAR FRANCISCO ROMAN RANGEL",
           "creditos": "6",
-          "horario": "18:00-21:00",
+          "horario": "11:30-13:00",
           "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RHCUBIC",
+          "salon": "RHCC101",
           "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "21:00"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "JUAN MANUEL ANDRADE HERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Juan-Manuel-Andrade-Hern\u00e1ndez_108735",
-    "general": 7.0,
-    "n": 1,
+  "CLAUDIA EMILIA DE LEON PEREZ": {
+    "link": "https://www.misprofesores.com/profesores/CLAUDIA-EMILIA-DE-LEON-PEREZ_78526",
+    "general": 8.2432,
+    "n": 37,
     "grupos": {
-      "COM-23115-CIENCIA DE DATOS APLICADA I": [
+      "CON-10001-PROCESO CONTABLE": [
         {
           "grupo": "001",
-          "nombre": "COM-23115-CIENCIA DE DATOS APLICADA I",
-          "profesor": "JUAN MANUEL ANDRADE HERNANDEZ",
-          "creditos": "4",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "CLAUDIA EMILIA DE LEON PEREZ",
+          "creditos": "8",
           "horario": "07:00-09:00",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RHLI1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "MAX LUGO DELGADILLO": {
-    "grupos": {
-      "COM-23116-CIENCIA DE DATOS APLICADA II": [
-        {
-          "grupo": "001",
-          "nombre": "COM-23116-CIENCIA DE DATOS APLICADA II",
-          "profesor": "MAX LUGO DELGADILLO",
-          "creditos": "6",
-          "horario": "17:30-20:30",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHLI1",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "RODRIGO COBO OCEJO": {
-    "grupos": {
-      "COM-23122-MARK DEPORT BASADO EN DATOS": [
-        {
-          "grupo": "001",
-          "nombre": "COM-23122-MARK DEPORT BASADO EN DATOS",
-          "profesor": "RODRIGO COBO OCEJO",
-          "creditos": "6",
-          "horario": "16:00-19:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "MARCO ANTONIO MORALES AGUIRRE": {
-    "link": "https://www.misprofesores.com/profesores/Marco-Antonio-Morales-Aguirre_10872",
-    "general": 4.8519,
-    "n": 27,
-    "grupos": {
-      "COM-23701-APRENDIZAJE DE MAQUINA": [
-        {
-          "grupo": "001",
-          "nombre": "COM-23701-APRENDIZAJE DE MAQUINA",
-          "profesor": "MARCO ANTONIO MORALES AGUIRRE",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "ROSA ELENA MIRANDA SANSORES": {
-    "link": "https://www.misprofesores.com/profesores/ROSA-ELENA-MIRANDA-SANSORES_93912",
-    "general": 9.25,
-    "n": 32,
-    "grupos": {
-      "CON-10001-PROCESO CONTABLE": [
-        {
-          "grupo": "001",
-          "nombre": "CON-10001-PROCESO CONTABLE",
-          "profesor": "ROSA ELENA MIRANDA SANSORES",
-          "creditos": "8",
-          "horario": "09:00-11:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "MA. EUGENIA VILLA ESCOBOSA": {
-    "link": "https://www.misprofesores.com/profesores/Maria-Eugenia-Villa-Escobosa_168089",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "CON-10001-PROCESO CONTABLE": [
-        {
-          "grupo": "002",
-          "nombre": "CON-10001-PROCESO CONTABLE",
-          "profesor": "MA. EUGENIA VILLA ESCOBOSA",
-          "creditos": "8",
-          "horario": "12:00-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
         }
       ]
     }
@@ -5063,20 +6420,35 @@ let profesores={
           "nombre": "CON-10001-PROCESO CONTABLE",
           "profesor": "MARCELA GONZALEZ MARTINEZ",
           "creditos": "8",
-          "horario": "11:00-13:00",
+          "horario": "12:00-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "MARCELA GONZALEZ MARTINEZ",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
       "CON-10100-CONTABILIDAD, I": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "CON-10100-CONTABILIDAD, I",
           "profesor": "MARCELA GONZALEZ MARTINEZ",
           "creditos": "6",
@@ -5085,15 +6457,15 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:30"
         }
       ],
       "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
           "profesor": "MARCELA GONZALEZ MARTINEZ",
           "creditos": "6",
@@ -5102,50 +6474,46 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:30"
-        }
-      ],
-      "CON-17102-TRAYECTORIAS EN CONTADURIA": [
-        {
-          "grupo": "001",
-          "nombre": "CON-17102-TRAYECTORIAS EN CONTADURIA",
-          "profesor": "MARCELA GONZALEZ MARTINEZ",
-          "creditos": "2",
-          "horario": "13:00-14:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
         }
       ]
     }
   },
-  "CLAUDIA EMILIA DE LEON PEREZ": {
-    "link": "https://www.misprofesores.com/profesores/CLAUDIA-EMILIA-DE-LEON-PEREZ_78526",
-    "general": 8.2432,
-    "n": 37,
+  "LILIANA GUADALUPE URBINA CALLEJAS": {
     "grupos": {
       "CON-10001-PROCESO CONTABLE": [
         {
-          "grupo": "004",
+          "grupo": "005",
           "nombre": "CON-10001-PROCESO CONTABLE",
-          "profesor": "CLAUDIA EMILIA DE LEON PEREZ",
+          "profesor": "LILIANA GUADALUPE URBINA CALLEJAS",
           "creditos": "8",
-          "horario": "19:00-21:00",
+          "horario": "17:00-19:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        },
+        {
+          "grupo": "008",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "LILIANA GUADALUPE URBINA CALLEJAS",
+          "creditos": "8",
+          "horario": "17:00-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
         }
       ]
     }
@@ -5157,7 +6525,7 @@ let profesores={
     "grupos": {
       "CON-10001-PROCESO CONTABLE": [
         {
-          "grupo": "005",
+          "grupo": "007",
           "nombre": "CON-10001-PROCESO CONTABLE",
           "profesor": "ROSA MARIA ATHIE RUBIO",
           "creditos": "8",
@@ -5166,30 +6534,15 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "14:00"
-        },
-        {
-          "grupo": "006",
-          "nombre": "CON-10001-PROCESO CONTABLE",
-          "profesor": "ROSA MARIA ATHIE RUBIO",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
         }
       ],
       "CON-10100-CONTABILIDAD, I": [
         {
-          "grupo": "004",
+          "grupo": "005",
           "nombre": "CON-10100-CONTABILIDAD, I",
           "profesor": "ROSA MARIA ATHIE RUBIO",
           "creditos": "6",
@@ -5198,15 +6551,30 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
+        },
+        {
+          "grupo": "008",
+          "nombre": "CON-10100-CONTABILIDAD, I",
+          "profesor": "ROSA MARIA ATHIE RUBIO",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
       "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
         {
-          "grupo": "004",
+          "grupo": "005",
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
           "profesor": "ROSA MARIA ATHIE RUBIO",
           "creditos": "6",
@@ -5215,31 +6583,97 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
-        }
-      ]
-    }
-  },
-  "LILIANA GUADALUPE URBINA CALLEJAS": {
-    "grupos": {
-      "CON-10001-PROCESO CONTABLE": [
+        },
         {
-          "grupo": "007",
-          "nombre": "CON-10001-PROCESO CONTABLE",
-          "profesor": "LILIANA GUADALUPE URBINA CALLEJAS",
-          "creditos": "8",
-          "horario": "17:00-19:00",
+          "grupo": "008",
+          "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
+          "profesor": "ROSA MARIA ATHIE RUBIO",
+          "creditos": "6",
+          "horario": "16:00-17:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ]
+    }
+  },
+  "EDGAR DE LA ROSA CABELLO": {
+    "grupos": {
+      "CON-10001-PROCESO CONTABLE": [
+        {
+          "grupo": "009",
+          "nombre": "CON-10001-PROCESO CONTABLE",
+          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "CON-10002-CONTABILIDAD INTERMEDIA, I": [
+        {
+          "grupo": "005",
+          "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
+          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "CON-10111-CONTABILIDAD FINANCIERA I": [
+        {
+          "grupo": "005",
+          "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
+          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "CON-11001-AUDITORIA DE ESTADOS FINANCS.": [
+        {
+          "grupo": "001",
+          "nombre": "CON-11001-AUDITORIA DE ESTADOS FINANCS.",
+          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
         }
       ]
     }
@@ -5255,32 +6689,30 @@ let profesores={
           "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
           "profesor": "SANDRA PATRICIA MINABURO VILLAR",
           "creditos": "8",
-          "horario": "11:30-13:30",
+          "horario": "10:00-12:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
-        }
-      ],
-      "CON-10106-CONTABILIDAD INTERNACIONAL": [
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        },
         {
-          "grupo": "001",
-          "nombre": "CON-10106-CONTABILIDAD INTERNACIONAL",
+          "grupo": "002",
+          "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
           "profesor": "SANDRA PATRICIA MINABURO VILLAR",
-          "creditos": "6",
-          "horario": "16:00-17:30",
+          "creditos": "8",
+          "horario": "12:00-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
       "CON-10111-CONTABILIDAD FINANCIERA I": [
@@ -5289,15 +6721,30 @@ let profesores={
           "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
           "profesor": "SANDRA PATRICIA MINABURO VILLAR",
           "creditos": "8",
-          "horario": "11:30-13:30",
+          "horario": "10:00-12:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
+          "profesor": "SANDRA PATRICIA MINABURO VILLAR",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ]
     }
@@ -5309,19 +6756,19 @@ let profesores={
     "grupos": {
       "CON-10002-CONTABILIDAD INTERMEDIA, I": [
         {
-          "grupo": "003",
+          "grupo": "004",
           "nombre": "CON-10002-CONTABILIDAD INTERMEDIA, I",
           "profesor": "ANNAPAOLA LLANAS MEJIA",
           "creditos": "8",
-          "horario": "08:00-10:00",
+          "horario": "10:30-12:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:30"
         }
       ],
       "CON-10003-CONTABILIDAD INTERMEDIA, II": [
@@ -5335,27 +6782,27 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:30"
         }
       ],
       "CON-10111-CONTABILIDAD FINANCIERA I": [
         {
-          "grupo": "003",
+          "grupo": "004",
           "nombre": "CON-10111-CONTABILIDAD FINANCIERA I",
           "profesor": "ANNAPAOLA LLANAS MEJIA",
           "creditos": "8",
-          "horario": "08:00-10:00",
+          "horario": "10:30-12:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:30"
         }
       ],
       "CON-10112-CONTABILIDAD FINANCIERA II": [
@@ -5369,8 +6816,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:30"
         }
@@ -5393,8 +6840,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "12:00"
         }
@@ -5410,25 +6857,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "CON-10004-COMBINACION DE NEGOCIOS",
-          "profesor": "VIRGINIA KALIS LETAYF",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ],
       "CON-10112-CONTABILIDAD FINANCIERA II": [
@@ -5442,8 +6874,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "12:00"
         }
@@ -5459,25 +6891,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "CON-10113-FUSIONES Y ADQUISICIONES",
-          "profesor": "VIRGINIA KALIS LETAYF",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ]
     }
@@ -5498,8 +6915,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:00",
           "fin": "13:00"
         }
@@ -5515,30 +6932,46 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:00",
           "fin": "13:00"
         }
       ]
     }
   },
-  "ALEJANDRO VALENCIA MARTINEZ": {
+  "BENITO REVAH MEYOHAS": {
     "grupos": {
-      "CON-10005-ANAL. FINANCIERO DE LA EMPRESA": [
+      "CON-10004-COMBINACION DE NEGOCIOS": [
         {
-          "grupo": "001",
-          "nombre": "CON-10005-ANAL. FINANCIERO DE LA EMPRESA",
-          "profesor": "ALEJANDRO VALENCIA MARTINEZ",
+          "grupo": "002",
+          "nombre": "CON-10004-COMBINACION DE NEGOCIOS",
+          "profesor": "BENITO REVAH MEYOHAS",
           "creditos": "6",
-          "horario": "19:00-22:00",
+          "horario": "07:00-10:00",
           "dias": [
-            "LU"
+            "MA"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-10113-FUSIONES Y ADQUISICIONES": [
+        {
+          "grupo": "002",
+          "nombre": "CON-10113-FUSIONES Y ADQUISICIONES",
+          "profesor": "BENITO REVAH MEYOHAS",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -5550,7 +6983,7 @@ let profesores={
     "grupos": {
       "CON-10005-ANAL. FINANCIERO DE LA EMPRESA": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "CON-10005-ANAL. FINANCIERO DE LA EMPRESA",
           "profesor": "VICTOR MANUEL FERNANDEZ GONZALEZ ANGULO",
           "creditos": "6",
@@ -5558,10 +6991,30 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "ALEJANDRO VALENCIA MARTINEZ": {
+    "grupos": {
+      "CON-10005-ANAL. FINANCIERO DE LA EMPRESA": [
+        {
+          "grupo": "002",
+          "nombre": "CON-10005-ANAL. FINANCIERO DE LA EMPRESA",
+          "profesor": "ALEJANDRO VALENCIA MARTINEZ",
+          "creditos": "6",
+          "horario": "19:00-22:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "22:00"
         }
       ]
     }
@@ -5574,55 +7027,30 @@ let profesores={
           "nombre": "CON-10011-CONT.Y VALUAC. DE INSTR. FINAN",
           "profesor": "LIDIA VALLEJO BALDERRABANO",
           "creditos": "6",
-          "horario": "19:00-22:00",
+          "horario": "16:00-19:00",
           "dias": [
-            "LU"
+            "JU"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
-        }
-      ]
-    }
-  },
-  "MIRIAM PATRICIA HERNANDEZ GUERRERO": {
-    "link": "https://www.misprofesores.com/profesores/Miriam-Patricia-Hernandez-Guerrero_195167",
-    "general": 2.3333,
-    "n": 3,
-    "grupos": {
-      "CON-10100-CONTABILIDAD, I": [
-        {
-          "grupo": "001",
-          "nombre": "CON-10100-CONTABILIDAD, I",
-          "profesor": "MIRIAM PATRICIA HERNANDEZ GUERRERO",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
         }
       ],
-      "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
+      "CON-10012-VALUACION DE INSTRUM FINANCIER": [
         {
           "grupo": "001",
-          "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
-          "profesor": "MIRIAM PATRICIA HERNANDEZ GUERRERO",
+          "nombre": "CON-10012-VALUACION DE INSTRUM FINANCIER",
+          "profesor": "LIDIA VALLEJO BALDERRABANO",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "16:00-19:00",
           "dias": [
-            "LU",
-            "MI"
+            "JU"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
         }
       ]
     }
@@ -5634,7 +7062,7 @@ let profesores={
     "grupos": {
       "CON-10100-CONTABILIDAD, I": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "CON-10100-CONTABILIDAD, I",
           "profesor": "MARIA ANA MERCEDES GONZALEZ ARMENDARIZ",
           "creditos": "6",
@@ -5643,15 +7071,15 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:30",
           "fin": "12:00"
         }
       ],
       "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
           "profesor": "MARIA ANA MERCEDES GONZALEZ ARMENDARIZ",
           "creditos": "6",
@@ -5660,78 +7088,81 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:30",
           "fin": "12:00"
         }
       ]
     }
   },
-  "EDGAR DE LA ROSA CABELLO": {
+  "MA. EUGENIA VILLA ESCOBOSA": {
+    "link": "https://www.misprofesores.com/profesores/Maria-Eugenia-Villa-Escobosa_168089",
+    "general": 0.0,
+    "n": 0,
     "grupos": {
       "CON-10100-CONTABILIDAD, I": [
         {
-          "grupo": "005",
+          "grupo": "003",
           "nombre": "CON-10100-CONTABILIDAD, I",
-          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "profesor": "MA. EUGENIA VILLA ESCOBOSA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "11:00-12:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
         },
         {
-          "grupo": "007",
+          "grupo": "004",
           "nombre": "CON-10100-CONTABILIDAD, I",
-          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "profesor": "MA. EUGENIA VILLA ESCOBOSA",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "12:30-14:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
       "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
         {
-          "grupo": "005",
+          "grupo": "003",
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
-          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "profesor": "MA. EUGENIA VILLA ESCOBOSA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "11:00-12:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
         },
         {
-          "grupo": "007",
+          "grupo": "004",
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
-          "profesor": "EDGAR DE LA ROSA CABELLO",
+          "profesor": "MA. EUGENIA VILLA ESCOBOSA",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "12:30-14:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ]
     }
@@ -5747,15 +7178,15 @@ let profesores={
           "nombre": "CON-10100-CONTABILIDAD, I",
           "profesor": "ELIZABETH GEORGINA URRUTIA LEZAMA",
           "creditos": "6",
-          "horario": "11:00-12:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "CON-10110-FUNDAMEN. DE CONTABILID FINANC": [
@@ -5764,15 +7195,15 @@ let profesores={
           "nombre": "CON-10110-FUNDAMEN. DE CONTABILID FINANC",
           "profesor": "ELIZABETH GEORGINA URRUTIA LEZAMA",
           "creditos": "6",
-          "horario": "11:00-12:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
@@ -5788,37 +7219,32 @@ let profesores={
           "nombre": "CON-11013-CONTRALORIA",
           "profesor": "LINDA DIAZ DEL BARRIO",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "07:00-08:30",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
-          "fin": "10:00"
+          "fin": "08:30"
         }
-      ]
-    }
-  },
-  "JOSE JULIO MURCIO TREJO": {
-    "link": "https://www.misprofesores.com/profesores/Jose-Julio-Murcio-Trejo_188329",
-    "general": 6.0,
-    "n": 2,
-    "grupos": {
-      "CON-12002-COSTOS PARA TOMA DE DECISIONES": [
+      ],
+      "CON-11016-CONTR. INTERNO Y PREV DE FRAUD": [
         {
           "grupo": "001",
-          "nombre": "CON-12002-COSTOS PARA TOMA DE DECISIONES",
-          "profesor": "JOSE JULIO MURCIO TREJO",
+          "nombre": "CON-11016-CONTR. INTERNO Y PREV DE FRAUD",
+          "profesor": "LINDA DIAZ DEL BARRIO",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "07:00-08:30",
           "dias": [
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
-          "fin": "10:00"
+          "fin": "08:30"
         }
       ]
     }
@@ -5830,7 +7256,7 @@ let profesores={
     "grupos": {
       "CON-12003-ADMON. ESTRATEGICA DE COSTOS": [
         {
-          "grupo": "001",
+          "grupo": "01",
           "nombre": "CON-12003-ADMON. ESTRATEGICA DE COSTOS",
           "profesor": "SYLVIA MELJEM ENRIQUEZ DE RIVERA",
           "creditos": "6",
@@ -5839,8 +7265,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -5854,17 +7280,17 @@ let profesores={
     "grupos": {
       "CON-12003-ADMON. ESTRATEGICA DE COSTOS": [
         {
-          "grupo": "002",
+          "grupo": "02",
           "nombre": "CON-12003-ADMON. ESTRATEGICA DE COSTOS",
           "profesor": "MARIA LUISA GRUNBERGER STERN",
           "creditos": "6",
           "horario": "19:00-20:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
         }
@@ -5887,8 +7313,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
@@ -5902,8 +7328,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -5919,8 +7345,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
@@ -5934,8 +7360,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -5951,8 +7377,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
@@ -5966,27 +7392,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
-        }
-      ],
-      "CON-18002-ESTR. Y CONTROL DE RIESGOS FIN": [
-        {
-          "grupo": "001",
-          "nombre": "CON-18002-ESTR. Y CONTROL DE RIESGOS FIN",
-          "profesor": "YANIRA ROSALBA PETRIDES JIMENEZ",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
         }
       ]
     }
@@ -6007,25 +7416,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "CON-12110-CONTABILIDAD DE COSTOS P/ING.",
-          "profesor": "ETHEL SARAHAIM RAMIREZ MORALES",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
         }
       ],
       "CON-14101-CONTABILIDAD ADMINISTRATIVA,II": [
@@ -6039,25 +7433,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "CON-14101-CONTABILIDAD ADMINISTRATIVA,II",
-          "profesor": "ETHEL SARAHAIM RAMIREZ MORALES",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
         }
       ],
       "CON-14109-CONTABILIDAD GERENCIAL": [
@@ -6071,25 +7450,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "20:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "CON-14109-CONTABILIDAD GERENCIAL",
-          "profesor": "ETHEL SARAHAIM RAMIREZ MORALES",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
         }
       ]
     }
@@ -6109,8 +7473,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "11:30"
         },
@@ -6123,8 +7487,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "14:00"
         }
@@ -6143,8 +7507,8 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "18:00",
           "fin": "20:00"
         }
@@ -6166,28 +7530,60 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-15125-CONTABILIDAD FISCAL": [
+        {
+          "grupo": "001",
+          "nombre": "CON-15125-CONTABILIDAD FISCAL",
+          "profesor": "BERNARDO RAMIREZ FIGUEROA",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
       ]
     }
   },
-  "JAIME DE LEON REYES": {
+  "ANA GABRIELA VAZQUEZ VELAZQUEZ": {
     "grupos": {
       "CON-15001-IMPUESTOS CORPORATIVOS, I": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "CON-15001-IMPUESTOS CORPORATIVOS, I",
-          "profesor": "JAIME DE LEON REYES",
+          "profesor": "ANA GABRIELA VAZQUEZ VELAZQUEZ",
           "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
             "MA"
           ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ],
+      "CON-15125-CONTABILIDAD FISCAL": [
+        {
+          "grupo": "003",
+          "nombre": "CON-15125-CONTABILIDAD FISCAL",
+          "profesor": "ANA GABRIELA VAZQUEZ VELAZQUEZ",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -6209,8 +7605,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         },
@@ -6223,115 +7619,30 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "19:00"
         }
       ]
     }
   },
-  "LUIS ANTHAR GONZALEZ RODRIGUEZ": {
-    "link": "https://www.misprofesores.com/profesores/Luis-Anthar-Gonz\u00e1lez_177453",
-    "general": 8.0,
-    "n": 1,
+  "ADRIAN URBINA GALICIA": {
     "grupos": {
-      "CON-15002-IMPUESTOS CORPORATIVOS, II": [
+      "CON-15003-IMPUESTOS P/ PERSONAS FISICAS": [
         {
-          "grupo": "003",
-          "nombre": "CON-15002-IMPUESTOS CORPORATIVOS, II",
-          "profesor": "LUIS ANTHAR GONZALEZ RODRIGUEZ",
+          "grupo": "001",
+          "nombre": "CON-15003-IMPUESTOS P/ PERSONAS FISICAS",
+          "profesor": "ADRIAN URBINA GALICIA",
           "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
-            "MI"
-          ],
-          "salon": "RH112",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "ANA GABRIELA VAZQUEZ VELAZQUEZ": {
-    "grupos": {
-      "CON-15125-CONTABILIDAD FISCAL": [
-        {
-          "grupo": "001",
-          "nombre": "CON-15125-CONTABILIDAD FISCAL",
-          "profesor": "ANA GABRIELA VAZQUEZ VELAZQUEZ",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JUAN FERNANDO CALDERON CABELLO": {
-    "link": "https://www.misprofesores.com/profesores/Juan-Fernando-Calder\u00f3n_74264",
-    "general": 8.3846,
-    "n": 13,
-    "grupos": {
-      "CON-16100-SISTEMAS DE INFO. CONTABLE": [
-        {
-          "grupo": "001",
-          "nombre": "CON-16100-SISTEMAS DE INFO. CONTABLE",
-          "profesor": "JUAN FERNANDO CALDERON CABELLO",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "SDI-25916-SISTEMAS EMPRESARIALES": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-25916-SISTEMAS EMPRESARIALES",
-          "profesor": "JUAN FERNANDO CALDERON CABELLO",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "BENITO REVAH MEYOHAS": {
-    "grupos": {
-      "CON-17100-SEMINAR. DE INVEST. CONTABLE,I": [
-        {
-          "grupo": "003",
-          "nombre": "CON-17100-SEMINAR. DE INVEST. CONTABLE,I",
-          "profesor": "BENITO REVAH MEYOHAS",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
-            "MA",
-            "JU"
+            "VI"
           ],
           "salon": "",
           "campus": "",
-          "inicio": "19:00",
-          "fin": "22:00"
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -6352,8 +7663,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -6369,8 +7680,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -6386,10 +7697,26 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
+        }
+      ],
+      "CSO-19087-SEMINARIO DE INV. POLITICA G": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-19087-SEMINARIO DE INV. POLITICA G",
+          "profesor": "ERIC MAGAR MEURS",
+          "creditos": "9",
+          "horario": "11:30-14:30",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "14:30"
         }
       ]
     }
@@ -6410,8 +7737,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -6427,8 +7754,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -6444,8 +7771,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -6468,8 +7795,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -6485,8 +7812,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:30",
           "fin": "14:00"
         }
@@ -6502,8 +7829,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -6519,8 +7846,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:30",
           "fin": "14:00"
         }
@@ -6543,27 +7870,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
-        }
-      ],
-      "CSO-12013-HISTORIA POLITICA CONTEMPORAN.": [
-        {
-          "grupo": "002",
-          "nombre": "CSO-12013-HISTORIA POLITICA CONTEMPORAN.",
-          "profesor": "ALEXANDRA URIBE COUGHLAN",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
         }
       ],
       "CSO-14042-POLITICA COMPARADA III": [
@@ -6577,10 +7887,27 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
+        }
+      ],
+      "CSO-14096-TECNOLOGIA, POLITICA Y GUERRA": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-14096-TECNOLOGIA, POLITICA Y GUERRA",
+          "profesor": "ALEXANDRA URIBE COUGHLAN",
+          "creditos": "6",
+          "horario": "09:30-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
         }
       ]
     }
@@ -6596,15 +7923,32 @@ let profesores={
           "nombre": "CSO-10110-HERRAM DE ANALISIS CUANTITATIV",
           "profesor": "ADRIAN LUCARDI",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "CSO-10141-MODELOS ESTRATEG DE POLITICA": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-10141-MODELOS ESTRATEG DE POLITICA",
+          "profesor": "ADRIAN LUCARDI",
+          "creditos": "6",
+          "horario": "12:30-14:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
       "CSO-15022-ELECCION PUBLICA,II": [
@@ -6613,49 +7957,51 @@ let profesores={
           "nombre": "CSO-15022-ELECCION PUBLICA,II",
           "profesor": "ADRIAN LUCARDI",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "12:30-14:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
-      ],
-      "CSO-19081-SEMINARIO DE INV. POLITICA  A": [
+      ]
+    }
+  },
+  "ALEXA ARIANNE GONZALEZ HOLDEN": {
+    "grupos": {
+      "CSO-10111-METODOLOG POLITICA APLICADA": [
         {
           "grupo": "001",
-          "nombre": "CSO-19081-SEMINARIO DE INV. POLITICA  A",
-          "profesor": "ADRIAN LUCARDI",
-          "creditos": "9",
-          "horario": "17:30-19:00",
+          "nombre": "CSO-10111-METODOLOG POLITICA APLICADA",
+          "profesor": "ALEXA ARIANNE GONZALEZ HOLDEN",
+          "creditos": "6",
+          "horario": "07:00-10:00",
           "dias": [
-            "MA",
             "JU"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ],
-      "CSO-19086-SEMINARIO DE INV. POLITICA F": [
+      "CSO-17042-METODOL. POL. AVANZADA": [
         {
           "grupo": "001",
-          "nombre": "CSO-19086-SEMINARIO DE INV. POLITICA F",
-          "profesor": "ADRIAN LUCARDI",
+          "nombre": "CSO-17042-METODOL. POL. AVANZADA",
+          "profesor": "ALEXA ARIANNE GONZALEZ HOLDEN",
           "creditos": "9",
-          "horario": "17:30-19:00",
+          "horario": "07:00-10:00",
           "dias": [
-            "MA",
             "JU"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -6676,8 +8022,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -6693,8 +8039,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -6710,10 +8056,99 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
+        }
+      ],
+      "CSO-19081-SEMINARIO DE INV. POLITICA  A": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-19081-SEMINARIO DE INV. POLITICA  A",
+          "profesor": "ALBERTO SIMPSER MONDLAK",
+          "creditos": "9",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ]
+    }
+  },
+  "JOSE IGNACIO LANZAGORTA GARCIA": {
+    "grupos": {
+      "CSO-10130-HIST POL DE MEX EN EL SIGLO XX": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-10130-HIST POL DE MEX EN EL SIGLO XX",
+          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "CSO-12041-HISTORIA DE MEXICO, I": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-12041-HISTORIA DE MEXICO, I",
+          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "CSO-12042-HISTORIA DE MEXICO,II": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-12042-HISTORIA DE MEXICO,II",
+          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "CSO-12049-HISTORIA DE MEXICO III": [
+        {
+          "grupo": "001",
+          "nombre": "CSO-12049-HISTORIA DE MEXICO III",
+          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -6734,8 +8169,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -6751,8 +8186,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -6768,8 +8203,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -6785,15 +8220,15 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
       ],
       "CSO-15021-ELECCION PUBLICA,I": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "CSO-15021-ELECCION PUBLICA,I",
           "profesor": "JEFFREY ALLEN WELDON",
           "creditos": "6",
@@ -6802,8 +8237,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -6819,27 +8254,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "CSO-19111-SEMINARIO DE CASO": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-19111-SEMINARIO DE CASO",
-          "profesor": "JEFFREY ALLEN WELDON",
-          "creditos": "3",
-          "horario": "10:00-13:01",
-          "dias": [
-            "JU",
-            "VI"
-          ],
           "salon": "",
           "campus": "",
-          "inicio": "10:00",
-          "fin": "13:01"
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -6855,15 +8273,15 @@ let profesores={
           "nombre": "CSO-11011-TEORIA POLITICA CLASICA, I",
           "profesor": "FELIPE CURCO COBOS",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "CSO-11012-TEORIA POLITICA CLASICA, II": [
@@ -6872,14 +8290,15 @@ let profesores={
           "nombre": "CSO-11012-TEORIA POLITICA CLASICA, II",
           "profesor": "FELIPE CURCO COBOS",
           "creditos": "6",
-          "horario": "10:30-13:30",
+          "horario": "07:00-08:30",
           "dias": [
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ],
       "CSO-11021-TEORIA POLITICA CONTEMPORANEA": [
@@ -6888,278 +8307,88 @@ let profesores={
           "nombre": "CSO-11021-TEORIA POLITICA CONTEMPORANEA",
           "profesor": "FELIPE CURCO COBOS",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "PETER MATTHEW  HILLS": {
-    "link": "https://www.misprofesores.com/profesores/Peter-Matthew-HILLS_74956",
-    "general": 9.5,
-    "n": 10,
-    "grupos": {
-      "CSO-11053-POLITICA Y FILOSOFIA (OP)": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-11053-POLITICA Y FILOSOFIA (OP)",
-          "profesor": "PETER MATTHEW  HILLS",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JOSE IGNACIO LANZAGORTA GARCIA": {
-    "grupos": {
-      "CSO-12041-HISTORIA DE MEXICO, I": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-12041-HISTORIA DE MEXICO, I",
-          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "CSO-12042-HISTORIA DE MEXICO,II": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-12042-HISTORIA DE MEXICO,II",
-          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "CSO-12049-HISTORIA DE MEXICO III": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-12049-HISTORIA DE MEXICO III",
-          "profesor": "JOSE IGNACIO LANZAGORTA GARCIA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "HORACIO ALEJANDRO LARREGUY ARBESU": {
+  "VIDAL FERNANDO ROMERO LEON": {
+    "link": "https://www.misprofesores.com/profesores/Fernando-Romero-Le\u00f3n-Vidal_10799",
+    "general": 8.75,
+    "n": 16,
     "grupos": {
       "CSO-15041-ECONOMIA POLITICA, I": [
         {
           "grupo": "001",
           "nombre": "CSO-15041-ECONOMIA POLITICA, I",
-          "profesor": "HORACIO ALEJANDRO LARREGUY ARBESU",
+          "profesor": "VIDAL FERNANDO ROMERO LEON",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "CSO-15043-ECONOMIA POLITICA II": [
         {
           "grupo": "002",
           "nombre": "CSO-15043-ECONOMIA POLITICA II",
-          "profesor": "HORACIO ALEJANDRO LARREGUY ARBESU",
+          "profesor": "VIDAL FERNANDO ROMERO LEON",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
-            "VI"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ECO-10210-SEM. DE ECONOMIA APLICADA (OP)": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-10210-SEM. DE ECONOMIA APLICADA (OP)",
-          "profesor": "HORACIO ALEJANDRO LARREGUY ARBESU",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
+            "LU",
             "MI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
-      ]
-    }
-  },
-  "ANA MARIA GONZALEZ FRANCO LELO DE LARREA": {
-    "grupos": {
+      ],
       "CSO-16042-POLITICAS PUBLICAS": [
         {
           "grupo": "001",
           "nombre": "CSO-16042-POLITICAS PUBLICAS",
-          "profesor": "ANA MARIA GONZALEZ FRANCO LELO DE LARREA",
+          "profesor": "VIDAL FERNANDO ROMERO LEON",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "16:00-17:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
       "CSO-16048-TOPICOS DE POLIT. PUBLICAS I": [
         {
           "grupo": "001",
           "nombre": "CSO-16048-TOPICOS DE POLIT. PUBLICAS I",
-          "profesor": "ANA MARIA GONZALEZ FRANCO LELO DE LARREA",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "EDUARDO CLARK GARCIA DOBARGANES": {
-    "grupos": {
-      "CSO-17042-METODOL. POL. AVANZADA": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-17042-METODOL. POL. AVANZADA",
-          "profesor": "EDUARDO CLARK GARCIA DOBARGANES",
-          "creditos": "9",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "EMILIO GUTIERREZ FERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Emilio-Guti\u00e9rrez_31470",
-    "general": 6.4074,
-    "n": 27,
-    "grupos": {
-      "CSO-19073-SEMINARIO DE INV. POLITICA": [
-        {
-          "grupo": "001",
-          "nombre": "CSO-19073-SEMINARIO DE INV. POLITICA",
-          "profesor": "EMILIO GUTIERREZ FERNANDEZ",
-          "creditos": "7",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "ECO-10202-SEM. DE INVEST. ECONOMICA II": [
-        {
-          "grupo": "002",
-          "nombre": "ECO-10202-SEM. DE INVEST. ECONOMICA II",
-          "profesor": "EMILIO GUTIERREZ FERNANDEZ",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ECO-10204-SEMINARIO DE INV. ECONOMICA": [
-        {
-          "grupo": "002",
-          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
-          "profesor": "EMILIO GUTIERREZ FERNANDEZ",
-          "creditos": "9",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ECO-18101-DESARROLLO ECONOMICO I": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-18101-DESARROLLO ECONOMICO I",
-          "profesor": "EMILIO GUTIERREZ FERNANDEZ",
+          "profesor": "VIDAL FERNANDO ROMERO LEON",
           "creditos": "6",
           "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -7168,25 +8397,25 @@ let profesores={
   },
   "RAISSA FABREGAS ROBLES GIL": {
     "grupos": {
-      "CSO-19073-SEMINARIO DE INV. POLITICA": [
+      "CSO-15043-ECONOMIA POLITICA II": [
         {
-          "grupo": "002",
-          "nombre": "CSO-19073-SEMINARIO DE INV. POLITICA",
+          "grupo": "001",
+          "nombre": "CSO-15043-ECONOMIA POLITICA II",
           "profesor": "RAISSA FABREGAS ROBLES GIL",
-          "creditos": "7",
+          "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
             "VI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
       ],
       "ECO-18101-DESARROLLO ECONOMICO I": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "ECO-18101-DESARROLLO ECONOMICO I",
           "profesor": "RAISSA FABREGAS ROBLES GIL",
           "creditos": "6",
@@ -7194,8 +8423,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -7218,8 +8447,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -7234,32 +8463,25 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
-      ]
-    }
-  },
-  "MARIANA AGUILAR AGUILAR": {
-    "link": "https://www.misprofesores.com/profesores/Mariana-Aguilar-Aguilar_194993",
-    "general": 10.0,
-    "n": 1,
-    "grupos": {
-      "DER-10003-INST. DE DERECHO PUB. MEX.,I": [
+      ],
+      "DER-10113-DERECHO PUBLICO": [
         {
-          "grupo": "002",
-          "nombre": "DER-10003-INST. DE DERECHO PUB. MEX.,I",
-          "profesor": "MARIANA AGUILAR AGUILAR",
-          "creditos": "6",
-          "horario": "07:00-10:00",
+          "grupo": "001",
+          "nombre": "DER-10113-DERECHO PUBLICO",
+          "profesor": "LUIS ENRIQUE PEREDA TREJO",
+          "creditos": "9",
+          "horario": "08:30-10:00",
           "dias": [
-            "VI"
+            "MA"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         }
       ]
@@ -7276,15 +8498,15 @@ let profesores={
           "nombre": "DER-10005-DER. INTERNACIONAL PUBLICO,I",
           "profesor": "TANIA GABRIELA RODRIGUEZ HUERTA",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "DER-10006-DER. INTERNACIONAL PUBLICO,II": [
@@ -7293,31 +8515,15 @@ let profesores={
           "nombre": "DER-10006-DER. INTERNACIONAL PUBLICO,II",
           "profesor": "TANIA GABRIELA RODRIGUEZ HUERTA",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "DER-10013-FUNDAMENTOS JURIDICOS": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10013-FUNDAMENTOS JURIDICOS",
-          "profesor": "TANIA GABRIELA RODRIGUEZ HUERTA",
-          "creditos": "9",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "DER-18600-DERECHO INTERNACIONAL I": [
@@ -7326,122 +8532,13 @@ let profesores={
           "nombre": "DER-18600-DERECHO INTERNACIONAL I",
           "profesor": "TANIA GABRIELA RODRIGUEZ HUERTA",
           "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "DER-18701-DERECHO INTERNACIONAL PUBLICO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-18701-DERECHO INTERNACIONAL PUBLICO",
-          "profesor": "TANIA GABRIELA RODRIGUEZ HUERTA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "JORGE AGUILERA SUAREZ": {
-    "link": "https://www.misprofesores.com/profesores/Jorge-Aguilera-Suarez_199683",
-    "general": 5.5,
-    "n": 2,
-    "grupos": {
-      "DER-10005-DER. INTERNACIONAL PUBLICO,I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10005-DER. INTERNACIONAL PUBLICO,I",
-          "profesor": "JORGE AGUILERA SUAREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "DER-18600-DERECHO INTERNACIONAL I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-18600-DERECHO INTERNACIONAL I",
-          "profesor": "JORGE AGUILERA SUAREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "DER-18601-DERECHO INTERNACIONAL II": [
-        {
-          "grupo": "001",
-          "nombre": "DER-18601-DERECHO INTERNACIONAL II",
-          "profesor": "JORGE AGUILERA SUAREZ",
-          "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "DER-18701-DERECHO INTERNACIONAL PUBLICO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-18701-DERECHO INTERNACIONAL PUBLICO",
-          "profesor": "JORGE AGUILERA SUAREZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "DER-18802-DERECHO INTERNACIONAL PRIVADO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-18802-DERECHO INTERNACIONAL PRIVADO",
-          "profesor": "JORGE AGUILERA SUAREZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -7464,8 +8561,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -7481,8 +8578,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH212",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -7504,8 +8601,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -7520,55 +8617,10 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "EMILIO AGUILAR CASTELLANO": {
-    "grupos": {
-      "DER-10011-REGIMEN FISCAL MEXICANO (CP)": [
-        {
-          "grupo": "001",
-          "nombre": "DER-10011-REGIMEN FISCAL MEXICANO (CP)",
-          "profesor": "EMILIO AGUILAR CASTELLANO",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "MARIANA CALDERON ARAMBURU": {
-    "link": "https://www.misprofesores.com/profesores/Mariana-Calder\u00f3n-Aramburu_140257",
-    "general": 7.75,
-    "n": 4,
-    "grupos": {
-      "DER-10011-REGIMEN FISCAL MEXICANO (CP)": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10011-REGIMEN FISCAL MEXICANO (CP)",
-          "profesor": "MARIANA CALDERON ARAMBURU",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
         }
       ]
     }
@@ -7588,10 +8640,27 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "09:30"
+        }
+      ],
+      "DER-10019-DERECHO EMPRESARIAL II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-10019-DERECHO EMPRESARIAL II",
+          "profesor": "ROXANA PEREZ ARCE VALLE",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ],
       "DER-10022-DERECHO EMPRESARIAL": [
@@ -7605,66 +8674,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "INES VARGAS CHRISTLIEB": {
-    "link": "https://www.misprofesores.com/profesores/INES-VARGAS-CHRISTLIEB_99471",
-    "general": 8.8333,
-    "n": 6,
-    "grupos": {
-      "DER-10015-DERECHO EMPRESARIAL": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10015-DERECHO EMPRESARIAL",
-          "profesor": "INES VARGAS CHRISTLIEB",
-          "creditos": "9",
-          "horario": "09:00-11:30",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHLI1",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:30"
-        }
-      ],
-      "DER-10016-INTROD. AL DERECHO CORPORATIVO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10016-INTROD. AL DERECHO CORPORATIVO",
-          "profesor": "INES VARGAS CHRISTLIEB",
-          "creditos": "9",
-          "horario": "09:00-11:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHLI1",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
-        }
-      ],
-      "DER-10022-DERECHO EMPRESARIAL": [
-        {
-          "grupo": "002",
-          "nombre": "DER-10022-DERECHO EMPRESARIAL",
-          "profesor": "INES VARGAS CHRISTLIEB",
-          "creditos": "8",
-          "horario": "09:00-11:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHLI1",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
         }
       ]
     }
@@ -7684,10 +8697,27 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "11:30"
+        }
+      ],
+      "DER-10019-DERECHO EMPRESARIAL II": [
+        {
+          "grupo": "003",
+          "nombre": "DER-10019-DERECHO EMPRESARIAL II",
+          "profesor": "FRANCO ALBERTO DEL VALLE PRADO",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
         }
       ],
       "DER-10022-DERECHO EMPRESARIAL": [
@@ -7701,67 +8731,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "MARIA CRISTINA GARCIA BARRAGAN DE LA PE\u00d1A": {
-    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-Cristina-Garc\u00eda-Barrag\u00e1n-De-La-Pe\u00f1a_129390",
-    "general": 8.0,
-    "n": 5,
-    "grupos": {
-      "DER-10015-DERECHO EMPRESARIAL": [
-        {
-          "grupo": "004",
-          "nombre": "DER-10015-DERECHO EMPRESARIAL",
-          "profesor": "MARIA CRISTINA GARCIA BARRAGAN DE LA PE\u00d1A",
-          "creditos": "9",
-          "horario": "19:00-21:30",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:30"
-        }
-      ],
-      "DER-10019-DERECHO EMPRESARIAL II": [
-        {
-          "grupo": "001",
-          "nombre": "DER-10019-DERECHO EMPRESARIAL II",
-          "profesor": "MARIA CRISTINA GARCIA BARRAGAN DE LA PE\u00d1A",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ],
-      "DER-10022-DERECHO EMPRESARIAL": [
-        {
-          "grupo": "004",
-          "nombre": "DER-10022-DERECHO EMPRESARIAL",
-          "profesor": "MARIA CRISTINA GARCIA BARRAGAN DE LA PE\u00d1A",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
         }
       ]
     }
@@ -7778,8 +8751,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
@@ -7801,359 +8774,288 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
       ]
     }
   },
-  "MARIO LEONARDO PETRICIOLI RUIZ": {
-    "link": "https://www.misprofesores.com/profesores/Mario-Petricioli_159823",
-    "general": 9.0,
-    "n": 2,
+  "ROSA MARIA ROJAS VERTIZ CONTRERAS": {
+    "link": "https://www.misprofesores.com/profesores/Rosa-Mar\u00eda-Rojas-V\u00e9rtiz_84442",
+    "general": 6.04,
+    "n": 25,
     "grupos": {
       "DER-10018-DERECHO EMPRESARIAL I": [
         {
           "grupo": "001",
           "nombre": "DER-10018-DERECHO EMPRESARIAL I",
-          "profesor": "MARIO LEONARDO PETRICIOLI RUIZ",
+          "profesor": "ROSA MARIA ROJAS VERTIZ CONTRERAS",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "LUZ DEL CARMEN CARRILLO CAREAGA": {
-    "link": "https://www.misprofesores.com/profesores/Luz-del-Carmen-Carrillo-Careaga_70187",
-    "general": 7.4167,
-    "n": 12,
-    "grupos": {
-      "DER-10021-DERECHO EMPRESARIAL III": [
-        {
-          "grupo": "001",
-          "nombre": "DER-10021-DERECHO EMPRESARIAL III",
-          "profesor": "LUZ DEL CARMEN CARRILLO CAREAGA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
-      "DER-10026-DERECHO CORPORATIVO": [
+      "DER-16922-LAB. DERECHO PRIVADO (CLINICA)-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "DER-16922-LAB. DERECHO PRIVADO (CLINICA)-LAB",
+          "profesor": "ROSA MARIA ROJAS VERTIZ CONTRERAS",
+          "creditos": "2",
+          "horario": "07:00-09:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "DER-16925-LABORATORIO DE DERECHO PRIVADO": [
         {
           "grupo": "001",
-          "nombre": "DER-10026-DERECHO CORPORATIVO",
-          "profesor": "LUZ DEL CARMEN CARRILLO CAREAGA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
+          "nombre": "DER-16925-LABORATORIO DE DERECHO PRIVADO",
+          "profesor": "ROSA MARIA ROJAS VERTIZ CONTRERAS",
+          "creditos": "4",
+          "horario": "07:00-09:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
         }
       ]
     }
   },
-  "DENISE MEJAN GANEM": {
-    "link": "https://www.misprofesores.com/profesores/Denise-Mejan-Ganem_140466",
-    "general": 10.0,
-    "n": 1,
+  "LUIS MANUEL CAMP MEJAN CARRER": {
+    "link": "https://www.misprofesores.com/profesores/Luis-Manuel-Camp-Mejan-Carrer_80782",
+    "general": 8.4545,
+    "n": 11,
     "grupos": {
       "DER-10023-DERECHO FINANCIERO": [
         {
           "grupo": "001",
           "nombre": "DER-10023-DERECHO FINANCIERO",
-          "profesor": "DENISE MEJAN GANEM",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "09:00-10:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "DER-16019-DERECHO DEL SIST. FINANCIERO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-16019-DERECHO DEL SIST. FINANCIERO",
-          "profesor": "DENISE MEJAN GANEM",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "ALFONSO PASAPERA MORA": {
-    "link": "https://www.misprofesores.com/profesores/Alfonso-Pasapera-Mora_16203",
-    "general": 7.6667,
-    "n": 72,
-    "grupos": {
-      "DER-10026-DERECHO CORPORATIVO": [
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        },
         {
           "grupo": "002",
-          "nombre": "DER-10026-DERECHO CORPORATIVO",
-          "profesor": "ALFONSO PASAPERA MORA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
+          "nombre": "DER-10023-DERECHO FINANCIERO",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
+          "creditos": "6",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "DER-13504-CONTRATOS": [
         {
           "grupo": "001",
           "nombre": "DER-13504-CONTRATOS",
-          "profesor": "ALFONSO PASAPERA MORA",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
           "creditos": "8",
-          "horario": "19:00-21:00",
+          "horario": "07:00-09:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
         }
-      ]
-    }
-  },
-  "JOYCE CAROL  SADKA": {
-    "link": "https://www.misprofesores.com/profesores/Joyce-Carol-Sadka_10766",
-    "general": 5.8491,
-    "n": 53,
-    "grupos": {
-      "DER-10113-DERECHO PUBLICO": [
+      ],
+      "DER-13505-CONTRATOS": [
         {
           "grupo": "001",
-          "nombre": "DER-10113-DERECHO PUBLICO",
-          "profesor": "JOYCE CAROL  SADKA",
-          "creditos": "9",
-          "horario": "08:30-10:00",
+          "nombre": "DER-13505-CONTRATOS",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
+          "creditos": "6",
+          "horario": "07:00-08:30",
           "dias": [
-            "MA"
+            "MA",
+            "JU"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "DER-16019-DERECHO DEL SIST. FINANCIERO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-16019-DERECHO DEL SIST. FINANCIERO",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
         },
         {
           "grupo": "002",
-          "nombre": "DER-10113-DERECHO PUBLICO",
-          "profesor": "JOYCE CAROL  SADKA",
-          "creditos": "9",
-          "horario": "08:30-10:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ECO-14208-ANAL. ECON. DEL DER. II": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-14208-ANAL. ECON. DEL DER. II",
-          "profesor": "JOYCE CAROL  SADKA",
+          "nombre": "DER-16019-DERECHO DEL SIST. FINANCIERO",
+          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "JOSE LUIS HERNANDEZ SANCHEZ": {
+  "ALBERTO PUPPO": {
+    "link": "https://www.misprofesores.com/profesores/alberto-puppo_55275",
+    "general": 8.2564,
+    "n": 39,
     "grupos": {
-      "DER-10114-SEM LEG Y ETICA EN CIENC DATOS": [
+      "DER-11013-SEM.FIL.DER. GARCIA MAYNEZ (OP": [
         {
           "grupo": "001",
-          "nombre": "DER-10114-SEM LEG Y ETICA EN CIENC DATOS",
-          "profesor": "JOSE LUIS HERNANDEZ SANCHEZ",
-          "creditos": "4",
-          "horario": "10:00-12:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "ESTEBAN ALBERTO CORTES ADAME": {
-    "grupos": {
-      "DER-11107-TALLER EN BIENES Y DER REALES": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11107-TALLER EN BIENES Y DER REALES",
-          "profesor": "ESTEBAN ALBERTO CORTES ADAME",
-          "creditos": "2",
-          "horario": "07:00-09:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ],
-      "DER-11307-TALLER ESCRIT  P/ DER PRIVADO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-11307-TALLER ESCRIT  P/ DER PRIVADO",
-          "profesor": "ESTEBAN ALBERTO CORTES ADAME",
-          "creditos": "4",
-          "horario": "07:00-09:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "FRANZ ERWIN OBERARZBACHER DAVILA": {
-    "grupos": {
-      "DER-11109-TALLER DE DISER JURID EN OBLIG-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-11109-TALLER DE DISER JURID EN OBLIG-LAB",
-          "profesor": "FRANZ ERWIN OBERARZBACHER DAVILA",
-          "creditos": "2",
-          "horario": "07:00-09:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ],
-      "DER-11307-TALLER ESCRIT  P/ DER PRIVADO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11307-TALLER ESCRIT  P/ DER PRIVADO",
-          "profesor": "FRANZ ERWIN OBERARZBACHER DAVILA",
-          "creditos": "4",
-          "horario": "09:00-11:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
-        }
-      ],
-      "DER-12204-INTROD. AL DERECHO MEXICANO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-12204-INTROD. AL DERECHO MEXICANO",
-          "profesor": "FRANZ ERWIN OBERARZBACHER DAVILA",
+          "nombre": "DER-11013-SEM.FIL.DER. GARCIA MAYNEZ (OP",
+          "profesor": "ALBERTO PUPPO",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "16:00-20:00",
           "dias": [
-            "LU",
-            "MI"
+            "VI"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "20:00"
+        }
+      ],
+      "DER-11032-SEM FIL DEL DER GARCIA MAYNEZ": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11032-SEM FIL DEL DER GARCIA MAYNEZ",
+          "profesor": "ALBERTO PUPPO",
+          "creditos": "4",
+          "horario": "16:00-20:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "20:00"
+        }
+      ],
+      "DER-11206-TEOR\u00cdA DEL DERECHO II": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11206-TEOR\u00cdA DEL DERECHO II",
+          "profesor": "ALBERTO PUPPO",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "ROBERTO NIEMBRO ORTEGA": {
-    "link": "https://www.misprofesores.com/profesores/Roberto-Niembro-Ortega_104385",
-    "general": 9.25,
-    "n": 4,
+  "JULIO ANTONIO RIOS FIGUEROA": {
+    "link": "https://www.misprofesores.com/profesores/Julio-Antonio-R\u00edos-Figueroa_138047",
+    "general": 9.0,
+    "n": 3,
     "grupos": {
       "DER-11110-TALLER DISERT JURID CONSTIT. I-LAB": [
         {
           "grupo": "001L",
           "nombre": "DER-11110-TALLER DISERT JURID CONSTIT. I-LAB",
-          "profesor": "ROBERTO NIEMBRO ORTEGA",
+          "profesor": "JULIO ANTONIO RIOS FIGUEROA",
           "creditos": "2",
-          "horario": "07:00-09:00",
+          "horario": "09:00-11:00",
           "dias": [
             "LU"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
         }
       ],
       "DER-15303-DER CONST. I Y SEM DE TEO POL": [
         {
           "grupo": "001",
           "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
-          "profesor": "ROBERTO NIEMBRO ORTEGA",
+          "profesor": "JULIO ANTONIO RIOS FIGUEROA",
           "creditos": "9",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ]
+    }
+  },
+  "EMILIO AGUILAR CASTELLANO": {
+    "grupos": {
+      "DER-11111-HABILIDADES JURID. GLOBALES I": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11111-HABILIDADES JURID. GLOBALES I",
+          "profesor": "EMILIO AGUILAR CASTELLANO",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -8165,7 +9067,22 @@ let profesores={
     "grupos": {
       "DER-11111-HABILIDADES JURID. GLOBALES I": [
         {
-          "grupo": "001",
+          "grupo": "002",
+          "nombre": "DER-11111-HABILIDADES JURID. GLOBALES I",
+          "profesor": "AMRITA BAHRI",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "003",
           "nombre": "DER-11111-HABILIDADES JURID. GLOBALES I",
           "profesor": "AMRITA BAHRI",
           "creditos": "6",
@@ -8174,120 +9091,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
-        }
-      ],
-      "DER-18044-GLOBAL TRADE AND DEVELOP.": [
-        {
-          "grupo": "001",
-          "nombre": "DER-18044-GLOBAL TRADE AND DEVELOP.",
-          "profesor": "AMRITA BAHRI",
-          "creditos": "4",
-          "horario": "17:30-19:30",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
-        }
-      ]
-    }
-  },
-  "SANTIAGO TAMARIZ ACOSTA": {
-    "grupos": {
-      "DER-11112-TALLER DISERT JURID EN CONTRAT-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-11112-TALLER DISERT JURID EN CONTRAT-LAB",
-          "profesor": "SANTIAGO TAMARIZ ACOSTA",
-          "creditos": "2",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "GINA AILEEN CASTILLO RIVERO": {
-    "grupos": {
-      "DER-11113-TALLER DISERT JUR CONSTITU. II-LAB": [
-        {
-          "grupo": "002L",
-          "nombre": "DER-11113-TALLER DISERT JUR CONSTITU. II-LAB",
-          "profesor": "GINA AILEEN CASTILLO RIVERO",
-          "creditos": "2",
-          "horario": "19:00-21:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ],
-      "DER-11400-TALLER ESCRIT. P/ DER PUBLICO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-11400-TALLER ESCRIT. P/ DER PUBLICO",
-          "profesor": "GINA AILEEN CASTILLO RIVERO",
-          "creditos": "4",
-          "horario": "19:00-21:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "MICHAEL CUSTER COOK": {
-    "grupos": {
-      "DER-11114-HABILIDADES JURID. GLOBALES II-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-11114-HABILIDADES JURID. GLOBALES II-LAB",
-          "profesor": "MICHAEL CUSTER COOK",
-          "creditos": "4",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ],
-      "DER-11114-HABILIDADES JURID. GLOBALES II": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11114-HABILIDADES JURID. GLOBALES II",
-          "profesor": "MICHAEL CUSTER COOK",
-          "creditos": "4",
-          "horario": "08:30-09:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "09:00"
         }
       ]
     }
@@ -8307,8 +9114,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "12:00"
         }
@@ -8319,28 +9126,13 @@ let profesores={
           "nombre": "DER-14505-DELITOS",
           "profesor": "MARIA GUADALUPE ADRIANA ORTEGA ORTIZ",
           "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "DER-14505-DELITOS",
-          "profesor": "MARIA GUADALUPE ADRIANA ORTEGA ORTIZ",
-          "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -8351,52 +9143,15 @@ let profesores={
           "nombre": "DER-15511-DER. CONST. III Y SEM DE ARGUM",
           "profesor": "MARIA GUADALUPE ADRIANA ORTEGA ORTIZ",
           "creditos": "9",
-          "horario": "16:00-17:30",
+          "horario": "08:30-10:00",
           "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "MIGUEL ANTONIO NU\u00d1EZ VALADEZ": {
-    "grupos": {
-      "DER-11115-TALLER DISERT. JUR. CONST. III-LAB": [
-        {
-          "grupo": "002L",
-          "nombre": "DER-11115-TALLER DISERT. JUR. CONST. III-LAB",
-          "profesor": "MIGUEL ANTONIO NU\u00d1EZ VALADEZ",
-          "creditos": "2",
-          "horario": "19:00-21:00",
-          "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ],
-      "DER-15511-DER. CONST. III Y SEM DE ARGUM": [
-        {
-          "grupo": "002",
-          "nombre": "DER-15511-DER. CONST. III Y SEM DE ARGUM",
-          "profesor": "MIGUEL ANTONIO NU\u00d1EZ VALADEZ",
-          "creditos": "9",
-          "horario": "19:30-21:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "19:30",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -8413,30 +9168,10 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "LUIS ALBERTO KING MARTINEZ": {
-    "grupos": {
-      "DER-11117-HABILIDADES JURID GLOBALES III": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11117-HABILIDADES JURID GLOBALES III",
-          "profesor": "LUIS ALBERTO KING MARTINEZ",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
         }
       ]
     }
@@ -8448,24 +9183,24 @@ let profesores={
     "grupos": {
       "DER-11117-HABILIDADES JURID GLOBALES III": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "DER-11117-HABILIDADES JURID GLOBALES III",
           "profesor": "HANNAH BIRKENKOTTER",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "16:00-17:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
       "DER-11118-CONCURSOS INTERNACIONALES": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "DER-11118-CONCURSOS INTERNACIONALES",
           "profesor": "HANNAH BIRKENKOTTER",
           "creditos": "4",
@@ -8473,8 +9208,8 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "14:00"
         }
@@ -8489,9 +9224,25 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "DER-11125-CONCURSOS INTERNACIONALES": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11125-CONCURSOS INTERNACIONALES",
+          "profesor": "HANNAH BIRKENKOTTER",
+          "creditos": "6",
+          "horario": "11:00-14:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
           "fin": "14:00"
         }
       ]
@@ -8505,98 +9256,15 @@ let profesores={
           "nombre": "DER-11119-FILOSOFIA DEL DERECHO",
           "profesor": "JUAN JESUS GARZA ONOFRE",
           "creditos": "9",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "GUILHERME VASCONCELOS VILACA": {
-    "link": "https://www.misprofesores.com/profesores/Guilherme-Vasconcelos_160201",
-    "general": 8.0,
-    "n": 1,
-    "grupos": {
-      "DER-11119-FILOSOFIA DEL DERECHO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-11119-FILOSOFIA DEL DERECHO",
-          "profesor": "GUILHERME VASCONCELOS VILACA",
-          "creditos": "9",
-          "horario": "16:00-19:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "DANIEL EDUARDO TORRES CHECA": {
-    "link": "https://www.misprofesores.com/profesores/Daniel-Torres-Checa_199214",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "DER-11120-TALLER DISER JUR TEC ARGUM JUR": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11120-TALLER DISER JUR TEC ARGUM JUR",
-          "profesor": "DANIEL EDUARDO TORRES CHECA",
-          "creditos": "2",
-          "horario": "18:30-19:00",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "18:30",
-          "fin": "19:00"
-        }
-      ],
-      "DER-11907-TECNICAS DE ARGUM. JURID.": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11907-TECNICAS DE ARGUM. JURID.",
-          "profesor": "DANIEL EDUARDO TORRES CHECA",
-          "creditos": "6",
-          "horario": "17:00-18:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:30"
-        }
-      ]
-    }
-  },
-  "SOFIA FLORES SENTIES": {
-    "grupos": {
-      "DER-11121-CULTURA DE LA LEGALIDAD": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11121-CULTURA DE LA LEGALIDAD",
-          "profesor": "SOFIA FLORES SENTIES",
-          "creditos": "4",
-          "horario": "09:00-11:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -8608,7 +9276,7 @@ let profesores={
     "grupos": {
       "DER-11121-CULTURA DE LA LEGALIDAD": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "DER-11121-CULTURA DE LA LEGALIDAD",
           "profesor": "ANA MARIA ZORRILLA NORIEGA",
           "creditos": "4",
@@ -8616,8 +9284,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "11:00"
         }
@@ -8632,69 +9300,10 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:00",
           "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "MARIA VIGNAU LORIA": {
-    "grupos": {
-      "DER-11121-CULTURA DE LA LEGALIDAD": [
-        {
-          "grupo": "003",
-          "nombre": "DER-11121-CULTURA DE LA LEGALIDAD",
-          "profesor": "MARIA VIGNAU LORIA",
-          "creditos": "4",
-          "horario": "12:00-14:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "ALBERTO PUPPO": {
-    "link": "https://www.misprofesores.com/profesores/alberto-puppo_55275",
-    "general": 8.2564,
-    "n": 39,
-    "grupos": {
-      "DER-11122-TEOR\u00cdA DEL DERECHO I": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11122-TEOR\u00cdA DEL DERECHO I",
-          "profesor": "ALBERTO PUPPO",
-          "creditos": "9",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "DER-11122-TEOR\u00cdA DEL DERECHO I",
-          "profesor": "ALBERTO PUPPO",
-          "creditos": "9",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
         }
       ]
     }
@@ -8706,158 +9315,211 @@ let profesores={
     "grupos": {
       "DER-11122-TEOR\u00cdA DEL DERECHO I": [
         {
-          "grupo": "002",
-          "nombre": "DER-11122-TEOR\u00cdA DEL DERECHO I",
-          "profesor": "PABLO ARIEL RAPETTI",
-          "creditos": "9",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "DER-11122-TEOR\u00cdA DEL DERECHO I",
-          "profesor": "PABLO ARIEL RAPETTI",
-          "creditos": "9",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ],
-      "DER-11206-TEOR\u00cdA DEL DERECHO II": [
-        {
           "grupo": "001",
-          "nombre": "DER-11206-TEOR\u00cdA DEL DERECHO II",
+          "nombre": "DER-11122-TEOR\u00cdA DEL DERECHO I",
           "profesor": "PABLO ARIEL RAPETTI",
-          "creditos": "6",
+          "creditos": "9",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
+        }
+      ],
+      "DER-11206-TEOR\u00cdA DEL DERECHO II": [
+        {
+          "grupo": "002",
+          "nombre": "DER-11206-TEOR\u00cdA DEL DERECHO II",
+          "profesor": "PABLO ARIEL RAPETTI",
+          "creditos": "6",
+          "horario": "13:00-14:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ]
     }
   },
   "ROMAIN SYLVAIN JEAN GENIEZ": {
     "grupos": {
-      "DER-11203-INVESTIG. Y REDACCION JURIDICA": [
-        {
-          "grupo": "001",
-          "nombre": "DER-11203-INVESTIG. Y REDACCION JURIDICA",
-          "profesor": "ROMAIN SYLVAIN JEAN GENIEZ",
-          "creditos": "6",
-          "horario": "11:30-14:30",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "14:30"
-        }
-      ],
       "DER-11207-ESCRITURA JURIDICA": [
         {
           "grupo": "001",
           "nombre": "DER-11207-ESCRITURA JURIDICA",
           "profesor": "ROMAIN SYLVAIN JEAN GENIEZ",
           "creditos": "6",
-          "horario": "11:30-14:30",
+          "horario": "11:30-13:00",
           "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
-          "fin": "14:30"
+          "fin": "13:00"
         },
         {
           "grupo": "002",
           "nombre": "DER-11207-ESCRITURA JURIDICA",
           "profesor": "ROMAIN SYLVAIN JEAN GENIEZ",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "13:00-14:30",
           "dias": [
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
+        }
+      ]
+    }
+  },
+  "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ": {
+    "grupos": {
+      "DER-11207-ESCRITURA JURIDICA": [
+        {
+          "grupo": "003",
+          "nombre": "DER-11207-ESCRITURA JURIDICA",
+          "profesor": "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ],
+      "DER-13201-PERSONAS Y FAMILIA": [
+        {
+          "grupo": "001",
+          "nombre": "DER-13201-PERSONAS Y FAMILIA",
+          "profesor": "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ]
+    }
+  },
+  "ESTEBAN ALBERTO CORTES ADAME": {
+    "grupos": {
+      "DER-11307-TALLER ESCRIT  P/ DER PRIVADO": [
+        {
+          "grupo": "002",
+          "nombre": "DER-11307-TALLER ESCRIT  P/ DER PRIVADO",
+          "profesor": "ESTEBAN ALBERTO CORTES ADAME",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "RODOLFO DARIO VAZQUEZ CARDOZO": {
+    "link": "https://www.misprofesores.com/profesores/Rodolfo-Dar\u00edo-V\u00e1zquez-Cardozo_10793",
+    "general": 8.6774,
+    "n": 31,
+    "grupos": {
+      "DER-11805-FILOSOFIA DEL DERECHO": [
+        {
+          "grupo": "001",
+          "nombre": "DER-11805-FILOSOFIA DEL DERECHO",
+          "profesor": "RODOLFO DARIO VAZQUEZ CARDOZO",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         }
       ]
     }
   },
-  "JULIO ANTONIO RIOS FIGUEROA": {
-    "link": "https://www.misprofesores.com/profesores/Julio-Antonio-R\u00edos-Figueroa_138047",
-    "general": 9.0,
-    "n": 3,
+  "GUILHERME VASCONCELOS VILACA": {
+    "link": "https://www.misprofesores.com/profesores/Guilherme-Vasconcelos_160201",
+    "general": 8.0,
+    "n": 1,
     "grupos": {
-      "DER-12103-HISTORIA DEL DERECHO": [
+      "DER-11915-ETICA DE LA PROFESION JURIDICA": [
         {
-          "grupo": "001",
-          "nombre": "DER-12103-HISTORIA DEL DERECHO",
-          "profesor": "JULIO ANTONIO RIOS FIGUEROA",
-          "creditos": "6",
-          "horario": "11:30-13:00",
+          "grupo": "002",
+          "nombre": "DER-11915-ETICA DE LA PROFESION JURIDICA",
+          "profesor": "GUILHERME VASCONCELOS VILACA",
+          "creditos": "4",
+          "horario": "16:00-18:00",
           "dias": [
-            "MA",
-            "JU"
+            "MI"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
-      "DER-12202-HISTORIA DEL DERECHO MEXICANO": [
+      "DER-18601-DERECHO INTERNACIONAL II": [
         {
           "grupo": "001",
-          "nombre": "DER-12202-HISTORIA DEL DERECHO MEXICANO",
-          "profesor": "JULIO ANTONIO RIOS FIGUEROA",
+          "nombre": "DER-18601-DERECHO INTERNACIONAL II",
+          "profesor": "GUILHERME VASCONCELOS VILACA",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "08:30-10:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
-      "DER-15303-DER CONST. I Y SEM DE TEO POL": [
+      "DER-18802-DERECHO INTERNACIONAL PRIVADO": [
         {
-          "grupo": "003",
-          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
-          "profesor": "JULIO ANTONIO RIOS FIGUEROA",
-          "creditos": "9",
-          "horario": "13:00-14:30",
+          "grupo": "001",
+          "nombre": "DER-18802-DERECHO INTERNACIONAL PRIVADO",
+          "profesor": "GUILHERME VASCONCELOS VILACA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
           "dias": [
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -8869,50 +9531,36 @@ let profesores={
     "grupos": {
       "DER-12103-HISTORIA DEL DERECHO": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "DER-12103-HISTORIA DEL DERECHO",
           "profesor": "RAYMUNDO GAMA LEYVA",
           "creditos": "6",
-          "horario": "13:00-14:30",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        },
-        {
-          "grupo": "003",
-          "nombre": "DER-12103-HISTORIA DEL DERECHO",
-          "profesor": "RAYMUNDO GAMA LEYVA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA": [
         {
-          "grupo": "001",
+          "grupo": "003",
           "nombre": "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA",
           "profesor": "RAYMUNDO GAMA LEYVA",
           "creditos": "9",
-          "horario": "08:30-10:00",
+          "horario": "16:00-17:30",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -8933,8 +9581,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -8950,8 +9598,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -8973,8 +9621,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "18:00"
         }
@@ -8989,8 +9637,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "18:00"
         }
@@ -9005,8 +9653,8 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "18:00"
         }
@@ -9026,10 +9674,10 @@ let profesores={
           "creditos": "2",
           "horario": "17:00-19:00",
           "dias": [
-            "JU"
+            "MI"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:00",
           "fin": "19:00"
         }
@@ -9042,36 +9690,12 @@ let profesores={
           "creditos": "4",
           "horario": "17:00-19:00",
           "dias": [
-            "JU"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "DENNIA ALINE TREJO PEREA": {
-    "link": "https://www.misprofesores.com/profesores/Dennya-Trejo-Perea_39074",
-    "general": 6.2857,
-    "n": 7,
-    "grupos": {
-      "DER-13108-BIENES Y DERECHOS REALES": [
-        {
-          "grupo": "001",
-          "nombre": "DER-13108-BIENES Y DERECHOS REALES",
-          "profesor": "DENNIA ALINE TREJO PEREA",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "LU",
             "MI"
           ],
-          "salon": "RHB-4",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
         }
       ]
     }
@@ -9083,7 +9707,7 @@ let profesores={
     "grupos": {
       "DER-13108-BIENES Y DERECHOS REALES": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "DER-13108-BIENES Y DERECHOS REALES",
           "profesor": "IRVIN ARTURO CASTILLO CESAREO",
           "creditos": "6",
@@ -9092,65 +9716,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ],
-      "DER-13302-BIENES Y DERECHOS REALES": [
-        {
-          "grupo": "001",
-          "nombre": "DER-13302-BIENES Y DERECHOS REALES",
-          "profesor": "IRVIN ARTURO CASTILLO CESAREO",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ": {
-    "grupos": {
-      "DER-13201-PERSONAS Y FAMILIA": [
-        {
-          "grupo": "001",
-          "nombre": "DER-13201-PERSONAS Y FAMILIA",
-          "profesor": "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "DER-13203-NEGOCIO JURIDICO Y PERSONAS": [
-        {
-          "grupo": "001",
-          "nombre": "DER-13203-NEGOCIO JURIDICO Y PERSONAS",
-          "profesor": "SOFIA DEL CARMEN TREVI\u00d1O FERNANDEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ]
     }
@@ -9171,79 +9740,31 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
       ]
     }
   },
-  "LUIS MANUEL CAMP MEJAN CARRER": {
-    "link": "https://www.misprofesores.com/profesores/Luis-Manuel-Camp-Mejan-Carrer_80782",
-    "general": 8.4545,
-    "n": 11,
+  "JOSE ALBERTO ALVARADO MORENO": {
     "grupos": {
-      "DER-13403-OBLIGACIONES": [
+      "DER-13201-PERSONAS Y FAMILIA": [
         {
-          "grupo": "001",
-          "nombre": "DER-13403-OBLIGACIONES",
-          "profesor": "LUIS MANUEL CAMP MEJAN CARRER",
-          "creditos": "8",
-          "horario": "07:00-09:00",
+          "grupo": "003",
+          "nombre": "DER-13201-PERSONAS Y FAMILIA",
+          "profesor": "JOSE ALBERTO ALVARADO MORENO",
+          "creditos": "6",
+          "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "ELIAS GALLARDO PALMA": {
-    "grupos": {
-      "DER-13403-OBLIGACIONES": [
-        {
-          "grupo": "002",
-          "nombre": "DER-13403-OBLIGACIONES",
-          "profesor": "ELIAS GALLARDO PALMA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "GUSTAVO CARDENAS SORIANO": {
-    "link": "https://www.misprofesores.com/profesores/Gustavo-Cardenas-Soriano_130631",
-    "general": 8.3333,
-    "n": 3,
-    "grupos": {
-      "DER-13406-TEORIA GENERAL DEL PROCESO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-13406-TEORIA GENERAL DEL PROCESO",
-          "profesor": "GUSTAVO CARDENAS SORIANO",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "fin": "08:30"
         }
       ]
     }
@@ -9253,21 +9774,104 @@ let profesores={
     "general": 7.4074,
     "n": 27,
     "grupos": {
-      "DER-13505-CONTRATOS": [
+      "DER-13403-OBLIGACIONES": [
         {
           "grupo": "001",
-          "nombre": "DER-13505-CONTRATOS",
+          "nombre": "DER-13403-OBLIGACIONES",
           "profesor": "LUIS ASALI HARFUCH",
-          "creditos": "6",
-          "horario": "07:00-08:30",
+          "creditos": "8",
+          "horario": "07:00-09:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
-          "fin": "08:30"
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "ALFONSO PASAPERA MORA": {
+    "link": "https://www.misprofesores.com/profesores/Alfonso-Pasapera-Mora_16203",
+    "general": 7.6667,
+    "n": 72,
+    "grupos": {
+      "DER-13403-OBLIGACIONES": [
+        {
+          "grupo": "002",
+          "nombre": "DER-13403-OBLIGACIONES",
+          "profesor": "ALFONSO PASAPERA MORA",
+          "creditos": "8",
+          "horario": "19:00-21:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ]
+    }
+  },
+  "ROGELIO ARTURO BARCENA ZUBIETA": {
+    "grupos": {
+      "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA": [
+        {
+          "grupo": "001",
+          "nombre": "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA",
+          "profesor": "ROGELIO ARTURO BARCENA ZUBIETA",
+          "creditos": "9",
+          "horario": "19:00-20:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ]
+    }
+  },
+  "GUSTAVO CARDENAS SORIANO": {
+    "link": "https://www.misprofesores.com/profesores/Gustavo-Cardenas-Soriano_130631",
+    "general": 8.3333,
+    "n": 3,
+    "grupos": {
+      "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA": [
+        {
+          "grupo": "002",
+          "nombre": "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA",
+          "profesor": "GUSTAVO CARDENAS SORIANO",
+          "creditos": "9",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "DER-13407-TEO GRAL PROC Y SEM DE PRUEBA",
+          "profesor": "GUSTAVO CARDENAS SORIANO",
+          "creditos": "9",
+          "horario": "20:30-22:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
         }
       ]
     }
@@ -9285,8 +9889,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "18:00",
           "fin": "19:30"
         }
@@ -9297,18 +9901,18 @@ let profesores={
     "grupos": {
       "DER-13615-JUICIO ORAL CIVIL Y FAMILIAR-LAB": [
         {
-          "grupo": "002L",
+          "grupo": "001L",
           "nombre": "DER-13615-JUICIO ORAL CIVIL Y FAMILIAR-LAB",
           "profesor": "CESAR LEYVA DEL VALLE",
           "creditos": "2",
-          "horario": "19:30-21:30",
+          "horario": "16:00-18:00",
           "dias": [
             "MI"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "19:30",
-          "fin": "21:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
@@ -9329,196 +9933,10 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "JAVIER SCH\u00dcTTE RICAUD": {
-    "link": "https://www.misprofesores.com/profesores/Javier-Sch\u00fctte-Ricaud_155412",
-    "general": 6.6667,
-    "n": 3,
-    "grupos": {
-      "DER-14402-TEORIAS DEL DELITO": [
-        {
-          "grupo": "002",
-          "nombre": "DER-14402-TEORIAS DEL DELITO",
-          "profesor": "JAVIER SCH\u00dcTTE RICAUD",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "SONIA LILIA RODRIGUEZ ZETINA": {
-    "grupos": {
-      "DER-14606-DERECHO PROCESAL PENAL": [
-        {
-          "grupo": "001",
-          "nombre": "DER-14606-DERECHO PROCESAL PENAL",
-          "profesor": "SONIA LILIA RODRIGUEZ ZETINA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "ROSA GABRIELA GONZALEZ PULIDO": {
-    "link": "https://www.misprofesores.com/profesores/Gabriela-Gonz\u00e1lez-Pulido_129796",
-    "general": 8.7143,
-    "n": 7,
-    "grupos": {
-      "DER-14607-JUICIO ORAL PENAL-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-14607-JUICIO ORAL PENAL-LAB",
-          "profesor": "ROSA GABRIELA GONZALEZ PULIDO",
-          "creditos": "2",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        },
-        {
-          "grupo": "002L",
-          "nombre": "DER-14607-JUICIO ORAL PENAL-LAB",
-          "profesor": "ROSA GABRIELA GONZALEZ PULIDO",
-          "creditos": "2",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ]
-    }
-  },
-  "RODRIGO CAMARENA GONZALEZ": {
-    "link": "https://www.misprofesores.com/profesores/Rodrigo-Camarena_103973",
-    "general": 8.0,
-    "n": 20,
-    "grupos": {
-      "DER-15013-SEM.  DER. CONSTITUC. COMPAR.": [
-        {
-          "grupo": "001",
-          "nombre": "DER-15013-SEM.  DER. CONSTITUC. COMPAR.",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "6",
-          "horario": "16:00-20:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "20:00"
-        }
-      ],
-      "DER-15048-SEM DER CONSTITUC COMPARADO": [
-        {
-          "grupo": "001",
-          "nombre": "DER-15048-SEM DER CONSTITUC COMPARADO",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "4",
-          "horario": "16:00-20:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "20:00"
-        }
-      ],
-      "DER-15303-DER CONST. I Y SEM DE TEO POL": [
-        {
-          "grupo": "002",
-          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "9",
-          "horario": "13:00-14:30",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "9",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "DER-15403-DERECHO CONSTITUCIONAL I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-15403-DERECHO CONSTITUCIONAL I",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "DER-15504-DERECHO CONSTITUCIONAL II": [
-        {
-          "grupo": "002",
-          "nombre": "DER-15504-DERECHO CONSTITUCIONAL II",
-          "profesor": "RODRIGO CAMARENA GONZALEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ]
     }
@@ -9535,8 +9953,24 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ],
+      "DER-15083-CLIN. LITIG PENAL VS VIOL DDHH": [
+        {
+          "grupo": "001",
+          "nombre": "DER-15083-CLIN. LITIG PENAL VS VIOL DDHH",
+          "profesor": "EDWIN ALAN PI\u00d1ON GONZALEZ",
+          "creditos": "4",
+          "horario": "17:00-19:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "17:00",
           "fin": "19:00"
         }
@@ -9554,14 +9988,14 @@ let profesores={
           "nombre": "DER-15080-CLIN ATN A PERSONAS REFUGIADAS-LAB",
           "profesor": "EDUARDO ERASMO OSORNIO GARCIA",
           "creditos": "2",
-          "horario": "19:00-21:00",
+          "horario": "16:00-18:00",
           "dias": [
             "JU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
       "DER-15084-CLIN ATENC A PERSONAS REFUGIAD": [
@@ -9570,62 +10004,179 @@ let profesores={
           "nombre": "DER-15084-CLIN ATENC A PERSONAS REFUGIAD",
           "profesor": "EDUARDO ERASMO OSORNIO GARCIA",
           "creditos": "4",
-          "horario": "19:00-21:00",
+          "horario": "16:00-18:00",
           "dias": [
             "JU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
   },
-  "FRANCISCA MARIA POU GIMENEZ": {
-    "link": "https://www.misprofesores.com/profesores/Francisca-Pou-Gim\u00e9nez_98102",
-    "general": 6.5,
-    "n": 4,
+  "VALENTINA MONTOYA ROBLEDO": {
     "grupos": {
-      "DER-15600-DERECHO CONSTITUCIONAL III": [
+      "DER-15303-DER CONST. I Y SEM DE TEO POL": [
+        {
+          "grupo": "002",
+          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
+          "profesor": "VALENTINA MONTOYA ROBLEDO",
+          "creditos": "9",
+          "horario": "09:00-10:30",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        },
+        {
+          "grupo": "003",
+          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
+          "profesor": "VALENTINA MONTOYA ROBLEDO",
+          "creditos": "9",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "DER-17047-CLINICA EN DER Y POL PUBLICA-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "DER-17047-CLINICA EN DER Y POL PUBLICA-LAB",
+          "profesor": "VALENTINA MONTOYA ROBLEDO",
+          "creditos": "2",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "DER-17064-CLINICA EN DERECHO Y POL PUBL": [
         {
           "grupo": "001",
-          "nombre": "DER-15600-DERECHO CONSTITUCIONAL III",
-          "profesor": "FRANCISCA MARIA POU GIMENEZ",
+          "nombre": "DER-17064-CLINICA EN DERECHO Y POL PUBL",
+          "profesor": "VALENTINA MONTOYA ROBLEDO",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "RODRIGO CAMARENA GONZALEZ": {
+    "link": "https://www.misprofesores.com/profesores/Rodrigo-Camarena_103973",
+    "general": 8.0,
+    "n": 20,
+    "grupos": {
+      "DER-15303-DER CONST. I Y SEM DE TEO POL": [
+        {
+          "grupo": "004",
+          "nombre": "DER-15303-DER CONST. I Y SEM DE TEO POL",
+          "profesor": "RODRIGO CAMARENA GONZALEZ",
+          "creditos": "9",
+          "horario": "09:00-10:30",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        }
+      ],
+      "DER-15403-DERECHO CONSTITUCIONAL I": [
+        {
+          "grupo": "001",
+          "nombre": "DER-15403-DERECHO CONSTITUCIONAL I",
+          "profesor": "RODRIGO CAMARENA GONZALEZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "DER-15504-DERECHO CONSTITUCIONAL II": [
+        {
+          "grupo": "002",
+          "nombre": "DER-15504-DERECHO CONSTITUCIONAL II",
+          "profesor": "RODRIGO CAMARENA GONZALEZ",
           "creditos": "6",
           "horario": "16:00-17:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
       ]
     }
   },
-  "DAVID GARCIA SARUBBI": {
-    "link": "https://www.misprofesores.com/profesores/David-Garcia-Sarubbi_74381",
-    "general": 9.4444,
-    "n": 9,
+  "ANA MICAELA ALTERIO": {
+    "link": "https://www.misprofesores.com/profesores/Ana-Micaela-Alterio_80390",
+    "general": 8.5263,
+    "n": 19,
     "grupos": {
-      "DER-15600-DERECHO CONSTITUCIONAL III": [
+      "DER-15403-DERECHO CONSTITUCIONAL I": [
         {
           "grupo": "002",
-          "nombre": "DER-15600-DERECHO CONSTITUCIONAL III",
-          "profesor": "DAVID GARCIA SARUBBI",
+          "nombre": "DER-15403-DERECHO CONSTITUCIONAL I",
+          "profesor": "ANA MICAELA ALTERIO",
           "creditos": "6",
-          "horario": "19:30-21:00",
+          "horario": "11:30-13:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "19:30",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "DER-15600-DERECHO CONSTITUCIONAL III": [
+        {
+          "grupo": "001",
+          "nombre": "DER-15600-DERECHO CONSTITUCIONAL III",
+          "profesor": "ANA MICAELA ALTERIO",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -9646,8 +10197,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "18:00",
           "fin": "20:00"
         }
@@ -9663,73 +10214,69 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHSA2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
       ]
     }
   },
-  "ROSA MARIA ROJAS VERTIZ CONTRERAS": {
-    "link": "https://www.misprofesores.com/profesores/Rosa-Mar\u00eda-Rojas-V\u00e9rtiz_84442",
-    "general": 6.04,
-    "n": 25,
+  "AMANECER ALDAMA FERNANDEZ": {
+    "grupos": {
+      "DER-16067-ENTRETEN. DEPORTE Y PROP. INT.": [
+        {
+          "grupo": "001",
+          "nombre": "DER-16067-ENTRETEN. DEPORTE Y PROP. INT.",
+          "profesor": "AMANECER ALDAMA FERNANDEZ",
+          "creditos": "4",
+          "horario": "07:00-09:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "SEBASTIAN FERNANDEZ ALONSO MARQUEZ": {
     "grupos": {
       "DER-16502-DERECHO MERCANTIL I": [
         {
           "grupo": "001",
           "nombre": "DER-16502-DERECHO MERCANTIL I",
-          "profesor": "ROSA MARIA ROJAS VERTIZ CONTRERAS",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA4",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MIGUEL BERNARDO DE ERICE RODRIGUEZ": {
-    "grupos": {
-      "DER-16502-DERECHO MERCANTIL I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-16502-DERECHO MERCANTIL I",
-          "profesor": "MIGUEL BERNARDO DE ERICE RODRIGUEZ",
+          "profesor": "SEBASTIAN FERNANDEZ ALONSO MARQUEZ",
           "creditos": "6",
           "horario": "07:00-10:00",
           "dias": [
             "VI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
         }
       ]
     }
   },
-  "ANTONIO CASARES CARRILLO": {
+  "GIZEH VICENTE POLO BALLINAS": {
     "grupos": {
       "DER-16503-DERECHO MERCANTIL II": [
         {
           "grupo": "001",
           "nombre": "DER-16503-DERECHO MERCANTIL II",
-          "profesor": "ANTONIO CASARES CARRILLO",
+          "profesor": "GIZEH VICENTE POLO BALLINAS",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -9738,15 +10285,15 @@ let profesores={
         {
           "grupo": "001",
           "nombre": "DER-16602-DERECHO MERCANTIL, II",
-          "profesor": "ANTONIO CASARES CARRILLO",
+          "profesor": "GIZEH VICENTE POLO BALLINAS",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -9768,70 +10315,10 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "HECTOR MANUEL GROENEWOLD ORTIZ MENA": {
-    "grupos": {
-      "DER-16702-DERECHO MERCANTIL III": [
-        {
-          "grupo": "002",
-          "nombre": "DER-16702-DERECHO MERCANTIL III",
-          "profesor": "HECTOR MANUEL GROENEWOLD ORTIZ MENA",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "SEBASTIAN FERNANDEZ ALONSO MARQUEZ": {
-    "grupos": {
-      "DER-16922-LAB. DERECHO PRIVADO (CLINICA)-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-16922-LAB. DERECHO PRIVADO (CLINICA)-LAB",
-          "profesor": "SEBASTIAN FERNANDEZ ALONSO MARQUEZ",
-          "creditos": "2",
-          "horario": "20:00-22:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "20:00",
-          "fin": "22:00"
-        }
-      ]
-    }
-  },
-  "VALENTINA MONTOYA ROBLEDO": {
-    "grupos": {
-      "DER-17047-CLINICA EN DER Y POL PUBLICA-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "DER-17047-CLINICA EN DER Y POL PUBLICA-LAB",
-          "profesor": "VALENTINA MONTOYA ROBLEDO",
-          "creditos": "2",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
         }
       ]
     }
@@ -9851,34 +10338,47 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ],
+      "DER-17063-CLIN DES SUSTENT Y DER AMBIENT": [
+        {
+          "grupo": "001",
+          "nombre": "DER-17063-CLIN DES SUSTENT Y DER AMBIENT",
+          "profesor": "FRANCO LAMMOGLIA ORDIALES",
+          "creditos": "4",
+          "horario": "17:00-19:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "17:00",
           "fin": "19:00"
         }
       ]
     }
   },
-  "JOSE OMAR HERNANDEZ SALGADO": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Omar-Hern\u00e1ndez-Salgado_157835",
-    "general": 10.0,
-    "n": 1,
+  "MANUEL GUADARRAMA HERRERA": {
     "grupos": {
-      "DER-17702-DERECHO ADMINISTRATIVO II": [
+      "DER-17601-DERECHO ADMINISTRATIVO I": [
         {
-          "grupo": "001",
-          "nombre": "DER-17702-DERECHO ADMINISTRATIVO II",
-          "profesor": "JOSE OMAR HERNANDEZ SALGADO",
+          "grupo": "002",
+          "nombre": "DER-17601-DERECHO ADMINISTRATIVO I",
+          "profesor": "MANUEL GUADARRAMA HERRERA",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "19:00-20:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
         }
       ]
     }
@@ -9899,8 +10399,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "09:00"
         }
@@ -9916,89 +10416,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "FERNANDO BUENO AJA": {
-    "link": "https://www.misprofesores.com/profesores/Fernando-Bueno-Aja_130078",
-    "general": 6.5,
-    "n": 8,
-    "grupos": {
-      "DER-17703-DERECHO FISCAL I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-17703-DERECHO FISCAL I",
-          "profesor": "FERNANDO BUENO AJA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ],
-      "DER-17807-DERECHO FISCAL I": [
-        {
-          "grupo": "002",
-          "nombre": "DER-17807-DERECHO FISCAL I",
-          "profesor": "FERNANDO BUENO AJA",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "CHRISTIAN RAUL NATERA NI\u00d1O DE RIVERA": {
-    "grupos": {
-      "DER-17804-DERECHO FISCAL II": [
-        {
-          "grupo": "001",
-          "nombre": "DER-17804-DERECHO FISCAL II",
-          "profesor": "CHRISTIAN RAUL NATERA NI\u00d1O DE RIVERA",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
-        }
-      ],
-      "DER-17806-DERECHO FISCAL II": [
-        {
-          "grupo": "001",
-          "nombre": "DER-17806-DERECHO FISCAL II",
-          "profesor": "CHRISTIAN RAUL NATERA NI\u00d1O DE RIVERA",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
         }
       ]
     }
@@ -10015,55 +10436,50 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "DER-19006-CLIN  MEJORA JUSTICIA LABORAL": [
+        {
+          "grupo": "001",
+          "nombre": "DER-19006-CLIN  MEJORA JUSTICIA LABORAL",
+          "profesor": "GAMALIEL MIRANDA FLORES",
+          "creditos": "4",
+          "horario": "16:00-18:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "18:00"
         }
       ]
     }
   },
-  "SALVADOR FERNANDO MARTINEZ GUTIERREZ": {
+  "MARIO MU\u00d1OZ ORTEGA SAAVEDRA": {
+    "link": "https://www.misprofesores.com/profesores/Mario-Mu\u00f1oz-Ortega-Saavedra_129188",
+    "general": 9.8333,
+    "n": 6,
     "grupos": {
       "DER-19602-DERECHO LABORAL II": [
         {
           "grupo": "001",
           "nombre": "DER-19602-DERECHO LABORAL II",
-          "profesor": "SALVADOR FERNANDO MARTINEZ GUTIERREZ",
+          "profesor": "MARIO MU\u00d1OZ ORTEGA SAAVEDRA",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "JOSE ANTONIO MORALES YA\u00d1EZ": {
-    "link": "https://www.misprofesores.com/profesores/JOSE-ANTONIO-MORALES-YA\u00d1EZ_71535",
-    "general": 6.6,
-    "n": 5,
-    "grupos": {
-      "DER-19602-DERECHO LABORAL II": [
-        {
-          "grupo": "002",
-          "nombre": "DER-19602-DERECHO LABORAL II",
-          "profesor": "JOSE ANTONIO MORALES YA\u00d1EZ",
-          "creditos": "6",
-          "horario": "20:30-22:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "20:30",
-          "fin": "22:00"
         }
       ]
     }
@@ -10073,10 +10489,27 @@ let profesores={
     "general": 7.0,
     "n": 1,
     "grupos": {
-      "ECO-10202-SEM. DE INVEST. ECONOMICA II": [
+      "ECO-10204-SEMINARIO DE INV. ECONOMICA": [
         {
           "grupo": "001",
-          "nombre": "ECO-10202-SEM. DE INVEST. ECONOMICA II",
+          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
+          "profesor": "VICTORIA NUGUER",
+          "creditos": "9",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-13002-MACROECONOMIA INTERNACIONAL": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-13002-MACROECONOMIA INTERNACIONAL",
           "profesor": "VICTORIA NUGUER",
           "creditos": "6",
           "horario": "08:30-10:00",
@@ -10084,25 +10517,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ECO-10204-SEMINARIO DE INV. ECONOMICA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
-          "profesor": "VICTORIA NUGUER",
-          "creditos": "9",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -10113,221 +10529,35 @@ let profesores={
           "nombre": "ECO-13102-ECONOMIA INTERNACIONAL, II",
           "profesor": "VICTORIA NUGUER",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
   },
   "CARLO EDUARDO ALCARAZ PRIBAZ": {
     "grupos": {
-      "ECO-10202-SEM. DE INVEST. ECONOMICA II": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-10202-SEM. DE INVEST. ECONOMICA II",
-          "profesor": "CARLO EDUARDO ALCARAZ PRIBAZ",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ],
       "ECO-10204-SEMINARIO DE INV. ECONOMICA": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
-          "profesor": "CARLO EDUARDO ALCARAZ PRIBAZ",
-          "creditos": "9",
-          "horario": "07:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "TRIDIB  SHARMA": {
-    "link": "https://www.misprofesores.com/profesores/Tridib-Sharma_10768",
-    "general": 6.5429,
-    "n": 35,
-    "grupos": {
-      "ECO-10202-SEM. DE INVEST. ECONOMICA II": [
-        {
-          "grupo": "005",
-          "nombre": "ECO-10202-SEM. DE INVEST. ECONOMICA II",
-          "profesor": "TRIDIB  SHARMA",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
-        }
-      ],
-      "ECO-11122-MICROECONOMIA AVANZADA II": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-11122-MICROECONOMIA AVANZADA II",
-          "profesor": "TRIDIB  SHARMA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
         {
           "grupo": "002",
-          "nombre": "ECO-11122-MICROECONOMIA AVANZADA II",
-          "profesor": "TRIDIB  SHARMA",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "ANDREY  GOMBERG": {
-    "link": "https://www.misprofesores.com/profesores/Andrei-Gomberg_10762",
-    "general": 6.027,
-    "n": 37,
-    "grupos": {
-      "ECO-10202-SEM. DE INVEST. ECONOMICA II": [
-        {
-          "grupo": "006",
-          "nombre": "ECO-10202-SEM. DE INVEST. ECONOMICA II",
-          "profesor": "ANDREY  GOMBERG",
-          "creditos": "6",
+          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
+          "profesor": "CARLO EDUARDO ALCARAZ PRIBAZ",
+          "creditos": "9",
           "horario": "19:00-22:00",
           "dias": [
-            "VI"
+            "LU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "19:00",
           "fin": "22:00"
-        }
-      ],
-      "ECO-11023-MICROECONOMIA III": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-11023-MICROECONOMIA III",
-          "profesor": "ANDREY  GOMBERG",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "ECO-15111-ECONOMIA POLITICA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-15111-ECONOMIA POLITICA",
-          "profesor": "ANDREY  GOMBERG",
-          "creditos": "6",
-          "horario": "18:00-19:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
-        }
-      ],
-      "ECO-21112-EQUILIBRIO GENERAL": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-21112-EQUILIBRIO GENERAL",
-          "profesor": "ANDREY  GOMBERG",
-          "creditos": "6",
-          "horario": "18:00-19:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
-        }
-      ]
-    }
-  },
-  "JOSE GABRIEL MARTINEZ GONZALEZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Gabriel-Mart\u00ednez-Gonz\u00e1lez_181679",
-    "general": 7.8,
-    "n": 5,
-    "grupos": {
-      "ECO-10204-SEMINARIO DE INV. ECONOMICA": [
-        {
-          "grupo": "004",
-          "nombre": "ECO-10204-SEMINARIO DE INV. ECONOMICA",
-          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
-          "creditos": "9",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ],
-      "ECO-14301-ORGANIZACION INDUSTRIAL": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-14301-ORGANIZACION INDUSTRIAL",
-          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
         }
       ]
     }
@@ -10347,15 +10577,15 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
       ],
       "ECO-11000-INTRODUCCION A LA ECONOMIA": [
         {
-          "grupo": "003",
+          "grupo": "001",
           "nombre": "ECO-11000-INTRODUCCION A LA ECONOMIA",
           "profesor": "JUAN CARLOS BELAUSTEGUIGOITIA RIUS",
           "creditos": "3",
@@ -10363,24 +10593,10 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "ECO-11000-INTRODUCCION A LA ECONOMIA",
-          "profesor": "JUAN CARLOS BELAUSTEGUIGOITIA RIUS",
-          "creditos": "3",
-          "horario": "11:30-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
         }
       ],
       "ECO-17103-SEMINARIO DE LA ECO. DE MEX.": [
@@ -10389,147 +10605,102 @@ let profesores={
           "nombre": "ECO-17103-SEMINARIO DE LA ECO. DE MEX.",
           "profesor": "JUAN CARLOS BELAUSTEGUIGOITIA RIUS",
           "creditos": "6",
-          "horario": "16:00-19:00",
+          "horario": "10:00-13:00",
           "dias": [
-            "MA"
+            "VI"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "DIEGO ALEJANDRO DOMINGUEZ LARREA": {
-    "link": "https://www.misprofesores.com/profesores/Diego-Alejandro-Dom\u00ednguez-Larrea_10764",
-    "general": 6.875,
-    "n": 104,
+  "CHRISTINA CORNEJO VAN LUIT": {
+    "link": "https://www.misprofesores.com/profesores/Christina-Cornejo-Van-Luit_17616",
+    "general": 9.4777,
+    "n": 157,
     "grupos": {
+      "ECO-10300-PENSAMIENTO ECONOMICO": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-10300-PENSAMIENTO ECONOMICO",
+          "profesor": "CHRISTINA CORNEJO VAN LUIT",
+          "creditos": "3",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "ECO-10300-PENSAMIENTO ECONOMICO",
+          "profesor": "CHRISTINA CORNEJO VAN LUIT",
+          "creditos": "3",
+          "horario": "11:30-13:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
       "ECO-10301-HISTORIA DEL ANALISIS ECO.": [
         {
           "grupo": "001",
           "nombre": "ECO-10301-HISTORIA DEL ANALISIS ECO.",
-          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
+          "profesor": "CHRISTINA CORNEJO VAN LUIT",
           "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-11021-MICROECONOMIA I": [
-        {
-          "grupo": "002",
-          "nombre": "ECO-11021-MICROECONOMIA I",
-          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-14502-ECONOMIA GERENCIAL": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-14502-ECONOMIA GERENCIAL",
-          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
-          "creditos": "8",
-          "horario": "11:00-13:00",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
-      "ECO-21103-ECONOMIA III": [
+      "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
         {
-          "grupo": "002",
-          "nombre": "ECO-21103-ECONOMIA III",
-          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
+          "grupo": "004",
+          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
+          "profesor": "CHRISTINA CORNEJO VAN LUIT",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "ARTURO ALBERTO AGUILAR ESTEVA": {
-    "link": "https://www.misprofesores.com/profesores/Arturo-Alberto-Aguilar-Esteva_58325",
-    "general": 8.1765,
-    "n": 17,
-    "grupos": {
-      "ECO-10516-MICROECONOMETRIA APLICADA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-10516-MICROECONOMETRIA APLICADA",
-          "profesor": "ARTURO ALBERTO AGUILAR ESTEVA",
-          "creditos": "7",
-          "horario": "19:00-20:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
-      "ECO-10521-INFERENCIA CAUSAL": [
+      "ECO-11101-ECONOMIA, I": [
         {
-          "grupo": "002",
-          "nombre": "ECO-10521-INFERENCIA CAUSAL",
-          "profesor": "ARTURO ALBERTO AGUILAR ESTEVA",
+          "grupo": "004",
+          "nombre": "ECO-11101-ECONOMIA, I",
+          "profesor": "CHRISTINA CORNEJO VAN LUIT",
           "creditos": "6",
-          "horario": "19:00-20:30",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ],
-      "ECO-11003-SEMINARIO DE ANALISIS DE DATOS": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-11003-SEMINARIO DE ANALISIS DE DATOS",
-          "profesor": "ARTURO ALBERTO AGUILAR ESTEVA",
-          "creditos": "3",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH313",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -10541,19 +10712,19 @@ let profesores={
     "grupos": {
       "ECO-10516-MICROECONOMETRIA APLICADA": [
         {
-          "grupo": "003",
+          "grupo": "001",
           "nombre": "ECO-10516-MICROECONOMETRIA APLICADA",
           "profesor": "MAURICIO TOMAS ROMERO LONDO\u00d1O",
           "creditos": "7",
-          "horario": "10:00-11:30",
+          "horario": "11:30-13:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:30"
         }
       ],
       "ECO-10521-INFERENCIA CAUSAL": [
@@ -10562,15 +10733,32 @@ let profesores={
           "nombre": "ECO-10521-INFERENCIA CAUSAL",
           "profesor": "MAURICIO TOMAS ROMERO LONDO\u00d1O",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "11:30-13:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:30"
+        }
+      ],
+      "ECO-10522-MICROECONOMETRIA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-10522-MICROECONOMETRIA",
+          "profesor": "MAURICIO TOMAS ROMERO LONDO\u00d1O",
+          "creditos": "8",
+          "horario": "11:30-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:30"
         }
       ],
       "ECO-11002-SEMINARIO DE ANALISIS EMPIRICO": [
@@ -10579,55 +10767,89 @@ let profesores={
           "nombre": "ECO-11002-SEMINARIO DE ANALISIS EMPIRICO",
           "profesor": "MAURICIO TOMAS ROMERO LONDO\u00d1O",
           "creditos": "3",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
   },
-  "IGNACIO NORBERTO LOBATO GARCIA MIJAN": {
-    "link": "https://www.misprofesores.com/profesores/Ignacio-Norberto-Lobato-Garc\u00eda-Mij\u00e1n_10781",
-    "general": 6.7241,
-    "n": 29,
+  "JOSE GABRIEL MARTINEZ GONZALEZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Gabriel-Mart\u00ednez-Gonz\u00e1lez_181679",
+    "general": 7.8,
+    "n": 5,
     "grupos": {
-      "ECO-10517-MACROECONOMETRIA APLICADA": [
+      "ECO-10516-MICROECONOMETRIA APLICADA": [
         {
-          "grupo": "001",
-          "nombre": "ECO-10517-MACROECONOMETRIA APLICADA",
-          "profesor": "IGNACIO NORBERTO LOBATO GARCIA MIJAN",
+          "grupo": "002",
+          "nombre": "ECO-10516-MICROECONOMETRIA APLICADA",
+          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
           "creditos": "7",
-          "horario": "11:30-13:00",
+          "horario": "10:00-12:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ],
-      "ECO-20514-MACROECONOMETRIA AVANZADA": [
+      "ECO-10521-INFERENCIA CAUSAL": [
         {
-          "grupo": "001",
-          "nombre": "ECO-20514-MACROECONOMETRIA AVANZADA",
-          "profesor": "IGNACIO NORBERTO LOBATO GARCIA MIJAN",
-          "creditos": "7",
-          "horario": "10:00-11:30",
+          "grupo": "002",
+          "nombre": "ECO-10521-INFERENCIA CAUSAL",
+          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
+          "creditos": "6",
+          "horario": "10:00-12:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
-          "fin": "11:30"
+          "fin": "12:00"
+        }
+      ],
+      "ECO-10522-MICROECONOMETRIA": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-10522-MICROECONOMETRIA",
+          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "ECO-14301-ORGANIZACION INDUSTRIAL": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-14301-ORGANIZACION INDUSTRIAL",
+          "profesor": "JOSE GABRIEL MARTINEZ GONZALEZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -10639,7 +10861,7 @@ let profesores={
     "grupos": {
       "ECO-10517-MACROECONOMETRIA APLICADA": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "ECO-10517-MACROECONOMETRIA APLICADA",
           "profesor": "ERNESTO JAVIER CORDERO ARROYO",
           "creditos": "7",
@@ -10647,47 +10869,10 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MIGUEL MESSMACHER LINARTAS": {
-    "link": "https://www.misprofesores.com/profesores/Miguel-Messmacher-Linartas_118897",
-    "general": 9.0,
-    "n": 6,
-    "grupos": {
-      "ECO-11000-INTRODUCCION A LA ECONOMIA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-11000-INTRODUCCION A LA ECONOMIA",
-          "profesor": "MIGUEL MESSMACHER LINARTAS",
-          "creditos": "3",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ECO-11000-INTRODUCCION A LA ECONOMIA",
-          "profesor": "MIGUEL MESSMACHER LINARTAS",
-          "creditos": "3",
-          "horario": "11:30-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
         }
       ]
     }
@@ -10707,10 +10892,91 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
+        }
+      ]
+    }
+  },
+  "GUILLERMO IGNACIO GARCIA ALCOCER": {
+    "link": "https://www.misprofesores.com/profesores/Guillermo-Garc\u00eda-Alcocer_139464",
+    "general": 7.8571,
+    "n": 7,
+    "grupos": {
+      "ECO-11001-SEM. DE MICROECONOMIA APLICADA": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-11001-SEM. DE MICROECONOMIA APLICADA",
+          "profesor": "GUILLERMO IGNACIO GARCIA ALCOCER",
+          "creditos": "3",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-11011-MICROECONOMIA APLICADA I": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-11011-MICROECONOMIA APLICADA I",
+          "profesor": "GUILLERMO IGNACIO GARCIA ALCOCER",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "ECO-11103-ECONOMIA, III": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-11103-ECONOMIA, III",
+          "profesor": "GUILLERMO IGNACIO GARCIA ALCOCER",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ]
+    }
+  },
+  "ARTURO ALBERTO AGUILAR ESTEVA": {
+    "link": "https://www.misprofesores.com/profesores/Arturo-Alberto-Aguilar-Esteva_58325",
+    "general": 8.1765,
+    "n": 17,
+    "grupos": {
+      "ECO-11003-SEMINARIO DE ANALISIS DE DATOS": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-11003-SEMINARIO DE ANALISIS DE DATOS",
+          "profesor": "ARTURO ALBERTO AGUILAR ESTEVA",
+          "creditos": "3",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
@@ -10731,8 +10997,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         },
@@ -10746,8 +11012,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -10763,8 +11029,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         },
@@ -10778,98 +11044,156 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
       ]
     }
   },
-  "CHRISTINA CORNEJO VAN LUIT": {
-    "link": "https://www.misprofesores.com/profesores/Christina-Cornejo-Van-Luit_17616",
-    "general": 9.4777,
-    "n": 157,
+  "CHRISTIANE FABREGA CHIMALI": {
+    "link": "https://www.misprofesores.com/profesores/Christiane-Fabrega-Chimali_22910",
+    "general": 8.7851,
+    "n": 121,
     "grupos": {
       "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
         {
           "grupo": "003",
           "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
-          "profesor": "CHRISTINA CORNEJO VAN LUIT",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
           "creditos": "6",
           "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "004",
-          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
-          "profesor": "CHRISTINA CORNEJO VAN LUIT",
-          "creditos": "6",
-          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ECO-11101-ECONOMIA, I": [
         {
           "grupo": "003",
           "nombre": "ECO-11101-ECONOMIA, I",
-          "profesor": "CHRISTINA CORNEJO VAN LUIT",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         },
         {
-          "grupo": "004",
-          "nombre": "ECO-11101-ECONOMIA, I",
-          "profesor": "CHRISTINA CORNEJO VAN LUIT",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "ECO-17100-HISTORIA ECONOMICA DE MEXICO": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-17100-HISTORIA ECONOMICA DE MEXICO",
-          "profesor": "CHRISTINA CORNEJO VAN LUIT",
+          "grupo": "002",
+          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
           "creditos": "6",
           "horario": "11:30-13:00",
           "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-12102-ECONOMIA, II": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-12102-ECONOMIA, II",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "002",
+          "nombre": "ECO-12102-ECONOMIA, II",
+          "profesor": "CHRISTIANE FABREGA CHIMALI",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ]
+    }
+  },
+  "MAGDALENA SOFIA BARBA FERNANDEZ": {
+    "link": "https://www.misprofesores.com/profesores/Magdalena-Sof\u00eda-Barba-Fern\u00e1ndez_10775",
+    "general": 8.4218,
+    "n": 147,
+    "grupos": {
+      "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
+        {
+          "grupo": "005",
+          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
+          "profesor": "MAGDALENA SOFIA BARBA FERNANDEZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-11101-ECONOMIA, I": [
+        {
+          "grupo": "005",
+          "nombre": "ECO-11101-ECONOMIA, I",
+          "profesor": "MAGDALENA SOFIA BARBA FERNANDEZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -10881,7 +11205,7 @@ let profesores={
     "grupos": {
       "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
         {
-          "grupo": "005",
+          "grupo": "006",
           "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
           "profesor": "SOFIA CORONA VERDUZCO",
           "creditos": "6",
@@ -10890,15 +11214,15 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
       ],
       "ECO-11101-ECONOMIA, I": [
         {
-          "grupo": "005",
+          "grupo": "006",
           "nombre": "ECO-11101-ECONOMIA, I",
           "profesor": "SOFIA CORONA VERDUZCO",
           "creditos": "6",
@@ -10907,8 +11231,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -10924,8 +11248,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -10941,139 +11265,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "MAGDALENA SOFIA BARBA FERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Magdalena-Sof\u00eda-Barba-Fern\u00e1ndez_10775",
-    "general": 8.4218,
-    "n": 147,
-    "grupos": {
-      "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
-        {
-          "grupo": "006",
-          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
-          "profesor": "MAGDALENA SOFIA BARBA FERNANDEZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ECO-11101-ECONOMIA, I": [
-        {
-          "grupo": "006",
-          "nombre": "ECO-11101-ECONOMIA, I",
-          "profesor": "MAGDALENA SOFIA BARBA FERNANDEZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "ANTONIO VIVANCO CASAMADRID": {
-    "link": "https://www.misprofesores.com/profesores/Antonio-Vivanco-Casamadrid_131190",
-    "general": 8.75,
-    "n": 16,
-    "grupos": {
-      "ECO-11010-PRINCIPIOS DE MICROECONOMIA": [
-        {
-          "grupo": "007",
-          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
-          "profesor": "ANTONIO VIVANCO CASAMADRID",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "008",
-          "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
-          "profesor": "ANTONIO VIVANCO CASAMADRID",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-11101-ECONOMIA, I": [
-        {
-          "grupo": "007",
-          "nombre": "ECO-11101-ECONOMIA, I",
-          "profesor": "ANTONIO VIVANCO CASAMADRID",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "008",
-          "nombre": "ECO-11101-ECONOMIA, I",
-          "profesor": "ANTONIO VIVANCO CASAMADRID",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-14501-ECONOMIA DE LA EMPRESA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-14501-ECONOMIA DE LA EMPRESA",
-          "profesor": "ANTONIO VIVANCO CASAMADRID",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
         }
       ]
     }
@@ -11091,8 +11286,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -11108,8 +11303,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -11124,15 +11319,15 @@ let profesores={
           "nombre": "ECO-11010-PRINCIPIOS DE MICROECONOMIA",
           "profesor": "ANDREA VILLAMIL PESQUEIRA",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ECO-11101-ECONOMIA, I": [
@@ -11141,13 +11336,47 @@ let profesores={
           "nombre": "ECO-11101-ECONOMIA, I",
           "profesor": "ANDREA VILLAMIL PESQUEIRA",
           "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
+        {
+          "grupo": "005",
+          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
+          "profesor": "ANDREA VILLAMIL PESQUEIRA",
+          "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "ECO-12102-ECONOMIA, II": [
+        {
+          "grupo": "005",
+          "nombre": "ECO-12102-ECONOMIA, II",
+          "profesor": "ANDREA VILLAMIL PESQUEIRA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -11170,8 +11399,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -11187,8 +11416,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -11204,25 +11433,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-13101-ECONOMIA INTERNACIONAL, I": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-13101-ECONOMIA INTERNACIONAL, I",
-          "profesor": "BARBARA CARRILLO FLORES",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -11233,15 +11445,15 @@ let profesores={
           "nombre": "ECO-13131-COMERCIO INTERNACIONAL",
           "profesor": "BARBARA CARRILLO FLORES",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "ECO-21103-ECONOMIA III": [
@@ -11255,51 +11467,51 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
       ]
     }
   },
-  "GUILLERMO IGNACIO GARCIA ALCOCER": {
-    "link": "https://www.misprofesores.com/profesores/Guillermo-Garc\u00eda-Alcocer_139464",
-    "general": 7.8571,
-    "n": 7,
+  "DIEGO ALEJANDRO DOMINGUEZ LARREA": {
+    "link": "https://www.misprofesores.com/profesores/Diego-Alejandro-Dom\u00ednguez-Larrea_10764",
+    "general": 6.875,
+    "n": 104,
     "grupos": {
       "ECO-11011-MICROECONOMIA APLICADA I": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "ECO-11011-MICROECONOMIA APLICADA I",
-          "profesor": "GUILLERMO IGNACIO GARCIA ALCOCER",
+          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "ECO-11103-ECONOMIA, III": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "ECO-11103-ECONOMIA, III",
-          "profesor": "GUILLERMO IGNACIO GARCIA ALCOCER",
+          "profesor": "DIEGO ALEJANDRO DOMINGUEZ LARREA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -11320,8 +11532,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         },
@@ -11335,8 +11547,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -11352,8 +11564,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         },
@@ -11367,8 +11579,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -11386,15 +11598,15 @@ let profesores={
           "nombre": "ECO-11012-MICROECONOMIA APLICADA II",
           "profesor": "CARLOS MANDUJANO FERREIRO",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "17:30-19:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ],
       "ECO-11104-ECONOMIA, IV": [
@@ -11403,39 +11615,15 @@ let profesores={
           "nombre": "ECO-11104-ECONOMIA, IV",
           "profesor": "CARLOS MANDUJANO FERREIRO",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "17:30-19:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "LEVENT ULKU": {
-    "link": "https://www.misprofesores.com/profesores/Levent-\u00dclku_16793",
-    "general": 7.3784,
-    "n": 37,
-    "grupos": {
-      "ECO-11022-MICROECONOMIA II": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-11022-MICROECONOMIA II",
-          "profesor": "LEVENT ULKU",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
@@ -11445,10 +11633,10 @@ let profesores={
     "general": 7.3636,
     "n": 11,
     "grupos": {
-      "ECO-11121-MICROECONOMIA AVANZADA I": [
+      "ECO-11022-MICROECONOMIA II": [
         {
           "grupo": "001",
-          "nombre": "ECO-11121-MICROECONOMIA AVANZADA I",
+          "nombre": "ECO-11022-MICROECONOMIA II",
           "profesor": "XINYANG WANG",
           "creditos": "6",
           "horario": "16:00-17:30",
@@ -11456,14 +11644,16 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
-        },
+        }
+      ],
+      "ECO-21111-TEO. DEL PROD. Y CONSUMIDOR": [
         {
-          "grupo": "002",
-          "nombre": "ECO-11121-MICROECONOMIA AVANZADA I",
+          "grupo": "001",
+          "nombre": "ECO-21111-TEO. DEL PROD. Y CONSUMIDOR",
           "profesor": "XINYANG WANG",
           "creditos": "6",
           "horario": "17:30-19:00",
@@ -11471,10 +11661,68 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "ANDREY  GOMBERG": {
+    "link": "https://www.misprofesores.com/profesores/Andrei-Gomberg_10762",
+    "general": 6.027,
+    "n": 37,
+    "grupos": {
+      "ECO-11023-MICROECONOMIA III": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-11023-MICROECONOMIA III",
+          "profesor": "ANDREY  GOMBERG",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "ECO-15111-ECONOMIA POLITICA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-15111-ECONOMIA POLITICA",
+          "profesor": "ANDREY  GOMBERG",
+          "creditos": "6",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
+        }
+      ],
+      "ECO-21112-EQUILIBRIO GENERAL": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-21112-EQUILIBRIO GENERAL",
+          "profesor": "ANDREY  GOMBERG",
+          "creditos": "6",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
         }
       ]
     }
@@ -11484,6 +11732,23 @@ let profesores={
     "general": 4.3636,
     "n": 11,
     "grupos": {
+      "ECO-11121-MICROECONOMIA AVANZADA I": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-11121-MICROECONOMIA AVANZADA I",
+          "profesor": "ROMANS PANCS",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
       "ECO-11227-DISE\u00d1O DE MERCADOS": [
         {
           "grupo": "001",
@@ -11495,98 +11760,49 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
-      ],
-      "ECO-21113-TEORIA DE JUEGOS": [
+      ]
+    }
+  },
+  "TRIDIB  SHARMA": {
+    "link": "https://www.misprofesores.com/profesores/Tridib-Sharma_10768",
+    "general": 6.5429,
+    "n": 35,
+    "grupos": {
+      "ECO-11122-MICROECONOMIA AVANZADA II": [
         {
           "grupo": "001",
-          "nombre": "ECO-21113-TEORIA DE JUEGOS",
-          "profesor": "ROMANS PANCS",
+          "nombre": "ECO-11122-MICROECONOMIA AVANZADA II",
+          "profesor": "TRIDIB  SHARMA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "ECO-11122-MICROECONOMIA AVANZADA II",
+          "profesor": "TRIDIB  SHARMA",
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "CHRISTIANE FABREGA CHIMALI": {
-    "link": "https://www.misprofesores.com/profesores/Christiane-Fabrega-Chimali_22910",
-    "general": 8.7851,
-    "n": 121,
-    "grupos": {
-      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
-          "profesor": "CHRISTIANE FABREGA CHIMALI",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
-          "profesor": "CHRISTIANE FABREGA CHIMALI",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-12102-ECONOMIA, II": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-12102-ECONOMIA, II",
-          "profesor": "CHRISTIANE FABREGA CHIMALI",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ECO-12102-ECONOMIA, II",
-          "profesor": "CHRISTIANE FABREGA CHIMALI",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
         }
       ]
     }
@@ -11607,8 +11823,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
         }
@@ -11624,89 +11840,10 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "ALEJANDRO DE LA BORBOLLA MONGE": {
-    "grupos": {
-      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
-        {
-          "grupo": "005",
-          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
-          "profesor": "ALEJANDRO DE LA BORBOLLA MONGE",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ECO-12102-ECONOMIA, II": [
-        {
-          "grupo": "005",
-          "nombre": "ECO-12102-ECONOMIA, II",
-          "profesor": "ALEJANDRO DE LA BORBOLLA MONGE",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "VICTOR HUGO GOMEZ AYALA": {
-    "link": "https://www.misprofesores.com/profesores/Victor-hugo-gomez-ayala_72112",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
-        {
-          "grupo": "006",
-          "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
-          "profesor": "VICTOR HUGO GOMEZ AYALA",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "ECO-12102-ECONOMIA, II": [
-        {
-          "grupo": "006",
-          "nombre": "ECO-12102-ECONOMIA, II",
-          "profesor": "VICTOR HUGO GOMEZ AYALA",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ]
     }
@@ -11715,107 +11852,135 @@ let profesores={
     "grupos": {
       "ECO-12010-PRINCIPIOS DE MACROECONOMIA": [
         {
-          "grupo": "007",
+          "grupo": "006",
           "nombre": "ECO-12010-PRINCIPIOS DE MACROECONOMIA",
           "profesor": "FELIPE JUNCAL MENDOZA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "17:30-19:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ],
       "ECO-12102-ECONOMIA, II": [
         {
-          "grupo": "007",
+          "grupo": "006",
           "nombre": "ECO-12102-ECONOMIA, II",
           "profesor": "FELIPE JUNCAL MENDOZA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "17:30-19:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH315",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
   },
-  "CRISTHIAN JOSE MANUEL SEMINARIO AMEZ": {
-    "link": "https://www.misprofesores.com/profesores/Cristhian-Seminario-Amez_164953",
-    "general": 7.7692,
-    "n": 13,
+  "ALEJANDRO HERNANDEZ DELGADO": {
+    "link": "https://www.misprofesores.com/profesores/Alejandro-Hern\u00e1ndez_17732",
+    "general": 6.0333,
+    "n": 60,
     "grupos": {
       "ECO-12011-MACROECONOMIA I": [
         {
           "grupo": "001",
           "nombre": "ECO-12011-MACROECONOMIA I",
-          "profesor": "CRISTHIAN JOSE MANUEL SEMINARIO AMEZ",
+          "profesor": "ALEJANDRO HERNANDEZ DELGADO",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "09:00-11:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ECO-12011-MACROECONOMIA I",
-          "profesor": "CRISTHIAN JOSE MANUEL SEMINARIO AMEZ",
-          "creditos": "8",
-          "horario": "18:00-20:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
         }
       ],
       "ECO-22105-ECONOMIA V": [
         {
           "grupo": "001",
           "nombre": "ECO-22105-ECONOMIA V",
-          "profesor": "CRISTHIAN JOSE MANUEL SEMINARIO AMEZ",
+          "profesor": "ALEJANDRO HERNANDEZ DELGADO",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "09:00-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ]
+    }
+  },
+  "JORGE JESUS ALONSO ORTIZ": {
+    "link": "https://www.misprofesores.com/profesores/Jorge-Alonso-Ort\u00edz_62832",
+    "general": 6.6,
+    "n": 15,
+    "grupos": {
+      "ECO-12011-MACROECONOMIA I": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-12011-MACROECONOMIA I",
+          "profesor": "JORGE JESUS ALONSO ORTIZ",
+          "creditos": "8",
+          "horario": "11:30-13:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        },
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:30"
+        }
+      ],
+      "ECO-12121-MACROECONOMIA AVANZADA": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-12121-MACROECONOMIA AVANZADA",
+          "profesor": "JORGE JESUS ALONSO ORTIZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-22105-ECONOMIA V": [
         {
           "grupo": "002",
           "nombre": "ECO-22105-ECONOMIA V",
-          "profesor": "CRISTHIAN JOSE MANUEL SEMINARIO AMEZ",
+          "profesor": "JORGE JESUS ALONSO ORTIZ",
           "creditos": "8",
-          "horario": "18:00-20:00",
+          "horario": "11:30-13:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:30"
         }
       ]
     }
@@ -11831,49 +11996,49 @@ let profesores={
           "nombre": "ECO-12012-MACROECONOMIA II",
           "profesor": "FELIPE MEZA GOIZ",
           "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ECO-12201-TEORIA Y POLITICA MONETARIA": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-12201-TEORIA Y POLITICA MONETARIA",
-          "profesor": "FELIPE MEZA GOIZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ECO-22113-MACROECONOMIA DINAMICA II": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-22113-MACROECONOMIA DINAMICA II",
-          "profesor": "FELIPE MEZA GOIZ",
-          "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
+        }
+      ],
+      "ECO-13002-MACROECONOMIA INTERNACIONAL": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-13002-MACROECONOMIA INTERNACIONAL",
+          "profesor": "FELIPE MEZA GOIZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
+        }
+      ],
+      "ECO-13102-ECONOMIA INTERNACIONAL, II": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-13102-ECONOMIA INTERNACIONAL, II",
+          "profesor": "FELIPE MEZA GOIZ",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -11889,15 +12054,15 @@ let profesores={
           "nombre": "ECO-12105-ECONOMIA, V",
           "profesor": "CARLOS HURTADO LOPEZ",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "17:30-19:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ],
       "ECO-12133-MACROECONOMIA INTERMEDIA": [
@@ -11908,11 +12073,11 @@ let profesores={
           "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -11923,114 +12088,63 @@ let profesores={
           "nombre": "ECO-12501-MACROECONOMIA Y FINANZAS PUBL",
           "profesor": "CARLOS HURTADO LOPEZ",
           "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "MIGUEL MESSMACHER LINARTAS": {
+    "link": "https://www.misprofesores.com/profesores/Miguel-Messmacher-Linartas_118897",
+    "general": 9.0,
+    "n": 6,
+    "grupos": {
+      "ECO-12121-MACROECONOMIA AVANZADA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-12121-MACROECONOMIA AVANZADA",
+          "profesor": "MIGUEL MESSMACHER LINARTAS",
+          "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
       ]
     }
   },
-  "JORGE JESUS ALONSO ORTIZ": {
-    "link": "https://www.misprofesores.com/profesores/Jorge-Alonso-Ort\u00edz_62832",
-    "general": 6.6,
-    "n": 15,
-    "grupos": {
-      "ECO-12121-MACROECONOMIA AVANZADA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-12121-MACROECONOMIA AVANZADA",
-          "profesor": "JORGE JESUS ALONSO ORTIZ",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "ECO-12121-MACROECONOMIA AVANZADA",
-          "profesor": "JORGE JESUS ALONSO ORTIZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH103",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "RAFAEL GUERRA CABRERA": {
-    "link": "https://www.misprofesores.com/profesores/Rafael-Guerra-Cabrera_106001",
-    "general": 9.4286,
-    "n": 14,
-    "grupos": {
-      "ECO-12121-MACROECONOMIA AVANZADA": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-12121-MACROECONOMIA AVANZADA",
-          "profesor": "RAFAEL GUERRA CABRERA",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
-        }
-      ],
-      "ECO-12126-TEMAS DE MACROECONOMIA": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-12126-TEMAS DE MACROECONOMIA",
-          "profesor": "RAFAEL GUERRA CABRERA",
-          "creditos": "6",
-          "horario": "19:00-22:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "22:00"
-        }
-      ]
-    }
-  },
-  "CARLOS SANTIAGO BAZDRESCH BARQUET": {
+  "JOSE MARTINEZ GUTIERREZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Martinez-Gutierrez_137434",
+    "general": 5.0,
+    "n": 2,
     "grupos": {
       "ECO-12201-TEORIA Y POLITICA MONETARIA": [
         {
           "grupo": "001",
           "nombre": "ECO-12201-TEORIA Y POLITICA MONETARIA",
-          "profesor": "CARLOS SANTIAGO BAZDRESCH BARQUET",
+          "profesor": "JOSE MARTINEZ GUTIERREZ",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "08:30-10:00",
           "dias": [
-            "MI",
+            "LU",
             "VI"
           ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -12046,30 +12160,30 @@ let profesores={
           "nombre": "ECO-13001-MICROECONOMIA INTERNACIONAL",
           "profesor": "DANIEL ISAAC CHIQUIAR CIKUREL",
           "creditos": "6",
-          "horario": "10:30-12:00",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         },
         {
           "grupo": "002",
           "nombre": "ECO-13001-MICROECONOMIA INTERNACIONAL",
           "profesor": "DANIEL ISAAC CHIQUIAR CIKUREL",
           "creditos": "6",
-          "horario": "12:00-13:30",
+          "horario": "13:00-14:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ],
       "ECO-13101-ECONOMIA INTERNACIONAL, I": [
@@ -12078,107 +12192,30 @@ let profesores={
           "nombre": "ECO-13101-ECONOMIA INTERNACIONAL, I",
           "profesor": "DANIEL ISAAC CHIQUIAR CIKUREL",
           "creditos": "6",
-          "horario": "10:30-12:00",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         },
         {
           "grupo": "002",
           "nombre": "ECO-13101-ECONOMIA INTERNACIONAL, I",
           "profesor": "DANIEL ISAAC CHIQUIAR CIKUREL",
           "creditos": "6",
-          "horario": "12:00-13:30",
+          "horario": "13:00-14:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        }
-      ]
-    }
-  },
-  "ALAIN IZE LAMACHE": {
-    "grupos": {
-      "ECO-13101-ECONOMIA INTERNACIONAL, I": [
-        {
-          "grupo": "004",
-          "nombre": "ECO-13101-ECONOMIA INTERNACIONAL, I",
-          "profesor": "ALAIN IZE LAMACHE",
-          "creditos": "6",
-          "horario": "08:00-11:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "11:00"
-        }
-      ],
-      "ECO-17103-SEMINARIO DE LA ECO. DE MEX.": [
-        {
-          "grupo": "002",
-          "nombre": "ECO-17103-SEMINARIO DE LA ECO. DE MEX.",
-          "profesor": "ALAIN IZE LAMACHE",
-          "creditos": "6",
-          "horario": "08:00-11:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "CARLOS ERNESTO URRUTIA VILLALOBOS": {
-    "link": "https://www.misprofesores.com/profesores/Carlos-Ernesto-Urrutia-Villalobos_10765",
-    "general": 7.8519,
-    "n": 27,
-    "grupos": {
-      "ECO-13102-ECONOMIA INTERNACIONAL, II": [
-        {
-          "grupo": "002",
-          "nombre": "ECO-13102-ECONOMIA INTERNACIONAL, II",
-          "profesor": "CARLOS ERNESTO URRUTIA VILLALOBOS",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "ECO-18300-CRECIMIENTO ECONOMICO": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-18300-CRECIMIENTO ECONOMICO",
-          "profesor": "CARLOS ERNESTO URRUTIA VILLALOBOS",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ]
     }
@@ -12195,9 +12232,49 @@ let profesores={
           "dias": [
             "VI"
           ],
-          "salon": "RH101",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "JOYCE CAROL  SADKA": {
+    "link": "https://www.misprofesores.com/profesores/Joyce-Carol-Sadka_10766",
+    "general": 5.8491,
+    "n": 53,
+    "grupos": {
+      "ECO-14208-ANAL. ECON. DEL DER. II": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-14208-ANAL. ECON. DEL DER. II",
+          "profesor": "JOYCE CAROL  SADKA",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "ECO-14210-SEMIN ANAL ECONOM DEL DERECHO": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-14210-SEMIN ANAL ECONOM DEL DERECHO",
+          "profesor": "JOYCE CAROL  SADKA",
+          "creditos": "3",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         }
       ]
@@ -12214,56 +12291,56 @@ let profesores={
           "nombre": "ECO-14303-ECONOMIA DE LA REGULACION",
           "profesor": "SHAUN DAVID MCRAE",
           "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-20513-MICROECONOMETRIA AVANZADA": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-20513-MICROECONOMETRIA AVANZADA",
+          "profesor": "SHAUN DAVID MCRAE",
+          "creditos": "7",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
       ]
     }
   },
-  "RICARDO SERGIO FADL KURI": {
-    "link": "https://www.misprofesores.com/profesores/Ricardo-Sergio-Fadl-Kuri_22857",
-    "general": 6.9474,
-    "n": 38,
+  "DAVID LAMB DE VALDES": {
+    "link": "https://www.misprofesores.com/profesores/David-Lamb-de-Valdes_171622",
+    "general": 9.6667,
+    "n": 6,
     "grupos": {
-      "ECO-15101-FINANZAS PUBLICAS": [
+      "ECO-14502-ECONOMIA GERENCIAL": [
         {
           "grupo": "001",
-          "nombre": "ECO-15101-FINANZAS PUBLICAS",
-          "profesor": "RICARDO SERGIO FADL KURI",
-          "creditos": "6",
-          "horario": "10:00-11:30",
+          "nombre": "ECO-14502-ECONOMIA GERENCIAL",
+          "profesor": "DAVID LAMB DE VALDES",
+          "creditos": "8",
+          "horario": "10:00-12:00",
           "dias": [
-            "MA",
-            "JU"
+            "MI",
+            "VI"
           ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "ECO-15110-EVALUACION DE PROYECTOS": [
-        {
-          "grupo": "001",
-          "nombre": "ECO-15110-EVALUACION DE PROYECTOS",
-          "profesor": "RICARDO SERGIO FADL KURI",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "fin": "12:00"
         }
       ]
     }
@@ -12275,7 +12352,7 @@ let profesores={
     "grupos": {
       "ECO-15101-FINANZAS PUBLICAS": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "ECO-15101-FINANZAS PUBLICAS",
           "profesor": "ARTURO RAMIREZ VERDUGO",
           "creditos": "6",
@@ -12284,104 +12361,135 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
       ]
     }
   },
-  "MANETT ROCIO VARGAS GARCIA": {
+  "LOUIS ZALTZMAN KORNHAUSER": {
+    "link": "https://www.misprofesores.com/profesores/Louis-Zaltzman_186549",
+    "general": 9.6,
+    "n": 5,
     "grupos": {
-      "ECO-15201-ECONOMIA DE LA SALUD (OP)": [
+      "ECO-15491-ECO. EXPERIM. Y DE LA CONDUCTA": [
         {
           "grupo": "001",
-          "nombre": "ECO-15201-ECONOMIA DE LA SALUD (OP)",
-          "profesor": "MANETT ROCIO VARGAS GARCIA",
+          "nombre": "ECO-15491-ECO. EXPERIM. Y DE LA CONDUCTA",
+          "profesor": "LOUIS ZALTZMAN KORNHAUSER",
           "creditos": "6",
-          "horario": "07:00-10:00",
+          "horario": "17:30-20:30",
           "dias": [
-            "VI"
+            "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "20:30"
         }
       ]
     }
   },
-  "BERNARDO BATIZ LAZO": {
+  "JOSE ANTONIO MERCHANT CERVANTES": {
     "grupos": {
       "ECO-17100-HISTORIA ECONOMICA DE MEXICO": [
         {
-          "grupo": "002",
-          "nombre": "ECO-17100-HISTORIA ECONOMICA DE MEXICO",
-          "profesor": "BERNARDO BATIZ LAZO",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "ECO-17220-HISTORIA ECONOMICA MODERNA": [
-        {
           "grupo": "001",
-          "nombre": "ECO-17220-HISTORIA ECONOMICA MODERNA",
-          "profesor": "BERNARDO BATIZ LAZO",
+          "nombre": "ECO-17100-HISTORIA ECONOMICA DE MEXICO",
+          "profesor": "JOSE ANTONIO MERCHANT CERVANTES",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
   },
   "MOISES TIKTIN NICKIN": {
     "grupos": {
-      "ECO-17100-HISTORIA ECONOMICA DE MEXICO": [
-        {
-          "grupo": "003",
-          "nombre": "ECO-17100-HISTORIA ECONOMICA DE MEXICO",
-          "profesor": "MOISES TIKTIN NICKIN",
-          "creditos": "6",
-          "horario": "11:30-14:30",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "14:30"
-        }
-      ],
-      "ECO-17201-HISTORIA ECO. DEL SIGLO XX(OP)": [
+      "ECO-17220-HISTORIA ECONOMICA MODERNA": [
         {
           "grupo": "001",
-          "nombre": "ECO-17201-HISTORIA ECO. DEL SIGLO XX(OP)",
+          "nombre": "ECO-17220-HISTORIA ECONOMICA MODERNA",
           "profesor": "MOISES TIKTIN NICKIN",
           "creditos": "6",
-          "horario": "11:30-14:30",
+          "horario": "11:30-13:30",
           "dias": [
             "JU"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
-          "fin": "14:30"
+          "fin": "13:30"
+        }
+      ]
+    }
+  },
+  "MANETT ROCIO VARGAS GARCIA": {
+    "grupos": {
+      "ECO-18101-DESARROLLO ECONOMICO I": [
+        {
+          "grupo": "002",
+          "nombre": "ECO-18101-DESARROLLO ECONOMICO I",
+          "profesor": "MANETT ROCIO VARGAS GARCIA",
+          "creditos": "6",
+          "horario": "07:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "CARLOS ERNESTO URRUTIA VILLALOBOS": {
+    "link": "https://www.misprofesores.com/profesores/Carlos-Ernesto-Urrutia-Villalobos_10765",
+    "general": 7.8519,
+    "n": 27,
+    "grupos": {
+      "ECO-18300-CRECIMIENTO ECONOMICO": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-18300-CRECIMIENTO ECONOMICO",
+          "profesor": "CARLOS ERNESTO URRUTIA VILLALOBOS",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "ECO-22112-MACROECONOM\u00cdA DIN\u00c1MICA I": [
+        {
+          "grupo": "001",
+          "nombre": "ECO-22112-MACROECONOM\u00cdA DIN\u00c1MICA I",
+          "profesor": "CARLOS ERNESTO URRUTIA VILLALOBOS",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -12402,8 +12510,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH113",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
         }
@@ -12421,32 +12529,47 @@ let profesores={
           "nombre": "EGN-11163-NEW HISTORIC PERSPECT. OF MEX.",
           "profesor": "VICTOR ALBERTO VILLAVICENCIO NAVARRO",
           "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
-        {
-          "grupo": "002",
-          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
-          "profesor": "VICTOR ALBERTO VILLAVICENCIO NAVARRO",
-          "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH207",
+          "salon": "RH210",
           "campus": "RIO HONDO",
           "inicio": "10:00",
           "fin": "11:30"
+        }
+      ],
+      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
+        {
+          "grupo": "009",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "VICTOR ALBERTO VILLAVICENCIO NAVARRO",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:30"
+        },
+        {
+          "grupo": "010",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "VICTOR ALBERTO VILLAVICENCIO NAVARRO",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
@@ -12464,7 +12587,7 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH207",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
@@ -12488,7 +12611,7 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH206",
+          "salon": "RH207",
           "campus": "RIO HONDO",
           "inicio": "11:30",
           "fin": "13:00"
@@ -12496,40 +12619,142 @@ let profesores={
       ]
     }
   },
-  "FERNANDO RODRIGUEZ DOVAL": {
-    "link": "https://www.misprofesores.com/profesores/Fernando-Rodriguez-Doval_74703",
-    "general": 8.7647,
-    "n": 34,
+  "JOSE EZEQUIEL SOTO SANCHEZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Ezequiel-Soto-S\u00e1nchez_152631",
+    "general": 7.8182,
+    "n": 11,
     "grupos": {
-      "EGN-11171-CAT. EXT. MANUEL GOMEZ MORIN:": [
+      "EGN-11172-MATEMATICAS Y FILOSOFIA": [
         {
           "grupo": "001",
-          "nombre": "EGN-11171-CAT. EXT. MANUEL GOMEZ MORIN:",
-          "profesor": "FERNANDO RODRIGUEZ DOVAL",
+          "nombre": "EGN-11172-MATEMATICAS Y FILOSOFIA",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
           "salon": "RH210",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "MAT-14390-MATEMATICA COMPUTACIONAL": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-14390-MATEMATICA COMPUTACIONAL",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "MAT-14850-MODELOS MATEMATICOS I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-14850-MODELOS MATEMATICOS I",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
+      "MAT-24406-ANALISIS NUMERICO I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24406-ANALISIS NUMERICO I",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "MAT-24410-PROGRAMACION LINEAL": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24410-PROGRAMACION LINEAL",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
+      "MAT-24431-OPTIMIZACION NUMERICA, I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24431-OPTIMIZACION NUMERICA, I",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "8",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "MAT-24435-OPTIMIZACION NUMERICA II": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24435-OPTIMIZACION NUMERICA II",
+          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ]
     }
   },
-  "MARIA TERESITA PAVIA LOPEZ": {
-    "link": "https://www.misprofesores.com/profesores/Maria-Teresita-Pavia-Lopez_16797",
-    "general": 7.313,
-    "n": 131,
+  "MARIA ARIETTE ALVAREZ KURI": {
+    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-Ariette-\u00c1lvarez-Kuri_21114",
+    "general": 6.5328,
+    "n": 137,
     "grupos": {
       "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
           "grupo": "001",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MARIA TERESITA PAVIA LOPEZ",
+          "profesor": "MARIA ARIETTE ALVAREZ KURI",
           "creditos": "6",
           "horario": "07:00-08:00",
           "dias": [
@@ -12537,72 +12762,15 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH201",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:00"
         },
-        {
-          "grupo": "003",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MARIA TERESITA PAVIA LOPEZ",
-          "creditos": "6",
-          "horario": "08:00-09:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MARIA TERESITA PAVIA LOPEZ",
-          "creditos": "6",
-          "horario": "09:00-10:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MONICA CECILIA SOTO BETANCOURT": {
-    "link": "https://www.misprofesores.com/profesores/M\u00f3nica-Cecilia-Soto-Betancourt_74692",
-    "general": 6.2203,
-    "n": 59,
-    "grupos": {
-      "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
           "grupo": "002",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MONICA CECILIA SOTO BETANCOURT",
-          "creditos": "6",
-          "horario": "07:00-08:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        },
-        {
-          "grupo": "004",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MONICA CECILIA SOTO BETANCOURT",
+          "profesor": "MARIA ARIETTE ALVAREZ KURI",
           "creditos": "6",
           "horario": "08:00-09:00",
           "dias": [
@@ -12610,26 +12778,10 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH202",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
-        },
-        {
-          "grupo": "007",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "MONICA CECILIA SOTO BETANCOURT",
-          "creditos": "6",
-          "horario": "10:00-11:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
         }
       ]
     }
@@ -12641,7 +12793,7 @@ let profesores={
     "grupos": {
       "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
-          "grupo": "006",
+          "grupo": "003",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "DIEGO ALEJANDRO OTERO ANGELINI",
           "creditos": "6",
@@ -12651,13 +12803,13 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH202",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "09:00",
           "fin": "10:00"
         },
         {
-          "grupo": "008",
+          "grupo": "004",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "DIEGO ALEJANDRO OTERO ANGELINI",
           "creditos": "6",
@@ -12667,7 +12819,7 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH202",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "10:00",
           "fin": "11:00"
@@ -12675,16 +12827,16 @@ let profesores={
       ]
     }
   },
-  "GABRIELA HERNANDEZ GARCIA": {
-    "link": "https://www.misprofesores.com/profesores/Gabriela-Hern\u00e1ndez-Garc\u00eda_198368",
-    "general": 0.0,
-    "n": 0,
+  "JAIME RUIZ DE SANTIAGO Y SIERRA": {
+    "link": "https://www.misprofesores.com/profesores/Jaime-Ruiz-de-Santiago-y-Sierra_21773",
+    "general": 7.4259,
+    "n": 54,
     "grupos": {
       "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
-          "grupo": "009",
+          "grupo": "005",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "GABRIELA HERNANDEZ GARCIA",
+          "profesor": "JAIME RUIZ DE SANTIAGO Y SIERRA",
           "creditos": "6",
           "horario": "11:00-12:00",
           "dias": [
@@ -12692,59 +12844,44 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH202",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "11:00",
           "fin": "12:00"
-        },
-        {
-          "grupo": "012",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "GABRIELA HERNANDEZ GARCIA",
-          "creditos": "6",
-          "horario": "12:00-13:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "013",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "GABRIELA HERNANDEZ GARCIA",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
         }
       ],
-      "IIO-16180-SEMINARIO DE TITULACION": [
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
         {
-          "grupo": "001",
-          "nombre": "IIO-16180-SEMINARIO DE TITULACION",
-          "profesor": "GABRIELA HERNANDEZ GARCIA",
+          "grupo": "005",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "JAIME RUIZ DE SANTIAGO Y SIERRA",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "09:00-10:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI",
+            "VI"
           ],
-          "salon": "RH314",
+          "salon": "RH205",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "inicio": "09:00",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "007",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "JAIME RUIZ DE SANTIAGO Y SIERRA",
+          "creditos": "6",
+          "horario": "10:00-11:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH205",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:00"
         }
       ]
     }
@@ -12756,23 +12893,7 @@ let profesores={
     "grupos": {
       "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
-          "grupo": "010",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "CECILIA GALAVIZ ALVAREZ",
-          "creditos": "6",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH203",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "011",
+          "grupo": "006",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "CECILIA GALAVIZ ALVAREZ",
           "creditos": "6",
@@ -12782,28 +12903,26 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH203",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "12:00",
           "fin": "13:00"
-        }
-      ],
-      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        },
         {
-          "grupo": "003",
-          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "grupo": "007",
+          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "CECILIA GALAVIZ ALVAREZ",
           "creditos": "6",
-          "horario": "10:00-11:00",
+          "horario": "13:00-14:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH203",
+          "salon": "RH206",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
+          "inicio": "13:00",
+          "fin": "14:00"
         }
       ]
     }
@@ -12815,7 +12934,7 @@ let profesores={
     "grupos": {
       "EGN-17121-IDEAS E INST. POL. Y SOC. I": [
         {
-          "grupo": "014",
+          "grupo": "008",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "JAVIER ARTURO VELAZQUEZ GALVAN",
           "creditos": "6",
@@ -12825,56 +12944,40 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH205",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:00"
         },
         {
-          "grupo": "016",
+          "grupo": "009",
           "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
           "profesor": "JAVIER ARTURO VELAZQUEZ GALVAN",
           "creditos": "6",
-          "horario": "18:00-19:00",
+          "horario": "17:00-18:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH205",
+          "salon": "RH206",
           "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:00"
-        },
-        {
-          "grupo": "017",
-          "nombre": "EGN-17121-IDEAS E INST. POL. Y SOC. I",
-          "profesor": "JAVIER ARTURO VELAZQUEZ GALVAN",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH210",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
+          "inicio": "17:00",
+          "fin": "18:00"
         }
       ]
     }
   },
-  "MARIA ARIETTE ALVAREZ KURI": {
-    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-Ariette-\u00c1lvarez-Kuri_21114",
-    "general": 6.5328,
-    "n": 137,
+  "MARIA TERESITA PAVIA LOPEZ": {
+    "link": "https://www.misprofesores.com/profesores/Maria-Teresita-Pavia-Lopez_16797",
+    "general": 7.313,
+    "n": 131,
     "grupos": {
       "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
         {
           "grupo": "001",
           "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
-          "profesor": "MARIA ARIETTE ALVAREZ KURI",
+          "profesor": "MARIA TERESITA PAVIA LOPEZ",
           "creditos": "6",
           "horario": "07:00-08:00",
           "dias": [
@@ -12882,17 +12985,15 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH203",
+          "salon": "RH205",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:00"
-        }
-      ],
-      "EGN-17123-IDEAS E INST. POL. Y SOC. III": [
+        },
         {
           "grupo": "002",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "MARIA ARIETTE ALVAREZ KURI",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "MARIA TERESITA PAVIA LOPEZ",
           "creditos": "6",
           "horario": "08:00-09:00",
           "dias": [
@@ -12900,40 +13001,24 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH203",
+          "salon": "RH205",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
-        },
-        {
-          "grupo": "004",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "MARIA ARIETTE ALVAREZ KURI",
-          "creditos": "6",
-          "horario": "09:00-10:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH203",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
         }
       ]
     }
   },
-  "JOSE RAFAEL GONZALEZ DIAZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Rafael-Gonzalez-D\u00edaz_15985",
-    "general": 6.5043,
-    "n": 234,
+  "MONICA CECILIA SOTO BETANCOURT": {
+    "link": "https://www.misprofesores.com/profesores/M\u00f3nica-Cecilia-Soto-Betancourt_74692",
+    "general": 6.2203,
+    "n": 59,
     "grupos": {
       "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
-          "profesor": "JOSE RAFAEL GONZALEZ DIAZ",
+          "profesor": "MONICA CECILIA SOTO BETANCOURT",
           "creditos": "6",
           "horario": "08:00-09:00",
           "dias": [
@@ -12949,7 +13034,107 @@ let profesores={
         {
           "grupo": "004",
           "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "MONICA CECILIA SOTO BETANCOURT",
+          "creditos": "6",
+          "horario": "09:00-10:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "JOSE RAFAEL GONZALEZ DIAZ": {
+    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Rafael-Gonzalez-D\u00edaz_15985",
+    "general": 6.5043,
+    "n": 234,
+    "grupos": {
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        {
+          "grupo": "006",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
           "profesor": "JOSE RAFAEL GONZALEZ DIAZ",
+          "creditos": "6",
+          "horario": "10:00-11:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:00"
+        }
+      ],
+      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
+        {
+          "grupo": "005",
+          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
+          "profesor": "JOSE RAFAEL GONZALEZ DIAZ",
+          "creditos": "6",
+          "horario": "11:00-12:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH201",
+          "campus": "RIO HONDO",
+          "inicio": "11:00",
+          "fin": "12:00"
+        },
+        {
+          "grupo": "006",
+          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
+          "profesor": "JOSE RAFAEL GONZALEZ DIAZ",
+          "creditos": "6",
+          "horario": "13:00-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH201",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "GABRIELA HERNANDEZ GARCIA": {
+    "link": "https://www.misprofesores.com/profesores/Gabriela-Hern\u00e1ndez-Garc\u00eda_198368",
+    "general": 0.0,
+    "n": 0,
+    "grupos": {
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        {
+          "grupo": "008",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "GABRIELA HERNANDEZ GARCIA",
+          "creditos": "6",
+          "horario": "11:00-12:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH205",
+          "campus": "RIO HONDO",
+          "inicio": "11:00",
+          "fin": "12:00"
+        },
+        {
+          "grupo": "010",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "GABRIELA HERNANDEZ GARCIA",
           "creditos": "6",
           "horario": "12:00-13:00",
           "dias": [
@@ -12961,11 +13146,52 @@ let profesores={
           "campus": "RIO HONDO",
           "inicio": "12:00",
           "fin": "13:00"
+        }
+      ]
+    }
+  },
+  "CARLOS GUTIERREZ LOZANO": {
+    "link": "https://www.misprofesores.com/profesores/Carlos-Gutierrez-Lozano_47603",
+    "general": 6.8333,
+    "n": 102,
+    "grupos": {
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        {
+          "grupo": "009",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "CARLOS GUTIERREZ LOZANO",
+          "creditos": "6",
+          "horario": "11:00-12:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "11:00",
+          "fin": "12:00"
         },
         {
-          "grupo": "006",
+          "grupo": "011",
           "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
-          "profesor": "JOSE RAFAEL GONZALEZ DIAZ",
+          "profesor": "CARLOS GUTIERREZ LOZANO",
+          "creditos": "6",
+          "horario": "12:00-13:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "12:00",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "012",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "CARLOS GUTIERREZ LOZANO",
           "creditos": "6",
           "horario": "13:00-14:00",
           "dias": [
@@ -12973,10 +13199,51 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH205",
+          "salon": "RH204",
           "campus": "RIO HONDO",
           "inicio": "13:00",
           "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "PAVEL JIMENEZ VAZQUEZ": {
+    "link": "https://www.misprofesores.com/profesores/Pavel-Jimenez_19862",
+    "general": 6.3182,
+    "n": 44,
+    "grupos": {
+      "EGN-17122-IDEAS E INST. POL. Y SOC. II": [
+        {
+          "grupo": "013",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "PAVEL JIMENEZ VAZQUEZ",
+          "creditos": "6",
+          "horario": "16:00-17:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:00"
+        },
+        {
+          "grupo": "014",
+          "nombre": "EGN-17122-IDEAS E INST. POL. Y SOC. II",
+          "profesor": "PAVEL JIMENEZ VAZQUEZ",
+          "creditos": "6",
+          "horario": "17:00-18:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH204",
+          "campus": "RIO HONDO",
+          "inicio": "17:00",
+          "fin": "18:00"
         }
       ]
     }
@@ -12992,94 +13259,37 @@ let profesores={
           "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
           "profesor": "JESUS ALEJANDRO ORDIERES SIERES",
           "creditos": "6",
-          "horario": "07:00-08:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "JESUS ALEJANDRO ORDIERES SIERES",
-          "creditos": "6",
           "horario": "08:00-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH205",
+          "salon": "RH203",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
         },
         {
-          "grupo": "005",
+          "grupo": "002",
           "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
           "profesor": "JESUS ALEJANDRO ORDIERES SIERES",
           "creditos": "6",
-          "horario": "10:00-11:00",
+          "horario": "09:00-10:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH205",
+          "salon": "RH203",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ],
-      "SDI-15816-SEMINARIO DE TITULACION": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-15816-SEMINARIO DE TITULACION",
-          "profesor": "JESUS ALEJANDRO ORDIERES SIERES",
-          "creditos": "4",
-          "horario": "18:00-20:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHCC201",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
-        }
-      ]
-    }
-  },
-  "ALFREDO GERARDO MARTINEZ OJEDA": {
-    "link": "https://www.misprofesores.com/profesores/Alfredo-G.-Martinez-Ojeda_30716",
-    "general": 8.3333,
-    "n": 99,
-    "grupos": {
-      "EGN-17123-IDEAS E INST. POL. Y SOC. III": [
-        {
-          "grupo": "006",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
-          "creditos": "6",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
+          "inicio": "09:00",
+          "fin": "10:00"
         },
         {
-          "grupo": "009",
+          "grupo": "004",
           "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
+          "profesor": "JESUS ALEJANDRO ORDIERES SIERES",
           "creditos": "6",
           "horario": "16:00-17:00",
           "dias": [
@@ -13087,83 +13297,35 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH208",
+          "salon": "RH205",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:00"
-        },
-        {
-          "grupo": "010",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
-          "creditos": "6",
-          "horario": "17:00-18:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:00"
         }
       ]
     }
   },
-  "CARLOS GUTIERREZ LOZANO": {
-    "link": "https://www.misprofesores.com/profesores/Carlos-Gutierrez-Lozano_47603",
-    "general": 6.8333,
-    "n": 102,
+  "JUAN CARLOS MANSUR GARDA": {
+    "link": "https://www.misprofesores.com/profesores/Juan-Carlos-Mansur-Garda_10820",
+    "general": 7.3129,
+    "n": 147,
     "grupos": {
       "EGN-17123-IDEAS E INST. POL. Y SOC. III": [
         {
-          "grupo": "007",
+          "grupo": "003",
           "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "CARLOS GUTIERREZ LOZANO",
+          "profesor": "JUAN CARLOS MANSUR GARDA",
           "creditos": "6",
-          "horario": "12:00-13:00",
+          "horario": "11:00-12:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH208",
+          "salon": "RH203",
           "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "008",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "CARLOS GUTIERREZ LOZANO",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        },
-        {
-          "grupo": "011",
-          "nombre": "EGN-17123-IDEAS E INST. POL. Y SOC. III",
-          "profesor": "CARLOS GUTIERREZ LOZANO",
-          "creditos": "6",
-          "horario": "10:00-11:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
+          "inicio": "11:00",
+          "fin": "12:00"
         }
       ]
     }
@@ -13185,72 +13347,15 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH206",
+          "salon": "RH201",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:00"
         },
-        {
-          "grupo": "005",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "FRANCISCO ALEJANDRO GONZALEZ GOMEZ",
-          "creditos": "6",
-          "horario": "08:00-09:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "006",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "FRANCISCO ALEJANDRO GONZALEZ GOMEZ",
-          "creditos": "6",
-          "horario": "09:00-10:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "SILVANO ANTONIO ESPINDOLA PARRA": {
-    "link": "https://www.misprofesores.com/profesores/Silvano-Antonio-Esp\u00edndola-Parra_20718",
-    "general": 9.3889,
-    "n": 90,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
         {
           "grupo": "002",
           "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "SILVANO ANTONIO ESPINDOLA PARRA",
-          "creditos": "6",
-          "horario": "07:00-08:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "SILVANO ANTONIO ESPINDOLA PARRA",
+          "profesor": "FRANCISCO ALEJANDRO GONZALEZ GOMEZ",
           "creditos": "6",
           "horario": "08:00-09:00",
           "dias": [
@@ -13258,124 +13363,10 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH207",
+          "salon": "RH201",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "ANA REGINA LUEVANO CAYON": {
-    "link": "https://www.misprofesores.com/profesores/Ana-Regina-Luevano-Cayon_84418",
-    "general": 7.1333,
-    "n": 60,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "004",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANA REGINA LUEVANO CAYON",
-          "creditos": "6",
-          "horario": "08:00-09:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "008",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANA REGINA LUEVANO CAYON",
-          "creditos": "6",
-          "horario": "09:00-10:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "009",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANA REGINA LUEVANO CAYON",
-          "creditos": "6",
-          "horario": "10:00-11:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "GERARDO FERNANDEZ FERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Gerardo-Fernandez-Fernandez_79716",
-    "general": 6.3898,
-    "n": 59,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "007",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "GERARDO FERNANDEZ FERNANDEZ",
-          "creditos": "6",
-          "horario": "09:00-10:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "010",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "GERARDO FERNANDEZ FERNANDEZ",
-          "creditos": "6",
-          "horario": "10:00-11:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        },
-        {
-          "grupo": "013",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "GERARDO FERNANDEZ FERNANDEZ",
-          "creditos": "6",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
         }
       ]
     }
@@ -13384,134 +13375,20 @@ let profesores={
     "grupos": {
       "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
         {
-          "grupo": "011",
+          "grupo": "003",
           "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
           "profesor": "ALBERTO QUIROZ AVILA",
           "creditos": "6",
-          "horario": "10:00-11:00",
+          "horario": "09:00-10:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH207",
+          "salon": "RH201",
           "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "ANTONIO LOPEZ VEGA": {
-    "link": "https://www.misprofesores.com/profesores/Antonio-L\u00f3pez-Vega_186030",
-    "general": 9.0,
-    "n": 3,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "012",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANTONIO LOPEZ VEGA",
-          "creditos": "6",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "016",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANTONIO LOPEZ VEGA",
-          "creditos": "6",
-          "horario": "12:00-13:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "019",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ANTONIO LOPEZ VEGA",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "PAVEL JIMENEZ VAZQUEZ": {
-    "link": "https://www.misprofesores.com/profesores/Pavel-Jimenez_19862",
-    "general": 6.3182,
-    "n": 44,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "014",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "PAVEL JIMENEZ VAZQUEZ",
-          "creditos": "6",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "017",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "PAVEL JIMENEZ VAZQUEZ",
-          "creditos": "6",
-          "horario": "12:00-13:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "018",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "PAVEL JIMENEZ VAZQUEZ",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
+          "inicio": "09:00",
+          "fin": "10:00"
         }
       ]
     }
@@ -13523,11 +13400,11 @@ let profesores={
     "grupos": {
       "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
         {
-          "grupo": "015",
+          "grupo": "004",
           "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
           "profesor": "ALFREDO VILLAFRANCA QUINTO",
           "creditos": "6",
-          "horario": "12:00-13:00",
+          "horario": "10:00-11:00",
           "dias": [
             "LU",
             "MI",
@@ -13535,72 +13412,15 @@ let profesores={
           ],
           "salon": "RH201",
           "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "024",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ALFREDO VILLAFRANCA QUINTO",
-          "creditos": "6",
-          "horario": "17:00-18:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:00"
-        },
-        {
-          "grupo": "025",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "ALFREDO VILLAFRANCA QUINTO",
-          "creditos": "6",
-          "horario": "18:00-19:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "DAVID MORENO GUINEA": {
-    "link": "https://www.misprofesores.com/profesores/David-Moreno-Guinea_50351",
-    "general": 8.04,
-    "n": 50,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "020",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "DAVID MORENO GUINEA",
-          "creditos": "6",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH203",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
+          "inicio": "10:00",
+          "fin": "11:00"
         }
       ],
       "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
         {
-          "grupo": "004",
+          "grupo": "011",
           "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
-          "profesor": "DAVID MORENO GUINEA",
+          "profesor": "ALFREDO VILLAFRANCA QUINTO",
           "creditos": "6",
           "horario": "11:00-12:00",
           "dias": [
@@ -13608,15 +13428,15 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH210",
+          "salon": "RH207",
           "campus": "RIO HONDO",
           "inicio": "11:00",
           "fin": "12:00"
         },
         {
-          "grupo": "005",
+          "grupo": "013",
           "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
-          "profesor": "DAVID MORENO GUINEA",
+          "profesor": "ALFREDO VILLAFRANCA QUINTO",
           "creditos": "6",
           "horario": "12:00-13:00",
           "dias": [
@@ -13624,67 +13444,10 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH210",
+          "salon": "RH208",
           "campus": "RIO HONDO",
           "inicio": "12:00",
           "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "JAVIER ESPINO MARTIN": {
-    "link": "https://www.misprofesores.com/profesores/Javier-Espino-Martin_83907",
-    "general": 7.78,
-    "n": 50,
-    "grupos": {
-      "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
-        {
-          "grupo": "021",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "JAVIER ESPINO MARTIN",
-          "creditos": "6",
-          "horario": "16:00-17:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
-        },
-        {
-          "grupo": "023",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "JAVIER ESPINO MARTIN",
-          "creditos": "6",
-          "horario": "17:00-18:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:00"
-        },
-        {
-          "grupo": "026",
-          "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
-          "profesor": "JAVIER ESPINO MARTIN",
-          "creditos": "6",
-          "horario": "18:00-19:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:00"
         }
       ]
     }
@@ -13696,7 +13459,7 @@ let profesores={
     "grupos": {
       "EGN-17141-PROB. DE LA CIV. CONTEMP., I": [
         {
-          "grupo": "022",
+          "grupo": "007",
           "nombre": "EGN-17141-PROB. DE LA CIV. CONTEMP., I",
           "profesor": "JOSE PANTALEON DOMINGUEZ ESPONDA",
           "creditos": "6",
@@ -13706,7 +13469,7 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH206",
+          "salon": "RH203",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:00"
@@ -13714,7 +13477,23 @@ let profesores={
       ],
       "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
         {
-          "grupo": "006",
+          "grupo": "016",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "JOSE PANTALEON DOMINGUEZ ESPONDA",
+          "creditos": "6",
+          "horario": "13:00-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH203",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
+        },
+        {
+          "grupo": "018",
           "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
           "profesor": "JOSE PANTALEON DOMINGUEZ ESPONDA",
           "creditos": "6",
@@ -13724,7 +13503,7 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH206",
+          "salon": "RH203",
           "campus": "RIO HONDO",
           "inicio": "17:00",
           "fin": "18:00"
@@ -13749,13 +13528,13 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH210",
+          "salon": "RH202",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:00"
         },
         {
-          "grupo": "002",
+          "grupo": "004",
           "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
           "profesor": "SERGIO MIGUEL SARMIENTO SERRANO",
           "creditos": "6",
@@ -13765,15 +13544,81 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH210",
+          "salon": "RH202",
+          "campus": "RIO HONDO",
+          "inicio": "08:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "SILVANO ANTONIO ESPINDOLA PARRA": {
+    "link": "https://www.misprofesores.com/profesores/Silvano-Antonio-Esp\u00edndola-Parra_20718",
+    "general": 9.3889,
+    "n": 90,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "002",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "SILVANO ANTONIO ESPINDOLA PARRA",
+          "creditos": "6",
+          "horario": "07:00-08:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "SILVANO ANTONIO ESPINDOLA PARRA",
+          "creditos": "6",
+          "horario": "08:00-09:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "08:00",
+          "fin": "09:00"
+        }
+      ]
+    }
+  },
+  "ANA REGINA LUEVANO CAYON": {
+    "link": "https://www.misprofesores.com/profesores/Ana-Regina-Luevano-Cayon_84418",
+    "general": 7.1333,
+    "n": 60,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "005",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "ANA REGINA LUEVANO CAYON",
+          "creditos": "6",
+          "horario": "08:00-09:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH208",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
         },
         {
-          "grupo": "003",
+          "grupo": "007",
           "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
-          "profesor": "SERGIO MIGUEL SARMIENTO SERRANO",
+          "profesor": "ANA REGINA LUEVANO CAYON",
           "creditos": "6",
           "horario": "09:00-10:00",
           "dias": [
@@ -13781,9 +13626,244 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH210",
+          "salon": "RH208",
           "campus": "RIO HONDO",
           "inicio": "09:00",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "DAVID MORENO GUINEA": {
+    "link": "https://www.misprofesores.com/profesores/David-Moreno-Guinea_50351",
+    "general": 8.04,
+    "n": 50,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "006",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "DAVID MORENO GUINEA",
+          "creditos": "6",
+          "horario": "09:00-10:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "014",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "DAVID MORENO GUINEA",
+          "creditos": "6",
+          "horario": "12:00-13:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "12:00",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "015",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "DAVID MORENO GUINEA",
+          "creditos": "6",
+          "horario": "13:00-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "GERARDO FERNANDEZ FERNANDEZ": {
+    "link": "https://www.misprofesores.com/profesores/Gerardo-Fernandez-Fernandez_79716",
+    "general": 6.3167,
+    "n": 60,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "008",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "GERARDO FERNANDEZ FERNANDEZ",
+          "creditos": "6",
+          "horario": "09:00-10:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH202",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "010",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "GERARDO FERNANDEZ FERNANDEZ",
+          "creditos": "6",
+          "horario": "10:00-11:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH202",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:00"
+        }
+      ]
+    }
+  },
+  "ANTONIO LOPEZ VEGA": {
+    "link": "https://www.misprofesores.com/profesores/Antonio-L\u00f3pez-Vega_186030",
+    "general": 9.0,
+    "n": 3,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "009",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "ANTONIO LOPEZ VEGA",
+          "creditos": "6",
+          "horario": "10:00-11:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "012",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "ANTONIO LOPEZ VEGA",
+          "creditos": "6",
+          "horario": "11:00-12:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "11:00",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "JAVIER ESPINO MARTIN": {
+    "link": "https://www.misprofesores.com/profesores/Javier-Espino-Martin_83907",
+    "general": 7.78,
+    "n": 50,
+    "grupos": {
+      "EGN-17142-PROB. DE LA CIV. CONTEMP., II": [
+        {
+          "grupo": "017",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "JAVIER ESPINO MARTIN",
+          "creditos": "6",
+          "horario": "16:00-17:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:00"
+        },
+        {
+          "grupo": "019",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "JAVIER ESPINO MARTIN",
+          "creditos": "6",
+          "horario": "17:00-18:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "17:00",
+          "fin": "18:00"
+        },
+        {
+          "grupo": "020",
+          "nombre": "EGN-17142-PROB. DE LA CIV. CONTEMP., II",
+          "profesor": "JAVIER ESPINO MARTIN",
+          "creditos": "6",
+          "horario": "18:00-19:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "18:00",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "ARTURO PELAEZ GALVEZ": {
+    "link": "https://www.misprofesores.com/profesores/Arturo-Pelaez-Galvez_17370",
+    "general": 8.5821,
+    "n": 67,
+    "grupos": {
+      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
+        {
+          "grupo": "001",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "ARTURO PELAEZ GALVEZ",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:30"
+        },
+        {
+          "grupo": "002",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "ARTURO PELAEZ GALVEZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "08:30",
           "fin": "10:00"
         }
       ]
@@ -13796,7 +13876,7 @@ let profesores={
     "grupos": {
       "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
         {
-          "grupo": "001",
+          "grupo": "003",
           "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
           "profesor": "JOSE MANUEL OROZCO GARIBAY",
           "creditos": "6",
@@ -13805,10 +13885,100 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH207",
+          "salon": "RH206",
           "campus": "RIO HONDO",
           "inicio": "08:30",
           "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "ALFREDO GERARDO MARTINEZ OJEDA": {
+    "link": "https://www.misprofesores.com/profesores/Alfredo-G.-Martinez-Ojeda_30716",
+    "general": 8.3333,
+    "n": 99,
+    "grupos": {
+      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
+        {
+          "grupo": "004",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH206",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "007",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH206",
+          "campus": "RIO HONDO",
+          "inicio": "11:30",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "008",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "ALFREDO GERARDO MARTINEZ OJEDA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH207",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ]
+    }
+  },
+  "MARIA DE LOURDES IBARRA Y HERRERIAS": {
+    "grupos": {
+      "EGN-17161-HISTORIA SOC.-POL. DE MEXICO": [
+        {
+          "grupo": "005",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "MARIA DE LOURDES IBARRA Y HERRERIAS",
+          "creditos": "6",
+          "horario": "10:00-11:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:30"
+        },
+        {
+          "grupo": "006",
+          "nombre": "EGN-17161-HISTORIA SOC.-POL. DE MEXICO",
+          "profesor": "MARIA DE LOURDES IBARRA Y HERRERIAS",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RH208",
+          "campus": "RIO HONDO",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
@@ -13829,7 +13999,7 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH208",
+          "salon": "RH207",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
@@ -13837,74 +14007,23 @@ let profesores={
       ]
     }
   },
-  "MARIA DE LOURDES IBARRA Y HERRERIAS": {
+  "FERNANDO RODRIGUEZ DOVAL": {
+    "link": "https://www.misprofesores.com/profesores/Fernando-Rodriguez-Doval_74703",
+    "general": 8.7647,
+    "n": 34,
     "grupos": {
       "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.": [
         {
           "grupo": "002",
           "nombre": "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.",
-          "profesor": "MARIA DE LOURDES IBARRA Y HERRERIAS",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "004",
-          "nombre": "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.",
-          "profesor": "MARIA DE LOURDES IBARRA Y HERRERIAS",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "ARTURO PELAEZ GALVEZ": {
-    "link": "https://www.misprofesores.com/profesores/Arturo-Pelaez-Galvez_17370",
-    "general": 8.5821,
-    "n": 67,
-    "grupos": {
-      "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.": [
-        {
-          "grupo": "003",
-          "nombre": "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.",
-          "profesor": "ARTURO PELAEZ GALVEZ",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "EGN-17162-PROBLEMAS DE LA REALIDAD MEX.",
-          "profesor": "ARTURO PELAEZ GALVEZ",
+          "profesor": "FERNANDO RODRIGUEZ DOVAL",
           "creditos": "6",
           "horario": "16:00-17:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH206",
+          "salon": "RH210",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
@@ -13923,65 +14042,49 @@ let profesores={
           "nombre": "EIN-11101-INT. A LAS R. INTERNACIONALES",
           "profesor": "ISABEL FLORES ALCAZAR",
           "creditos": "7",
-          "horario": "11:00-12:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "EIN-11101-INT. A LAS R. INTERNACIONALES",
-          "profesor": "ISABEL FLORES ALCAZAR",
-          "creditos": "7",
-          "horario": "13:00-14:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
-      "EIN-18602-SEMINARIO DE TITULACION": [
+      "EIN-19133-AGENDA GLOBAL DE DESARROLLO": [
         {
           "grupo": "001",
-          "nombre": "EIN-18602-SEMINARIO DE TITULACION",
+          "nombre": "EIN-19133-AGENDA GLOBAL DE DESARROLLO",
           "profesor": "ISABEL FLORES ALCAZAR",
           "creditos": "6",
-          "horario": "18:00-21:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "GISELA ADRIANA CARMONA RODRIGUEZ": {
-    "grupos": {
-      "EIN-12201-HIST. DE LAS RELACS. INTER. I": [
-        {
-          "grupo": "001",
-          "nombre": "EIN-12201-HIST. DE LAS RELACS. INTER. I",
-          "profesor": "GISELA ADRIANA CARMONA RODRIGUEZ",
-          "creditos": "8",
-          "horario": "08:00-10:00",
+          "horario": "12:30-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH108",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "EIN-19414-MEDIO ORIENTE": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-19414-MEDIO ORIENTE",
+          "profesor": "ISABEL FLORES ALCAZAR",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -13999,11 +14102,11 @@ let profesores={
           "creditos": "6",
           "horario": "16:00-17:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -14016,11 +14119,11 @@ let profesores={
           "creditos": "6",
           "horario": "17:30-19:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -14040,11 +14143,11 @@ let profesores={
           "creditos": "8",
           "horario": "11:00-13:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH110",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:00",
           "fin": "13:00"
         }
@@ -14055,15 +14158,15 @@ let profesores={
           "nombre": "EIN-17303-RELACIONES MEXICO-E.U.A.-CANAD",
           "profesor": "ATHANASIOS  HRISTOULAS",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -14073,35 +14176,85 @@ let profesores={
     "general": 8.3077,
     "n": 26,
     "grupos": {
-      "EIN-14102-TEORIA DE LAS REL. INT.": [
+      "EIN-14302-HISTORIA DE E.U.A.": [
         {
           "grupo": "001",
-          "nombre": "EIN-14102-TEORIA DE LAS REL. INT.",
+          "nombre": "EIN-14302-HISTORIA DE E.U.A.",
           "profesor": "RODRIGO CHACON AGUIRRE",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "17:30-19:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ],
       "EIN-18602-SEMINARIO DE TITULACION": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "EIN-18602-SEMINARIO DE TITULACION",
           "profesor": "RODRIGO CHACON AGUIRRE",
           "creditos": "6",
           "horario": "18:00-21:00",
           "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "21:00"
+        }
+      ],
+      "EIN-19552-CAMBIO CLIMATICO": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-19552-CAMBIO CLIMATICO",
+          "profesor": "RODRIGO CHACON AGUIRRE",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "EIN-19556-POLITICA AMBIENTAL GLOBAL": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-19556-POLITICA AMBIENTAL GLOBAL",
+          "profesor": "RODRIGO CHACON AGUIRRE",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "EIN-19602-SEMINARIO DE TITULACION II": [
+        {
+          "grupo": "001",
+          "nombre": "EIN-19602-SEMINARIO DE TITULACION II",
+          "profesor": "RODRIGO CHACON AGUIRRE",
+          "creditos": "6",
+          "horario": "18:00-21:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "18:00",
           "fin": "21:00"
         }
@@ -14118,11 +14271,11 @@ let profesores={
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -14135,11 +14288,11 @@ let profesores={
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
@@ -14162,8 +14315,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
           "fin": "19:00"
         }
@@ -14179,8 +14332,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH317",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -14198,15 +14351,15 @@ let profesores={
           "nombre": "EIN-16403-AMERICA LATINA",
           "profesor": "HORACIO VIVES SEGL",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "07:00-08:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ]
     }
@@ -14227,113 +14380,92 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
         }
       ]
     }
   },
-  "ANGEL/RABIH RAYES EL-KANTAR": {
+  "FILIBERTO VICTOR KERBER PALMA": {
+    "link": "https://www.misprofesores.com/profesores/Filiberto-Victor-Kerber_159983",
+    "general": 6.5,
+    "n": 2,
     "grupos": {
-      "EIN-19414-MEDIO ORIENTE": [
+      "EIN-17403-JAPON, CHINA Y EL SUDESTE ASIA": [
         {
           "grupo": "001",
-          "nombre": "EIN-19414-MEDIO ORIENTE",
-          "profesor": "ANGEL/RABIH RAYES EL-KANTAR",
+          "nombre": "EIN-17403-JAPON, CHINA Y EL SUDESTE ASIA",
+          "profesor": "FILIBERTO VICTOR KERBER PALMA",
           "creditos": "6",
-          "horario": "16:00-19:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF106",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "MARIA JOSE SALCEDO CAMPOS": {
-    "grupos": {
-      "EIN-19555-ORG. SOC. CIVIL: CREAC Y DES.": [
-        {
-          "grupo": "001",
-          "nombre": "EIN-19555-ORG. SOC. CIVIL: CREAC Y DES.",
-          "profesor": "MARIA JOSE SALCEDO CAMPOS",
-          "creditos": "6",
-          "horario": "19:00-20:30",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "WEIFENG JIN": {
-    "link": "https://www.misprofesores.com/profesores/Weifeng-Jin_190580",
-    "general": 9.8,
-    "n": 5,
-    "grupos": {
-      "EST-10101-ESTADISTICA.,I": [
-        {
-          "grupo": "001",
-          "nombre": "EST-10101-ESTADISTICA.,I",
-          "profesor": "WEIFENG JIN",
-          "creditos": "8",
-          "horario": "08:00-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         }
-      ],
-      "EST-11102-INFERENCIA ESTADISTICA": [
-        {
-          "grupo": "001",
-          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
-          "profesor": "WEIFENG JIN",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
       ]
     }
   },
-  "MARIANA BRIZUELA CURIEL": {
+  "DANTE GABRIEL CAMPOS SALIDO": {
+    "link": "https://www.misprofesores.com/profesores/Dante-Gabriel-Campos-Salido_36760",
+    "general": 9.1789,
+    "n": 95,
     "grupos": {
       "EST-10101-ESTADISTICA.,I": [
         {
-          "grupo": "003",
+          "grupo": "001",
           "nombre": "EST-10101-ESTADISTICA.,I",
-          "profesor": "MARIANA BRIZUELA CURIEL",
+          "profesor": "DANTE GABRIEL CAMPOS SALIDO",
           "creditos": "8",
-          "horario": "09:00-11:00",
+          "horario": "17:00-19:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ],
+      "EST-13101-MET. ESTADIST. P/C.POL. Y R.I.": [
+        {
+          "grupo": "001",
+          "nombre": "EST-13101-MET. ESTADIST. P/C.POL. Y R.I.",
+          "profesor": "DANTE GABRIEL CAMPOS SALIDO",
+          "creditos": "8",
+          "horario": "18:30-20:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
+          "fin": "20:30"
+        }
+      ],
+      "EST-13102-MET. ESTAD PARA CIENCIAS SOC.": [
+        {
+          "grupo": "001",
+          "nombre": "EST-13102-MET. ESTAD PARA CIENCIAS SOC.",
+          "profesor": "DANTE GABRIEL CAMPOS SALIDO",
+          "creditos": "6",
+          "horario": "18:30-20:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
+          "fin": "20:00"
         }
       ]
     }
@@ -14343,117 +14475,113 @@ let profesores={
     "general": 7.3889,
     "n": 18,
     "grupos": {
-      "EST-10102-ESTADISTICA.,II": [
-        {
-          "grupo": "001",
-          "nombre": "EST-10102-ESTADISTICA.,II",
-          "profesor": "LILIANA DE LA TORRE DESENTIS",
-          "creditos": "8",
-          "horario": "11:00-13:00",
-          "dias": [
-            "MI",
-            "VI"
-          ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "MARTHA BEATRIZ ZERTUCHE SANCHEZ": {
-    "grupos": {
-      "EST-10102-ESTADISTICA.,II": [
-        {
-          "grupo": "002",
-          "nombre": "EST-10102-ESTADISTICA.,II",
-          "profesor": "MARTHA BEATRIZ ZERTUCHE SANCHEZ",
-          "creditos": "8",
-          "horario": "09:00-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "LEONARDO ROJAS NANDAYAPA": {
-    "link": "https://www.misprofesores.com/profesores/Leonardo-Rojas_19570",
-    "general": 5.1724,
-    "n": 29,
-    "grupos": {
       "EST-11101-PROBABILIDAD": [
         {
           "grupo": "001",
           "nombre": "EST-11101-PROBABILIDAD",
-          "profesor": "LEONARDO ROJAS NANDAYAPA",
+          "profesor": "LILIANA DE LA TORRE DESENTIS",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "EST-11102-INFERENCIA ESTADISTICA": [
+        {
+          "grupo": "002",
+          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
+          "profesor": "LILIANA DE LA TORRE DESENTIS",
           "creditos": "8",
           "horario": "12:00-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "14:00"
         }
-      ],
-      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
+      ]
+    }
+  },
+  "JORGE FRANCISCO DE LA VEGA GONGORA": {
+    "link": "https://www.misprofesores.com/profesores/Jorge-De-la-Vega-Gongora_100220",
+    "general": 8.2857,
+    "n": 7,
+    "grupos": {
+      "EST-11101-PROBABILIDAD": [
         {
-          "grupo": "003",
-          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
-          "profesor": "LEONARDO ROJAS NANDAYAPA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
+          "grupo": "002",
+          "nombre": "EST-11101-PROBABILIDAD",
+          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
+          "creditos": "8",
+          "horario": "07:00-09:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
         }
       ],
-      "EST-24126-CALCULO DE PROBABILIDADES I": [
-        {
-          "grupo": "003",
-          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
-          "profesor": "LEONARDO ROJAS NANDAYAPA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "MAT-14850-MODELOS MATEMATICOS I": [
+      "EST-24101-ESTADISTICA NO PARAMETRICA": [
         {
           "grupo": "001",
-          "nombre": "MAT-14850-MODELOS MATEMATICOS I",
-          "profesor": "LEONARDO ROJAS NANDAYAPA",
+          "nombre": "EST-24101-ESTADISTICA NO PARAMETRICA",
+          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "07:00-08:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "EST-24106-ESTADISTICA APLICADA, III": [
+        {
+          "grupo": "002",
+          "nombre": "EST-24106-ESTADISTICA APLICADA, III",
+          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "EST-24125-METODOS MULTIVARIADOS": [
+        {
+          "grupo": "002",
+          "nombre": "EST-24125-METODOS MULTIVARIADOS",
+          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -14465,19 +14593,19 @@ let profesores={
     "grupos": {
       "EST-11101-PROBABILIDAD": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "EST-11101-PROBABILIDAD",
           "profesor": "MARTIN MAGRIS",
           "creditos": "8",
-          "horario": "11:00-13:00",
+          "horario": "12:00-14:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
       "EST-14101-CALCULO DE PROBABILIDADES.,I": [
@@ -14491,8 +14619,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -14508,8 +14636,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -14523,36 +14651,53 @@ let profesores={
     "grupos": {
       "EST-11101-PROBABILIDAD": [
         {
-          "grupo": "003",
+          "grupo": "004",
           "nombre": "EST-11101-PROBABILIDAD",
           "profesor": "AIRAM ASERET BLANCAS BENITEZ",
           "creditos": "8",
-          "horario": "07:00-09:00",
+          "horario": "16:00-18:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
-      "EST-14107-PROCESOS ESTOCASTICOS,I": [
+      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
         {
-          "grupo": "001",
-          "nombre": "EST-14107-PROCESOS ESTOCASTICOS,I",
+          "grupo": "003",
+          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
           "profesor": "AIRAM ASERET BLANCAS BENITEZ",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "12:30-14:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "EST-24126-CALCULO DE PROBABILIDADES I": [
+        {
+          "grupo": "003",
+          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
+          "profesor": "AIRAM ASERET BLANCAS BENITEZ",
+          "creditos": "6",
+          "horario": "12:30-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ]
     }
@@ -14568,32 +14713,32 @@ let profesores={
           "nombre": "EST-11101-PROBABILIDAD",
           "profesor": "GUSTAVO ALVAREZ PELAEZ",
           "creditos": "8",
-          "horario": "19:00-21:00",
+          "horario": "12:00-14:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
-      "EST-24104-ESTADISTICA APLICADA, I": [
+      "EST-11102-INFERENCIA ESTADISTICA": [
         {
-          "grupo": "001",
-          "nombre": "EST-24104-ESTADISTICA APLICADA, I",
+          "grupo": "005",
+          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
           "profesor": "GUSTAVO ALVAREZ PELAEZ",
-          "creditos": "6",
-          "horario": "17:30-19:00",
+          "creditos": "8",
+          "horario": "16:00-18:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
@@ -14605,36 +14750,111 @@ let profesores={
     "grupos": {
       "EST-11101-PROBABILIDAD": [
         {
-          "grupo": "006",
+          "grupo": "007",
           "nombre": "EST-11101-PROBABILIDAD",
           "profesor": "MIGUEL ANGEL MENDEZ ANTONIO",
           "creditos": "8",
-          "horario": "07:00-09:00",
+          "horario": "08:30-10:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHSA1",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:30"
         }
       ],
-      "EST-11102-INFERENCIA ESTADISTICA": [
+      "EST-14102-CALCULO DE PROBABILIDADES.,II": [
         {
-          "grupo": "004",
-          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
+          "grupo": "003",
+          "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
           "profesor": "MIGUEL ANGEL MENDEZ ANTONIO",
-          "creditos": "8",
-          "horario": "09:00-11:00",
+          "creditos": "6",
+          "horario": "11:00-12:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "EST-14107-PROCESOS ESTOCASTICOS,I": [
+        {
+          "grupo": "002",
+          "nombre": "EST-14107-PROCESOS ESTOCASTICOS,I",
+          "profesor": "MIGUEL ANGEL MENDEZ ANTONIO",
+          "creditos": "6",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "EST-24127-CALCULO DE PROBABILIDADES II": [
+        {
+          "grupo": "003",
+          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
+          "profesor": "MIGUEL ANGEL MENDEZ ANTONIO",
+          "creditos": "6",
+          "horario": "11:00-12:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ]
+    }
+  },
+  "WEIFENG JIN": {
+    "link": "https://www.misprofesores.com/profesores/Weifeng-Jin_190580",
+    "general": 9.8,
+    "n": 5,
+    "grupos": {
+      "EST-11102-INFERENCIA ESTADISTICA": [
+        {
+          "grupo": "001",
+          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
+          "profesor": "WEIFENG JIN",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ],
+      "EST-14103-ESTADISTICA MATEMATICA": [
+        {
+          "grupo": "003",
+          "nombre": "EST-14103-ESTADISTICA MATEMATICA",
+          "profesor": "WEIFENG JIN",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ]
     }
@@ -14646,19 +14866,19 @@ let profesores={
     "grupos": {
       "EST-11102-INFERENCIA ESTADISTICA": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "EST-11102-INFERENCIA ESTADISTICA",
           "profesor": "ALEJANDRO ISLAS CAMARGO",
           "creditos": "8",
-          "horario": "11:30-13:30",
+          "horario": "12:00-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
       "EST-11103-ECONOMETRIA I": [
@@ -14672,8 +14892,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -14689,8 +14909,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -14706,8 +14926,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -14719,83 +14939,113 @@ let profesores={
     "general": 4.9375,
     "n": 16,
     "grupos": {
-      "EST-11102-INFERENCIA ESTADISTICA": [
+      "EST-11103-ECONOMETRIA I": [
         {
-          "grupo": "003",
-          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
+          "grupo": "002",
+          "nombre": "EST-11103-ECONOMETRIA I",
           "profesor": "CARLOS VLADIMIR RODRIGUEZ CABALLERO",
-          "creditos": "8",
-          "horario": "10:00-12:00",
+          "creditos": "6",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "EST-11104-ECONOMETRIA": [
+        {
+          "grupo": "002",
+          "nombre": "EST-11104-ECONOMETRIA",
+          "profesor": "CARLOS VLADIMIR RODRIGUEZ CABALLERO",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "EST-11105-PRINCIPIOS DE REGRESION LINEAL": [
+        {
+          "grupo": "002",
+          "nombre": "EST-11105-PRINCIPIOS DE REGRESION LINEAL",
+          "profesor": "CARLOS VLADIMIR RODRIGUEZ CABALLERO",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "EST-25146-ECONOMET. FINANCIERA ACTUARIAL": [
+        {
+          "grupo": "001",
+          "nombre": "EST-25146-ECONOMET. FINANCIERA ACTUARIAL",
+          "profesor": "CARLOS VLADIMIR RODRIGUEZ CABALLERO",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
         }
       ]
     }
   },
-  "SUSANA EUGENIA OSES COHEN": {
+  "JOSE MATUK VILLAZON": {
+    "link": "https://www.misprofesores.com/profesores/Jose-Matuk-Villaz\u00f3n_138003",
+    "general": 8.3333,
+    "n": 3,
     "grupos": {
-      "EST-11102-INFERENCIA ESTADISTICA": [
+      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
         {
-          "grupo": "005",
-          "nombre": "EST-11102-INFERENCIA ESTADISTICA",
-          "profesor": "SUSANA EUGENIA OSES COHEN",
-          "creditos": "8",
-          "horario": "07:00-09:00",
+          "grupo": "004",
+          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
+          "profesor": "JOSE MATUK VILLAZON",
+          "creditos": "6",
+          "horario": "07:00-08:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "DANTE GABRIEL CAMPOS SALIDO": {
-    "link": "https://www.misprofesores.com/profesores/Dante-Gabriel-Campos-Salido_36760",
-    "general": 9.1789,
-    "n": 95,
-    "grupos": {
-      "EST-13101-MET. ESTADIST. P/C.POL. Y R.I.": [
-        {
-          "grupo": "001",
-          "nombre": "EST-13101-MET. ESTADIST. P/C.POL. Y R.I.",
-          "profesor": "DANTE GABRIEL CAMPOS SALIDO",
-          "creditos": "8",
-          "horario": "08:00-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "10:00"
+          "fin": "08:30"
         }
       ],
-      "EST-13102-MET. ESTAD PARA CIENCIAS SOC.": [
+      "EST-24126-CALCULO DE PROBABILIDADES I": [
         {
-          "grupo": "001",
-          "nombre": "EST-13102-MET. ESTAD PARA CIENCIAS SOC.",
-          "profesor": "DANTE GABRIEL CAMPOS SALIDO",
+          "grupo": "004",
+          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
+          "profesor": "JOSE MATUK VILLAZON",
           "creditos": "6",
-          "horario": "08:00-09:30",
+          "horario": "07:00-08:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ]
     }
@@ -14805,260 +15055,55 @@ let profesores={
     "general": 7.8125,
     "n": 32,
     "grupos": {
-      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
-        {
-          "grupo": "002",
-          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
-          "profesor": "ERICK MIER MORENO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
       "EST-14102-CALCULO DE PROBABILIDADES.,II": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
           "profesor": "ERICK MIER MORENO",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "10:30-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "EST-24126-CALCULO DE PROBABILIDADES I": [
-        {
-          "grupo": "002",
-          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
-          "profesor": "ERICK MIER MORENO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "EST-24127-CALCULO DE PROBABILIDADES II": [
-        {
-          "grupo": "003",
-          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
-          "profesor": "ERICK MIER MORENO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH102",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "MARIO DAVID COOPER YARZA": {
-    "grupos": {
-      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
-        {
-          "grupo": "004",
-          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
-          "profesor": "MARIO DAVID COOPER YARZA",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ],
-      "EST-14107-PROCESOS ESTOCASTICOS,I": [
-        {
-          "grupo": "002",
-          "nombre": "EST-14107-PROCESOS ESTOCASTICOS,I",
-          "profesor": "MARIO DAVID COOPER YARZA",
-          "creditos": "6",
-          "horario": "20:30-22:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "20:30",
-          "fin": "22:00"
-        }
-      ],
-      "EST-24126-CALCULO DE PROBABILIDADES I": [
-        {
-          "grupo": "004",
-          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
-          "profesor": "MARIO DAVID COOPER YARZA",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "SIMON LUNAGOMEZ CORIA": {
-    "link": "https://www.misprofesores.com/profesores/Sim\u00f3n-Lunag\u00f3mez-Coria_153767",
-    "general": 8.2,
-    "n": 5,
-    "grupos": {
-      "EST-14101-CALCULO DE PROBABILIDADES.,I": [
-        {
-          "grupo": "005",
-          "nombre": "EST-14101-CALCULO DE PROBABILIDADES.,I",
-          "profesor": "SIMON LUNAGOMEZ CORIA",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "EST-24106-ESTADISTICA APLICADA, III": [
-        {
-          "grupo": "001",
-          "nombre": "EST-24106-ESTADISTICA APLICADA, III",
-          "profesor": "SIMON LUNAGOMEZ CORIA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "EST-24125-METODOS MULTIVARIADOS": [
-        {
-          "grupo": "001",
-          "nombre": "EST-24125-METODOS MULTIVARIADOS",
-          "profesor": "SIMON LUNAGOMEZ CORIA",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-1",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
-        }
-      ],
-      "EST-24126-CALCULO DE PROBABILIDADES I": [
-        {
-          "grupo": "005",
-          "nombre": "EST-24126-CALCULO DE PROBABILIDADES I",
-          "profesor": "SIMON LUNAGOMEZ CORIA",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "LUIS ENRIQUE NIETO BARAJAS": {
-    "link": "https://www.misprofesores.com/profesores/Luis-Enrique-Nieto-Barajas_10685",
-    "general": 6.0976,
-    "n": 41,
-    "grupos": {
-      "EST-14102-CALCULO DE PROBABILIDADES.,II": [
-        {
-          "grupo": "001",
-          "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
-          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
         }
       ],
       "EST-14103-ESTADISTICA MATEMATICA": [
         {
-          "grupo": "003",
+          "grupo": "004",
           "nombre": "EST-14103-ESTADISTICA MATEMATICA",
-          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
+          "profesor": "ERICK MIER MORENO",
           "creditos": "8",
           "horario": "10:00-12:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "12:00"
         }
       ],
       "EST-24127-CALCULO DE PROBABILIDADES II": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
-          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
+          "profesor": "ERICK MIER MORENO",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "10:30-12:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
         }
       ]
     }
@@ -15070,59 +15115,93 @@ let profesores={
     "grupos": {
       "EST-14102-CALCULO DE PROBABILIDADES.,II": [
         {
-          "grupo": "002",
+          "grupo": "005",
           "nombre": "EST-14102-CALCULO DE PROBABILIDADES.,II",
           "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "EST-14103-ESTADISTICA MATEMATICA": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "EST-14103-ESTADISTICA MATEMATICA",
           "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
           "creditos": "8",
-          "horario": "18:00-20:00",
+          "horario": "16:00-18:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "EST-21104-FUNDAMENTOS DE ECONOMETRIA": [
+        {
+          "grupo": "002",
+          "nombre": "EST-21104-FUNDAMENTOS DE ECONOMETRIA",
+          "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
         }
       ],
       "EST-24105-ESTADISTICA APLICADA, II": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "EST-24105-ESTADISTICA APLICADA, II",
           "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
           "creditos": "6",
-          "horario": "11:30-13:00",
+          "horario": "19:00-20:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
         }
       ],
       "EST-24124-METODOS LINEALES": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "EST-24124-METODOS LINEALES",
+          "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
+          "creditos": "6",
+          "horario": "19:00-20:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ],
+      "EST-24127-CALCULO DE PROBABILIDADES II": [
+        {
+          "grupo": "005",
+          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
           "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
           "creditos": "6",
           "horario": "11:30-13:00",
@@ -15130,92 +15209,51 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:30",
           "fin": "13:00"
-        }
-      ],
-      "EST-24127-CALCULO DE PROBABILIDADES II": [
-        {
-          "grupo": "002",
-          "nombre": "EST-24127-CALCULO DE PROBABILIDADES II",
-          "profesor": "ERNESTO JUVENAL BARRIOS ZAMUDIO",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH106",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
         }
       ]
     }
   },
-  "MANUEL MENDOZA RAMIREZ": {
-    "link": "https://www.misprofesores.com/profesores/Manuel-Mendoza-Ram\u00edrez_10691",
-    "general": 7.48,
-    "n": 25,
+  "SIMON LUNAGOMEZ CORIA": {
+    "link": "https://www.misprofesores.com/profesores/Sim\u00f3n-Lunag\u00f3mez-Coria_153767",
+    "general": 8.2,
+    "n": 5,
     "grupos": {
-      "EST-14103-ESTADISTICA MATEMATICA": [
+      "EST-14107-PROCESOS ESTOCASTICOS,I": [
         {
-          "grupo": "001",
-          "nombre": "EST-14103-ESTADISTICA MATEMATICA",
-          "profesor": "MANUEL MENDOZA RAMIREZ",
-          "creditos": "8",
-          "horario": "12:00-14:00",
+          "grupo": "003",
+          "nombre": "EST-14107-PROCESOS ESTOCASTICOS,I",
+          "profesor": "SIMON LUNAGOMEZ CORIA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
       "EST-24112-ESTADISTICA BAYESIANA": [
         {
           "grupo": "001",
           "nombre": "EST-24112-ESTADISTICA BAYESIANA",
-          "profesor": "MANUEL MENDOZA RAMIREZ",
+          "profesor": "SIMON LUNAGOMEZ CORIA",
           "creditos": "6",
-          "horario": "10:00-11:30",
+          "horario": "18:00-19:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "FELIPE JAVIER MEDINA AGUAYO": {
-    "link": "https://www.misprofesores.com/profesores/Felipe-Medina-Aguayo_159534",
-    "general": 7.4545,
-    "n": 11,
-    "grupos": {
-      "EST-14103-ESTADISTICA MATEMATICA": [
-        {
-          "grupo": "004",
-          "nombre": "EST-14103-ESTADISTICA MATEMATICA",
-          "profesor": "FELIPE JAVIER MEDINA AGUAYO",
-          "creditos": "8",
-          "horario": "11:30-13:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
         }
       ]
     }
@@ -15225,9 +15263,26 @@ let profesores={
     "general": 7.5,
     "n": 2,
     "grupos": {
+      "EST-21104-FUNDAMENTOS DE ECONOMETRIA": [
+        {
+          "grupo": "001",
+          "nombre": "EST-21104-FUNDAMENTOS DE ECONOMETRIA",
+          "profesor": "ENRIQUE CUERVO GUZMAN",
+          "creditos": "6",
+          "horario": "20:30-22:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "20:30",
+          "fin": "22:00"
+        }
+      ],
       "EST-24105-ESTADISTICA APLICADA, II": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "EST-24105-ESTADISTICA APLICADA, II",
           "profesor": "ENRIQUE CUERVO GUZMAN",
           "creditos": "6",
@@ -15236,15 +15291,15 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "20:30",
           "fin": "22:00"
         }
       ],
       "EST-24124-METODOS LINEALES": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "EST-24124-METODOS LINEALES",
           "profesor": "ENRIQUE CUERVO GUZMAN",
           "creditos": "6",
@@ -15253,149 +15308,162 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RHB-3",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "20:30",
           "fin": "22:00"
         }
       ]
     }
   },
-  "JORGE FRANCISCO DE LA VEGA GONGORA": {
-    "link": "https://www.misprofesores.com/profesores/Jorge-De-la-Vega-Gongora_100220",
-    "general": 8.2857,
-    "n": 7,
+  "LUIS ENRIQUE NIETO BARAJAS": {
+    "link": "https://www.misprofesores.com/profesores/Luis-Enrique-Nieto-Barajas_10685",
+    "general": 6.0976,
+    "n": 41,
+    "grupos": {
+      "EST-24106-ESTADISTICA APLICADA, III": [
+        {
+          "grupo": "001",
+          "nombre": "EST-24106-ESTADISTICA APLICADA, III",
+          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
+          "creditos": "6",
+          "horario": "10:30-12:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
+        }
+      ],
+      "EST-24108-REGRESION AVANZADA": [
+        {
+          "grupo": "001",
+          "nombre": "EST-24108-REGRESION AVANZADA",
+          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "EST-24125-METODOS MULTIVARIADOS": [
+        {
+          "grupo": "001",
+          "nombre": "EST-24125-METODOS MULTIVARIADOS",
+          "profesor": "LUIS ENRIQUE NIETO BARAJAS",
+          "creditos": "6",
+          "horario": "10:30-12:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "FELIPE JAVIER MEDINA AGUAYO": {
+    "link": "https://www.misprofesores.com/profesores/Felipe-Medina-Aguayo_159534",
+    "general": 7.4545,
+    "n": 11,
     "grupos": {
       "EST-24107-SIMULACION": [
         {
           "grupo": "001",
           "nombre": "EST-24107-SIMULACION",
-          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
+          "profesor": "FELIPE JAVIER MEDINA AGUAYO",
           "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "EST-24107-SIMULACION",
-          "profesor": "JORGE FRANCISCO DE LA VEGA GONGORA",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JOSE EZEQUIEL SOTO SANCHEZ": {
-    "link": "https://www.misprofesores.com/profesores/Jos\u00e9-Ezequiel-Soto-S\u00e1nchez_152631",
-    "general": 7.8182,
-    "n": 11,
-    "grupos": {
-      "EST-24129-FUNDAM. DE VISUALIZAC DE DATOS": [
-        {
-          "grupo": "001",
-          "nombre": "EST-24129-FUNDAM. DE VISUALIZAC DE DATOS",
-          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "005",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "JOSE EZEQUIEL SOTO SANCHEZ",
-          "creditos": "6",
-          "horario": "09:00-10:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ]
-    }
-  },
-  "BRAULIO PI\u00d1A AMAROS": {
-    "link": "https://www.misprofesores.com/profesores/Braulio-Pi\u00f1a-Amaros_194903",
-    "general": 9.0,
-    "n": 3,
-    "grupos": {
-      "EST-25134-APRENDIZAJE ESTADISTICO": [
-        {
-          "grupo": "001",
-          "nombre": "EST-25134-APRENDIZAJE ESTADISTICO",
-          "profesor": "BRAULIO PI\u00d1A AMAROS",
-          "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "13:00-14:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH109",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ]
     }
   },
-  "BRUNO ALEJANDRO ORSATTI SANCHEZ": {
+  "ANDRES JOSE RODRIGUEZ TORRES": {
     "grupos": {
       "IIO-12170-AUTOMAT. Y CONTROL DE PROCESOS-LAB": [
         {
           "grupo": "001L",
           "nombre": "IIO-12170-AUTOMAT. Y CONTROL DE PROCESOS-LAB",
-          "profesor": "BRUNO ALEJANDRO ORSATTI SANCHEZ",
+          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
           "creditos": "9",
-          "horario": "11:00-14:00",
+          "horario": "10:00-13:00",
           "dias": [
             "VI"
           ],
           "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "14:00"
+          "inicio": "10:00",
+          "fin": "13:00"
         }
       ],
       "IIO-12170-AUTOMAT. Y CONTROL DE PROCESOS": [
         {
           "grupo": "001",
           "nombre": "IIO-12170-AUTOMAT. Y CONTROL DE PROCESOS",
-          "profesor": "BRUNO ALEJANDRO ORSATTI SANCHEZ",
+          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
           "creditos": "9",
-          "horario": "16:00-19:00",
+          "horario": "08:30-10:00",
           "dias": [
+            "LU",
             "MI"
           ],
           "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL-LAB",
+          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
+          "creditos": "8",
+          "horario": "10:00-12:30",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "12:30"
+        }
+      ],
+      "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL",
+          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
+          "creditos": "8",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -15411,14 +15479,14 @@ let profesores={
           "nombre": "IIO-12172-TALLER PROGR DE DISPOS DE ING.-LAB",
           "profesor": "LUIS EDUARDO URBAN RIVERO",
           "creditos": "2",
-          "horario": "17:30-19:30",
+          "horario": "16:00-18:00",
           "dias": [
             "LU"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
       "IIO-13150-MODELADO Y OPTIMIZACION I": [
@@ -15427,15 +15495,49 @@ let profesores={
           "nombre": "IIO-13150-MODELADO Y OPTIMIZACION I",
           "profesor": "LUIS EDUARDO URBAN RIVERO",
           "creditos": "6",
-          "horario": "11:00-12:30",
+          "horario": "11:30-13:00",
           "dias": [
             "MA",
             "JU"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "IIO-13151-MODELADO DE REDES INTELIGENTES": [
+        {
+          "grupo": "002",
+          "nombre": "IIO-13151-MODELADO DE REDES INTELIGENTES",
+          "profesor": "LUIS EDUARDO URBAN RIVERO",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHPACE",
+          "campus": "RIO HONDO",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "IIO-13182-TEMAS SELECTOS EN SIMULACION": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-13182-TEMAS SELECTOS EN SIMULACION",
+          "profesor": "LUIS EDUARDO URBAN RIVERO",
+          "creditos": "6",
+          "horario": "17:30-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "17:30",
+          "fin": "19:00"
         }
       ]
     }
@@ -15451,14 +15553,14 @@ let profesores={
           "nombre": "IIO-12172-TALLER PROGR DE DISPOS DE ING.-LAB",
           "profesor": "ALEJANDRO TERAN SOMOHANO",
           "creditos": "2",
-          "horario": "17:30-19:30",
+          "horario": "16:00-18:00",
           "dias": [
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
       "IIO-13180-SIMULACION DE SISTEMAS": [
@@ -15484,120 +15586,98 @@ let profesores={
           "nombre": "IIO-16111-TRAYEC DE NEG. I: ING Y TECNOL",
           "profesor": "ALEJANDRO TERAN SOMOHANO",
           "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "IIO-16111-TRAYEC DE NEG. I: ING Y TECNOL",
-          "profesor": "ALEJANDRO TERAN SOMOHANO",
-          "creditos": "2",
           "horario": "12:00-13:00",
           "dias": [
-            "LU"
+            "MA"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:00"
-        },
+        }
+      ]
+    }
+  },
+  "THOMAS MARTIN RUDOLF": {
+    "grupos": {
+      "IIO-12190-MANUFACTURA INTEGRADA P/COMP.": [
         {
-          "grupo": "003",
-          "nombre": "IIO-16111-TRAYEC DE NEG. I: ING Y TECNOL",
-          "profesor": "ALEJANDRO TERAN SOMOHANO",
-          "creditos": "2",
-          "horario": "13:00-14:00",
+          "grupo": "001",
+          "nombre": "IIO-12190-MANUFACTURA INTEGRADA P/COMP.",
+          "profesor": "THOMAS MARTIN RUDOLF",
+          "creditos": "6",
+          "horario": "10:00-13:00",
           "dias": [
             "LU"
           ],
-          "salon": "RH314",
+          "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "SERGIO ROMERO HERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Sergio-Romero-Hern\u00e1ndez_10863",
-    "general": 7.1364,
-    "n": 22,
-    "grupos": {
-      "IIO-12180-DISE\u00d1O Y DES. DE PRODUCTO": [
-        {
-          "grupo": "001",
-          "nombre": "IIO-12180-DISE\u00d1O Y DES. DE PRODUCTO",
-          "profesor": "SERGIO ROMERO HERNANDEZ",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHPACE",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "inicio": "10:00",
+          "fin": "13:00"
         }
       ],
-      "IIO-15180-ENERGIA Y MEDIO AMBIENTE": [
+      "IIO-15150-PROCESOS DE MANUFACTURA I": [
         {
           "grupo": "001",
-          "nombre": "IIO-15180-ENERGIA Y MEDIO AMBIENTE",
-          "profesor": "SERGIO ROMERO HERNANDEZ",
+          "nombre": "IIO-15150-PROCESOS DE MANUFACTURA I",
+          "profesor": "THOMAS MARTIN RUDOLF",
           "creditos": "6",
-          "horario": "12:30-14:00",
+          "horario": "10:00-13:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU"
           ],
-          "salon": "RH314",
+          "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "inicio": "10:00",
+          "fin": "13:00"
         }
-      ]
-    }
-  },
-  "ANDRES JOSE RODRIGUEZ TORRES": {
-    "grupos": {
-      "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL-LAB": [
+      ],
+      "IIO-15152-PROCESOS DE MANUFACTURA": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15152-PROCESOS DE MANUFACTURA",
+          "profesor": "THOMAS MARTIN RUDOLF",
+          "creditos": "6",
+          "horario": "10:00-13:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "13:00"
+        }
+      ],
+      "IIO-15195-CELDAS ROBOTICAS-LAB": [
         {
           "grupo": "001L",
-          "nombre": "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL-LAB",
-          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
-          "creditos": "8",
-          "horario": "08:00-10:00",
+          "nombre": "IIO-15195-CELDAS ROBOTICAS-LAB",
+          "profesor": "THOMAS MARTIN RUDOLF",
+          "creditos": "9",
+          "horario": "07:00-10:00",
           "dias": [
             "VI"
           ],
           "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "08:00",
+          "inicio": "07:00",
           "fin": "10:00"
         }
       ],
-      "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL": [
+      "IIO-15196-SISTEMAS MECATRONICOS": [
         {
           "grupo": "001",
-          "nombre": "IIO-12182-AUTOMAT. Y ROBOTICA INDUSTRIAL",
-          "profesor": "ANDRES JOSE RODRIGUEZ TORRES",
-          "creditos": "8",
-          "horario": "10:00-11:30",
+          "nombre": "IIO-15196-SISTEMAS MECATRONICOS",
+          "profesor": "THOMAS MARTIN RUDOLF",
+          "creditos": "6",
+          "horario": "10:00-13:00",
           "dias": [
-            "LU",
             "MI"
           ],
-          "salon": "RHPACE",
+          "salon": "RHLMINT",
           "campus": "RIO HONDO",
           "inicio": "10:00",
-          "fin": "11:30"
+          "fin": "13:00"
         }
       ]
     }
@@ -15613,15 +15693,15 @@ let profesores={
           "nombre": "IIO-13150-MODELADO Y OPTIMIZACION I",
           "profesor": "LUIS ANTONIO MONCAYO MARTINEZ",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "IIO-13151-MODELADO DE REDES INTELIGENTES": [
@@ -15630,32 +15710,32 @@ let profesores={
           "nombre": "IIO-13151-MODELADO DE REDES INTELIGENTES",
           "profesor": "LUIS ANTONIO MONCAYO MARTINEZ",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
-      "IIO-14161-PLANEAC. Y CONTROL DE PRODUC.": [
+      "IIO-15195-CELDAS ROBOTICAS": [
         {
           "grupo": "001",
-          "nombre": "IIO-14161-PLANEAC. Y CONTROL DE PRODUC.",
+          "nombre": "IIO-15195-CELDAS ROBOTICAS",
           "profesor": "LUIS ANTONIO MONCAYO MARTINEZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
+          "creditos": "9",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -15671,15 +15751,15 @@ let profesores={
           "nombre": "IIO-13160-MODELADO Y OPTIMIZACION II",
           "profesor": "ALEJANDRO TERAN CASTELLANOS",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "IIO-13161-MODEL ESTOC Y APRENDIZ DE MAQ": [
@@ -15688,15 +15768,15 @@ let profesores={
           "nombre": "IIO-13161-MODEL ESTOC Y APRENDIZ DE MAQ",
           "profesor": "ALEJANDRO TERAN CASTELLANOS",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "IIO-13162-MODELADO ESTOCASTICO": [
@@ -15705,32 +15785,32 @@ let profesores={
           "nombre": "IIO-13162-MODELADO ESTOCASTICO",
           "profesor": "ALEJANDRO TERAN CASTELLANOS",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
-      "IIO-14170-LOGISTICA Y DISTRIBUCION": [
+      "IIO-14160-DISE\u00d1O DE PLANTA": [
         {
           "grupo": "001",
-          "nombre": "IIO-14170-LOGISTICA Y DISTRIBUCION",
+          "nombre": "IIO-14160-DISE\u00d1O DE PLANTA",
           "profesor": "ALEJANDRO TERAN CASTELLANOS",
           "creditos": "6",
-          "horario": "19:00-20:30",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "IIO-14278-ADMON. CADENA DE SUMINISTRO": [
@@ -15739,30 +15819,15 @@ let profesores={
           "nombre": "IIO-14278-ADMON. CADENA DE SUMINISTRO",
           "profesor": "ALEJANDRO TERAN CASTELLANOS",
           "creditos": "8",
-          "horario": "18:00-20:00",
+          "horario": "16:00-18:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "20:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "IIO-14278-ADMON. CADENA DE SUMINISTRO",
-          "profesor": "ALEJANDRO TERAN CASTELLANOS",
-          "creditos": "8",
-          "horario": "19:00-21:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "21:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
@@ -15772,21 +15837,21 @@ let profesores={
     "general": 10.0,
     "n": 1,
     "grupos": {
-      "IIO-13180-SIMULACION DE SISTEMAS": [
+      "IIO-14162-ING. Y CONTROL DE LA CALIDAD": [
         {
-          "grupo": "002",
-          "nombre": "IIO-13180-SIMULACION DE SISTEMAS",
+          "grupo": "001",
+          "nombre": "IIO-14162-ING. Y CONTROL DE LA CALIDAD",
           "profesor": "ELIAS HERIBERTO ARIAS NAVA",
           "creditos": "6",
-          "horario": "12:30-14:00",
+          "horario": "13:00-14:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHPACE",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "13:00",
+          "fin": "14:30"
         }
       ],
       "IIO-14193-ING. DE PROCESOS DE NEGOCIOS": [
@@ -15795,15 +15860,15 @@ let profesores={
           "nombre": "IIO-14193-ING. DE PROCESOS DE NEGOCIOS",
           "profesor": "ELIAS HERIBERTO ARIAS NAVA",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "16:00-17:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHLMINT",
+          "salon": "RHPACE",
           "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -15823,31 +15888,10 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RHLMINT",
+          "salon": "RHPACE",
           "campus": "RIO HONDO",
           "inicio": "18:00",
           "fin": "21:00"
-        }
-      ]
-    }
-  },
-  "GRACIELA BARCENAS PEREZ": {
-    "grupos": {
-      "IIO-14180-ADMON. Y EVALUA. DE PROYECTOS": [
-        {
-          "grupo": "002",
-          "nombre": "IIO-14180-ADMON. Y EVALUA. DE PROYECTOS",
-          "profesor": "GRACIELA BARCENAS PEREZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
         }
       ]
     }
@@ -15859,18 +15903,35 @@ let profesores={
     "grupos": {
       "IIO-15130-FUNDAMENTOS DE QUIMICA-LAB": [
         {
-          "grupo": "002L",
+          "grupo": "001L",
           "nombre": "IIO-15130-FUNDAMENTOS DE QUIMICA-LAB",
           "profesor": "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
           "creditos": "11",
-          "horario": "16:00-19:00",
+          "horario": "10:00-13:00",
           "dias": [
             "VI"
           ],
           "salon": "RHLQUIM",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "19:00"
+          "inicio": "10:00",
+          "fin": "13:00"
+        }
+      ],
+      "IIO-15130-FUNDAMENTOS DE QUIMICA": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15130-FUNDAMENTOS DE QUIMICA",
+          "profesor": "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
+          "creditos": "11",
+          "horario": "11:00-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "13:00"
         }
       ],
       "IIO-15132-FISICOQUIMICA-LAB": [
@@ -15879,78 +15940,99 @@ let profesores={
           "nombre": "IIO-15132-FISICOQUIMICA-LAB",
           "profesor": "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
           "creditos": "8",
-          "horario": "11:30-13:30",
+          "horario": "10:00-12:00",
           "dias": [
             "VI"
           ],
           "salon": "RHLQUIM",
           "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
-        },
-        {
-          "grupo": "002L",
-          "nombre": "IIO-15132-FISICOQUIMICA-LAB",
-          "profesor": "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLQUIM",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ]
-    }
-  },
-  "JOSE MANUEL HERNANDEZ SOTO": {
-    "grupos": {
-      "IIO-15130-FUNDAMENTOS DE QUIMICA": [
-        {
-          "grupo": "002",
-          "nombre": "IIO-15130-FUNDAMENTOS DE QUIMICA",
-          "profesor": "JOSE MANUEL HERNANDEZ SOTO",
-          "creditos": "11",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ],
       "IIO-15132-FISICOQUIMICA": [
         {
           "grupo": "001",
           "nombre": "IIO-15132-FISICOQUIMICA",
-          "profesor": "JOSE MANUEL HERNANDEZ SOTO",
+          "profesor": "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
           "creditos": "8",
-          "horario": "16:00-17:30",
+          "horario": "11:00-12:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH310",
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ]
+    }
+  },
+  "SERGIO ROMERO HERNANDEZ": {
+    "link": "https://www.misprofesores.com/profesores/Sergio-Romero-Hern\u00e1ndez_10863",
+    "general": 7.1364,
+    "n": 22,
+    "grupos": {
+      "IIO-15170-DISE\u00d1O ASISTIDO POR COMPUTAD.": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15170-DISE\u00d1O ASISTIDO POR COMPUTAD.",
+          "profesor": "SERGIO ROMERO HERNANDEZ",
+          "creditos": "6",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLMINT",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "inicio": "11:30",
+          "fin": "13:00"
         },
         {
           "grupo": "002",
-          "nombre": "IIO-15132-FISICOQUIMICA",
-          "profesor": "JOSE MANUEL HERNANDEZ SOTO",
+          "nombre": "IIO-15170-DISE\u00d1O ASISTIDO POR COMPUTAD.",
+          "profesor": "SERGIO ROMERO HERNANDEZ",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP",
+          "profesor": "SERGIO ROMERO HERNANDEZ",
+          "creditos": "8",
+          "horario": "11:30-13:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "11:30",
+          "fin": "13:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP",
+          "profesor": "SERGIO ROMERO HERNANDEZ",
           "creditos": "8",
           "horario": "16:00-17:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH310",
+          "salon": "RHLMINT",
           "campus": "RIO HONDO",
           "inicio": "16:00",
           "fin": "17:30"
@@ -15960,194 +16042,102 @@ let profesores={
   },
   "JOSE ANTONIO SOUZA JIMENEZ": {
     "grupos": {
-      "IIO-15161-MANUFACTURA DE COMPONENTES-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "IIO-15161-MANUFACTURA DE COMPONENTES-LAB",
-          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
-          "creditos": "9",
-          "horario": "11:00-14:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHLCMAT",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "14:00"
-        }
-      ],
-      "IIO-15161-MANUFACTURA DE COMPONENTES": [
+      "IIO-15171-MECANICA DE SOLIDOS": [
         {
           "grupo": "001",
-          "nombre": "IIO-15161-MANUFACTURA DE COMPONENTES",
-          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
-          "creditos": "9",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "IIO-15163-ING PARA LA MANUF DE COMPONENT": [
-        {
-          "grupo": "001",
-          "nombre": "IIO-15163-ING PARA LA MANUF DE COMPONENT",
+          "nombre": "IIO-15171-MECANICA DE SOLIDOS",
           "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
-      "IIO-15164-LABOR. DE CNC Y MANUFACTURA-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "IIO-15164-LABOR. DE CNC Y MANUFACTURA-LAB",
-          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
-          "creditos": "2",
-          "horario": "11:30-13:30",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHLCMAT",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:30"
-        }
-      ]
-    }
-  },
-  "THOMAS MARTIN RUDOLF": {
-    "grupos": {
       "IIO-15174-CINEMATICA Y DINAMICA": [
         {
           "grupo": "001",
           "nombre": "IIO-15174-CINEMATICA Y DINAMICA",
-          "profesor": "THOMAS MARTIN RUDOLF",
+          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
           "creditos": "7",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "IIO-15183-DISE\u00d1O DE MECANISMOS ROBOTICOS": [
-        {
-          "grupo": "001",
-          "nombre": "IIO-15183-DISE\u00d1O DE MECANISMOS ROBOTICOS",
-          "profesor": "THOMAS MARTIN RUDOLF",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHLMINT",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "FEDERICO AUGUSTO GUZMAN RUBIO": {
-    "link": "https://www.misprofesores.com/profesores/Federico-Guzm\u00e1n-Rubio_81699",
-    "general": 8.9583,
-    "n": 24,
-    "grupos": {
-      "LEN-10132-SEM. DE COMUNICACION ESCRITA": [
-        {
-          "grupo": "008",
-          "nombre": "LEN-10132-SEM. DE COMUNICACION ESCRITA",
-          "profesor": "FEDERICO AUGUSTO GUZMAN RUBIO",
-          "creditos": "2",
-          "horario": "12:00-13:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        }
-      ],
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "030",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "FEDERICO AUGUSTO GUZMAN RUBIO",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "008",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "FEDERICO AUGUSTO GUZMAN RUBIO",
-          "creditos": "2",
-          "horario": "12:00-13:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        }
-      ],
-      "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
-          "profesor": "FEDERICO AUGUSTO GUZMAN RUBIO",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH210",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
-          "fin": "11:00"
+          "fin": "11:30"
+        }
+      ],
+      "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP-LAB",
+          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
+          "creditos": "8",
+          "horario": "08:00-10:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "08:00",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "002L",
+          "nombre": "IIO-15175-DISE\u00d1O E IMPRESION 3D POR COMP-LAB",
+          "profesor": "JOSE ANTONIO SOUZA JIMENEZ",
+          "creditos": "8",
+          "horario": "08:00-10:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHLMINT",
+          "campus": "RIO HONDO",
+          "inicio": "08:00",
+          "fin": "10:00"
         }
       ]
     }
   },
-  "LUCIA PI CHOLULA": {
-    "link": "https://www.misprofesores.com/profesores/Luc\u00eda-Pi-Cholula_81718",
-    "general": 7.4286,
+  "MIGUEL FRANCISCO DE LASCURAIN MORHAN": {
+    "link": "https://www.misprofesores.com/profesores/Miguel-Francisco-de-Lascurain-Morhan_10857",
+    "general": 8.0476,
     "n": 21,
     "grupos": {
+      "IIO-16180-SEMINARIO DE TITULACION": [
+        {
+          "grupo": "001",
+          "nombre": "IIO-16180-SEMINARIO DE TITULACION",
+          "profesor": "MIGUEL FRANCISCO DE LASCURAIN MORHAN",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "EMILIO ENRIQUE NAVARRO HERNANDEZ": {
+    "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
           "grupo": "001",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "LUCIA PI CHOLULA",
+          "profesor": "EMILIO ENRIQUE NAVARRO HERNANDEZ",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
@@ -16158,68 +16148,13 @@ let profesores={
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:30"
-        }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "006",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "LUCIA PI CHOLULA",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ],
-      "LEN-12711-COMUNIC. ESCRITA PARA DERECHO": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12711-COMUNIC. ESCRITA PARA DERECHO",
-          "profesor": "LUCIA PI CHOLULA",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
         },
         {
           "grupo": "002",
-          "nombre": "LEN-12711-COMUNIC. ESCRITA PARA DERECHO",
-          "profesor": "LUCIA PI CHOLULA",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RHPB3",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MARIA GABRIELA  MAZZUCHINO": {
-    "link": "https://www.misprofesores.com/profesores/Gabriela-Mazzuchino_82056",
-    "general": 9.3243,
-    "n": 37,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "002",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MARIA GABRIELA  MAZZUCHINO",
+          "profesor": "EMILIO ENRIQUE NAVARRO HERNANDEZ",
           "creditos": "6",
-          "horario": "08:30-10:00",
+          "horario": "08:30-09:30",
           "dias": [
             "LU",
             "MI"
@@ -16227,38 +16162,7 @@ let profesores={
           "salon": "RHACERV",
           "campus": "RIO HONDO",
           "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MARIA GABRIELA  MAZZUCHINO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "LEN-12721-COMUNIC. ESCRITA PARA REL. INT": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12721-COMUNIC. ESCRITA PARA REL. INT",
-          "profesor": "MARIA GABRIELA  MAZZUCHINO",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
+          "fin": "09:30"
         }
       ]
     }
@@ -16270,84 +16174,48 @@ let profesores={
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "005",
+          "grupo": "003",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "SERGIO JAVIER LUIS ALCAZAR",
           "creditos": "6",
-          "horario": "16:00-17:30",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI"
           ],
           "salon": "RHACERV",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "EMILIO ENRIQUE NAVARRO HERNANDEZ": {
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "007",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "EMILIO ENRIQUE NAVARRO HERNANDEZ",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "inicio": "10:00",
+          "fin": "11:30"
         },
         {
-          "grupo": "016",
+          "grupo": "004",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "EMILIO ENRIQUE NAVARRO HERNANDEZ",
+          "profesor": "SERGIO JAVIER LUIS ALCAZAR",
           "creditos": "6",
-          "horario": "07:00-08:30",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHASHAK",
+          "salon": "RHACERV",
           "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "MIGUEL ANGEL HERNANDEZ ACOSTA": {
-    "link": "https://www.misprofesores.com/profesores/Miguel-\u00c1ngel-Hernandez-Acosta_189839",
-    "general": 10.0,
-    "n": 2,
+  "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL": {
+    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-de-las-Mercedes-Antonia-Rodr\u00edguez-Abascal_190393",
+    "general": 7.6667,
+    "n": 3,
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "008",
+          "grupo": "005",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MIGUEL ANGEL HERNANDEZ ACOSTA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "009",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MIGUEL ANGEL HERNANDEZ ACOSTA",
+          "profesor": "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
@@ -16360,20 +16228,20 @@ let profesores={
           "fin": "11:30"
         }
       ],
-      "LEN-12728-COM. ESCRITA DIRECC.  DE MERCA": [
+      "LEN-12726-COM. ESCRITA PARA ING EN NEGOC": [
         {
           "grupo": "001",
-          "nombre": "LEN-12728-COM. ESCRITA DIRECC.  DE MERCA",
-          "profesor": "MIGUEL ANGEL HERNANDEZ ACOSTA",
+          "nombre": "LEN-12726-COM. ESCRITA PARA ING EN NEGOC",
+          "profesor": "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
           "creditos": "2",
-          "horario": "07:30-08:30",
+          "horario": "11:00-12:00",
           "dias": [
-            "MA"
+            "LU"
           ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "07:30",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
         }
       ]
     }
@@ -16385,7 +16253,7 @@ let profesores={
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "010",
+          "grupo": "006",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "ALEJANDRA SOLIS GONZALEZ",
           "creditos": "6",
@@ -16400,7 +16268,7 @@ let profesores={
           "fin": "13:00"
         },
         {
-          "grupo": "011",
+          "grupo": "007",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "ALEJANDRA SOLIS GONZALEZ",
           "creditos": "6",
@@ -16425,8 +16293,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:00"
         },
@@ -16439,77 +16307,10 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "LILYTH KATHERINE ORMSBY JENKINS": {
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "012",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "LILYTH KATHERINE ORMSBY JENKINS",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "ANA TAMARIT AMIEVA": {
-    "link": "https://www.misprofesores.com/profesores/Ana-Tamarit-Amieva_140981",
-    "general": 6.8571,
-    "n": 7,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "014",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "ANA TAMARIT AMIEVA",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "SAMARI PAULINA GARCIA Y COLOME GONGORA": {
-    "link": "https://www.misprofesores.com/profesores/SAMARI-PAULINA-GARCIA-Y-COLOME-GONGORA_190329",
-    "general": 9.3333,
-    "n": 3,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "015",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "SAMARI PAULINA GARCIA Y COLOME GONGORA",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
         }
       ]
     }
@@ -16521,7 +16322,7 @@ let profesores={
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "017",
+          "grupo": "008",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "PAULINA MORALES LOPEZ SANTIBA\u00d1EZ",
           "creditos": "6",
@@ -16545,7 +16346,7 @@ let profesores={
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "018",
+          "grupo": "009",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "SANDRA LORENA VILLALOBOS OROZCO",
           "creditos": "6",
@@ -16560,7 +16361,7 @@ let profesores={
           "fin": "11:30"
         },
         {
-          "grupo": "019",
+          "grupo": "010",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "SANDRA LORENA VILLALOBOS OROZCO",
           "creditos": "6",
@@ -16577,7 +16378,7 @@ let profesores={
       ],
       "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
         {
-          "grupo": "021",
+          "grupo": "009",
           "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
           "profesor": "SANDRA LORENA VILLALOBOS OROZCO",
           "creditos": "2",
@@ -16585,74 +16386,40 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:00",
           "fin": "12:00"
         }
       ],
       "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA",
           "profesor": "SANDRA LORENA VILLALOBOS OROZCO",
           "creditos": "2",
-          "horario": "10:00-11:00",
+          "horario": "12:00-13:00",
           "dias": [
-            "JU"
+            "MA"
           ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "NANCY FABIOLA MENDEZ LOPEZ": {
+  "MIGUEL ANGEL HERNANDEZ ACOSTA": {
+    "link": "https://www.misprofesores.com/profesores/Miguel-\u00c1ngel-Hernandez-Acosta_189839",
+    "general": 10.0,
+    "n": 2,
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "020",
+          "grupo": "011",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "NANCY FABIOLA MENDEZ LOPEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "003",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "NANCY FABIOLA MENDEZ LOPEZ",
-          "creditos": "2",
-          "horario": "13:00-14:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "CHRISTIAN MENDOZA ARANGO": {
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "021",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "CHRISTIAN MENDOZA ARANGO",
+          "profesor": "MIGUEL ANGEL HERNANDEZ ACOSTA",
           "creditos": "6",
           "horario": "07:00-08:30",
           "dias": [
@@ -16665,9 +16432,9 @@ let profesores={
           "fin": "08:30"
         },
         {
-          "grupo": "022",
+          "grupo": "012",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "CHRISTIAN MENDOZA ARANGO",
+          "profesor": "MIGUEL ANGEL HERNANDEZ ACOSTA",
           "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
@@ -16679,50 +16446,43 @@ let profesores={
           "inicio": "08:30",
           "fin": "10:00"
         }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "020",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "CHRISTIAN MENDOZA ARANGO",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
       ]
     }
   },
-  "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL": {
-    "link": "https://www.misprofesores.com/profesores/Mar\u00eda-de-las-Mercedes-Antonia-Rodr\u00edguez-Abascal_190393",
-    "general": 7.6667,
+  "SAMARI PAULINA GARCIA Y COLOME GONGORA": {
+    "link": "https://www.misprofesores.com/profesores/SAMARI-PAULINA-GARCIA-Y-COLOME-GONGORA_190329",
+    "general": 9.3333,
     "n": 3,
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "023",
+          "grupo": "013",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
+          "profesor": "SAMARI PAULINA GARCIA Y COLOME GONGORA",
           "creditos": "6",
           "horario": "10:00-11:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH309",
+          "salon": "RHASHAK",
           "campus": "RIO HONDO",
           "inicio": "10:00",
           "fin": "11:30"
-        },
+        }
+      ]
+    }
+  },
+  "CLAUDIA SOLEDAD SAAVEDRA MENDEZ": {
+    "link": "https://www.misprofesores.com/profesores/Claudia-Soledad-Saavedra_130638",
+    "general": 9.5,
+    "n": 8,
+    "grupos": {
+      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "024",
+          "grupo": "014",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
+          "profesor": "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
           "creditos": "6",
           "horario": "11:30-13:00",
           "dias": [
@@ -16734,22 +16494,6 @@ let profesores={
           "inicio": "11:30",
           "fin": "13:00"
         }
-      ],
-      "LEN-12726-COM. ESCRITA PARA ING EN NEGOC": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12726-COM. ESCRITA PARA ING EN NEGOC",
-          "profesor": "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
-          "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        }
       ]
     }
   },
@@ -16760,7 +16504,7 @@ let profesores={
     "grupos": {
       "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
         {
-          "grupo": "025",
+          "grupo": "015",
           "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
           "profesor": "GABRIEL ASTEY WOOD",
           "creditos": "6",
@@ -16769,8 +16513,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:30"
         }
@@ -16785,10 +16529,26 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:00"
+        }
+      ],
+      "LEN-12721-COMUNIC. ESCRITA PARA REL. INT": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12721-COMUNIC. ESCRITA PARA REL. INT",
+          "profesor": "GABRIEL ASTEY WOOD",
+          "creditos": "2",
+          "horario": "16:00-17:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:00"
         }
       ],
       "LEN-12733-COM ESCR CONTA ANAL Y FIN CORP": [
@@ -16801,177 +16561,10 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH309",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "KARINA ESTHELA VILLANUEVA GONZALEZ": {
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "026",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "KARINA ESTHELA VILLANUEVA GONZALEZ",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "017",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "KARINA ESTHELA VILLANUEVA GONZALEZ",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
-        }
-      ]
-    }
-  },
-  "DANIEL SALAZAR RAMOS": {
-    "link": "https://www.misprofesores.com/profesores/Daniel-Salazar-Ramos_199258",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "027",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "DANIEL SALAZAR RAMOS",
-          "creditos": "6",
-          "horario": "07:00-10:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHASHAK",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "028",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "DANIEL SALAZAR RAMOS",
-          "creditos": "6",
-          "horario": "10:00-13:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "CLAUDIA SOLEDAD SAAVEDRA MENDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Claudia-Soledad-Saavedra_130638",
-    "general": 9.5,
-    "n": 8,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "031",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
-          "creditos": "6",
-          "horario": "11:30-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "033",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
-          "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
-        }
-      ],
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "025",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
-          "creditos": "2",
-          "horario": "10:00-11:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        },
-        {
-          "grupo": "026",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
-          "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "RENE LAZCURAIN MORENO": {
-    "link": "https://www.misprofesores.com/profesores/Ren\u00e9-Lazcur\u00e1i_199386",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA": [
-        {
-          "grupo": "034",
-          "nombre": "LEN-12701-ESTRATEGIAS DE COMUNIC ESCRITA",
-          "profesor": "RENE LAZCURAIN MORENO",
-          "creditos": "6",
-          "horario": "13:00-14:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:30"
         }
       ]
     }
@@ -16991,8 +16584,8 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "11:00",
           "fin": "12:00"
         },
@@ -17005,13 +16598,13 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:00"
         },
         {
-          "grupo": "015",
+          "grupo": "008",
           "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
           "profesor": "JAVIER MARTINEZ VILLARROYA",
           "creditos": "2",
@@ -17019,8 +16612,8 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:00"
         }
@@ -17035,98 +16628,10 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH201",
+          "salon": "RHACERV",
           "campus": "RIO HONDO",
           "inicio": "13:00",
           "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "MARCIA AMARANTA GAMEZ MENDIVIL": {
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "004",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "MARCIA AMARANTA GAMEZ MENDIVIL",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "MARCIA AMARANTA GAMEZ MENDIVIL",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "JAIME VELASCO ESTRADA": {
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "007",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "JAIME VELASCO ESTRADA",
-          "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "FRANCISCO JOSE FERNANDEZ DEFEZ": {
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "009",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "FRANCISCO JOSE FERNANDEZ DEFEZ",
-          "creditos": "2",
-          "horario": "13:00-14:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        },
-        {
-          "grupo": "010",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "FRANCISCO JOSE FERNANDEZ DEFEZ",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
         }
       ]
     }
@@ -17135,21 +16640,7 @@ let profesores={
     "grupos": {
       "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
         {
-          "grupo": "011",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "SERGIO GARCIA GARCIA",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "012",
+          "grupo": "005",
           "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
           "profesor": "SERGIO GARCIA GARCIA",
           "creditos": "2",
@@ -17157,10 +16648,24 @@ let profesores={
           "dias": [
             "MI"
           ],
-          "salon": "RH207",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:00"
+        },
+        {
+          "grupo": "006",
+          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "SERGIO GARCIA GARCIA",
+          "creditos": "2",
+          "horario": "10:00-11:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
         }
       ]
     }
@@ -17169,180 +16674,34 @@ let profesores={
     "grupos": {
       "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
         {
-          "grupo": "013",
+          "grupo": "007",
           "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
+          "profesor": "RAUL ENRIQUE BRAVO ADUNA",
+          "creditos": "2",
+          "horario": "11:00-12:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
+        }
+      ],
+      "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA": [
+        {
+          "grupo": "002",
+          "nombre": "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA",
           "profesor": "RAUL ENRIQUE BRAVO ADUNA",
           "creditos": "2",
           "horario": "10:00-11:00",
           "dias": [
             "MI"
           ],
-          "salon": "RH210",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:00"
-        }
-      ],
-      "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12718-COMUNIC. ESCRITA PARA ECONOMIA",
-          "profesor": "RAUL ENRIQUE BRAVO ADUNA",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "ROSA MARGARITA GALAN VELEZ": {
-    "link": "https://www.misprofesores.com/profesores/Rosa-Margarita-Gal\u00e1n-V\u00e9lez_10833",
-    "general": 5.7568,
-    "n": 37,
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "014",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "ROSA MARGARITA GALAN VELEZ",
-          "creditos": "2",
-          "horario": "11:00-12:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "AMERICO DEL RIO ORTEGA": {
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "018",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "AMERICO DEL RIO ORTEGA",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "019",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "AMERICO DEL RIO ORTEGA",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MANUEL ADRIAN CHAVEZ PEREZ": {
-    "link": "https://www.misprofesores.com/profesores/Manuel-Adrian-Ch\u00e1vez-P\u00e9rez_104157",
-    "general": 9.2,
-    "n": 10,
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "022",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "MANUEL ADRIAN CHAVEZ PEREZ",
-          "creditos": "2",
-          "horario": "12:00-13:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
-        },
-        {
-          "grupo": "023",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "MANUEL ADRIAN CHAVEZ PEREZ",
-          "creditos": "2",
-          "horario": "13:00-14:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH206",
-          "campus": "RIO HONDO",
-          "inicio": "13:00",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "MELISSA ESTEFANIA MU\u00d1OZ DE LA TORRE": {
-    "grupos": {
-      "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA": [
-        {
-          "grupo": "024",
-          "nombre": "LEN-12702-SEMIN. DE COMUNICAC. ESCRITA",
-          "profesor": "MELISSA ESTEFANIA MU\u00d1OZ DE LA TORRE",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
-        }
-      ],
-      "LEN-12758-COMUNIC. PROFESIONAL PARA ECON": [
-        {
-          "grupo": "002",
-          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
-          "profesor": "MELISSA ESTEFANIA MU\u00d1OZ DE LA TORRE",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        }
-      ],
-      "LEN-12767-COM. PROFES. PARA ING. INDUS.": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12767-COM. PROFES. PARA ING. INDUS.",
-          "profesor": "MELISSA ESTEFANIA MU\u00d1OZ DE LA TORRE",
-          "creditos": "2",
-          "horario": "09:00-10:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
         }
       ]
     }
@@ -17358,28 +16717,125 @@ let profesores={
           "nombre": "LEN-12713-COMUNIC. ESCRITA PARA ACTUARIA",
           "profesor": "FLORENCIA GRACIELA ZOZAYA BECERRA",
           "creditos": "2",
-          "horario": "16:00-17:00",
+          "horario": "17:00-18:00",
           "dias": [
             "MI"
           ],
-          "salon": "PF107",
+          "salon": "RHACERV",
           "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
+          "inicio": "17:00",
+          "fin": "18:00"
         },
         {
           "grupo": "002",
           "nombre": "LEN-12713-COMUNIC. ESCRITA PARA ACTUARIA",
           "profesor": "FLORENCIA GRACIELA ZOZAYA BECERRA",
           "creditos": "2",
+          "horario": "18:00-19:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "18:00",
+          "fin": "19:00"
+        }
+      ],
+      "LEN-12724-COM. ESCRITA PARA ING EN COMP.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12724-COM. ESCRITA PARA ING EN COMP.",
+          "profesor": "FLORENCIA GRACIELA ZOZAYA BECERRA",
+          "creditos": "2",
           "horario": "19:00-20:00",
           "dias": [
             "MI"
           ],
-          "salon": "PF107",
+          "salon": "RHACERV",
           "campus": "RIO HONDO",
           "inicio": "19:00",
           "fin": "20:00"
+        }
+      ],
+      "LEN-12730-COM ESCRIT ING Y CIENCIAS COMP": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12730-COM ESCRIT ING Y CIENCIAS COMP",
+          "profesor": "FLORENCIA GRACIELA ZOZAYA BECERRA",
+          "creditos": "2",
+          "horario": "19:00-20:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "RHACERV",
+          "campus": "RIO HONDO",
+          "inicio": "19:00",
+          "fin": "20:00"
+        }
+      ]
+    }
+  },
+  "MARCELA RABADAN GALLARDO": {
+    "link": "https://www.misprofesores.com/profesores/Marcela-Rabad\u00e1n-Gallardo_10827",
+    "general": 9.5263,
+    "n": 19,
+    "grupos": {
+      "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
+          "profesor": "MARCELA RABADAN GALLARDO",
+          "creditos": "2",
+          "horario": "10:00-11:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "002",
+          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
+          "profesor": "MARCELA RABADAN GALLARDO",
+          "creditos": "2",
+          "horario": "11:00-12:00",
+          "dias": [
+            "MA"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
+        },
+        {
+          "grupo": "003",
+          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
+          "profesor": "MARCELA RABADAN GALLARDO",
+          "creditos": "2",
+          "horario": "10:00-11:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "LEN-12717-COMUNIC. ESCRITA PARA DIR. FIN",
+          "profesor": "MARCELA RABADAN GALLARDO",
+          "creditos": "2",
+          "horario": "11:00-12:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:00"
         }
       ]
     }
@@ -17399,7 +16855,7 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "PF107",
+          "salon": "RHASHAK",
           "campus": "RIO HONDO",
           "inicio": "18:00",
           "fin": "19:00"
@@ -17413,58 +16869,58 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "PF107",
+          "salon": "RHASHAK",
           "campus": "RIO HONDO",
           "inicio": "19:00",
           "fin": "20:00"
         }
       ],
-      "LEN-12727-COM. ESCRITA PARA ING. INDUSTR": [
+      "LEN-12725-COM. ESCRITA PARA ING MECATRO.": [
         {
           "grupo": "001",
-          "nombre": "LEN-12727-COM. ESCRITA PARA ING. INDUSTR",
-          "profesor": "JESUS ADRIAN FERNANDEZ REYES",
-          "creditos": "2",
-          "horario": "17:00-18:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:00"
-        }
-      ],
-      "LEN-12730-COM ESCRIT ING Y CIENCIAS COMP": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12730-COM ESCRIT ING Y CIENCIAS COMP",
-          "profesor": "JESUS ADRIAN FERNANDEZ REYES",
-          "creditos": "2",
-          "horario": "18:00-19:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "PF103",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:00"
-        }
-      ],
-      "LEN-12731-COM ESCR  ING MECATR Y ROBOTIC": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12731-COM ESCR  ING MECATR Y ROBOTIC",
+          "nombre": "LEN-12725-COM. ESCRITA PARA ING MECATRO.",
           "profesor": "JESUS ADRIAN FERNANDEZ REYES",
           "creditos": "2",
           "horario": "18:00-19:00",
           "dias": [
             "MI"
           ],
-          "salon": "RH110",
+          "salon": "RHASHAK",
           "campus": "RIO HONDO",
           "inicio": "18:00",
           "fin": "19:00"
+        }
+      ],
+      "LEN-12729-COM. ESCRITA  ING EN INTEL ART": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12729-COM. ESCRITA  ING EN INTEL ART",
+          "profesor": "JESUS ADRIAN FERNANDEZ REYES",
+          "creditos": "2",
+          "horario": "12:00-13:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:00"
+        }
+      ],
+      "LEN-12732-COM ESCRIT ING IND Y SIST INTE": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12732-COM ESCRIT ING IND Y SIST INTE",
+          "profesor": "JESUS ADRIAN FERNANDEZ REYES",
+          "creditos": "2",
+          "horario": "13:00-14:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "RHASHAK",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
         }
       ]
     }
@@ -17482,10 +16938,10 @@ let profesores={
           "creditos": "2",
           "horario": "09:00-10:00",
           "dias": [
-            "MA"
+            "JU"
           ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "09:00",
           "fin": "10:00"
         },
@@ -17494,176 +16950,68 @@ let profesores={
           "nombre": "LEN-12722-COM. ESCRITA CIENCIA DE DATOS",
           "profesor": "DIANA LUCIA ALVAREZ MACIAS",
           "creditos": "2",
-          "horario": "12:00-13:00",
+          "horario": "10:00-11:00",
           "dias": [
             "JU"
           ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:00"
         }
       ],
       "LEN-12754-COMUNIC PROFESIONAL PARA ADMON": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "LEN-12754-COMUNIC PROFESIONAL PARA ADMON",
-          "profesor": "DIANA LUCIA ALVAREZ MACIAS",
-          "creditos": "2",
-          "horario": "07:30-08:30",
-          "dias": [
-            "JU"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "07:30",
-          "fin": "08:30"
-        }
-      ],
-      "LEN-12762-COMUN. PROFE. CIENCIA DE DATOS": [
-        {
-          "grupo": "000",
-          "nombre": "LEN-12762-COMUN. PROFE. CIENCIA DE DATOS",
           "profesor": "DIANA LUCIA ALVAREZ MACIAS",
           "creditos": "2",
           "horario": "13:00-14:00",
           "dias": [
             "JU"
           ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "13:00",
           "fin": "14:00"
-        },
+        }
+      ],
+      "LEN-12762-COMUN. PROFE. CIENCIA DE DATOS": [
         {
           "grupo": "001",
           "nombre": "LEN-12762-COMUN. PROFE. CIENCIA DE DATOS",
           "profesor": "DIANA LUCIA ALVAREZ MACIAS",
           "creditos": "2",
-          "horario": "10:30-11:30",
+          "horario": "11:30-12:30",
           "dias": [
             "JU"
           ],
-          "salon": "PF102",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "11:30"
-        }
-      ],
-      "LEN-12765-COM. PROFES. PARA ING. EN MECA": [
-        {
-          "grupo": "002",
-          "nombre": "LEN-12765-COM. PROFES. PARA ING. EN MECA",
-          "profesor": "DIANA LUCIA ALVAREZ MACIAS",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHCUBIC",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
-        }
-      ]
-    }
-  },
-  "FEDERICO VALLE OCHOA": {
-    "link": "https://www.misprofesores.com/profesores/Federico-Valle-Ochoa_138439",
-    "general": 8.5,
-    "n": 2,
-    "grupos": {
-      "LEN-12751-COMUNIC. PROFESIONAL PARA DER.": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12751-COMUNIC. PROFESIONAL PARA DER.",
-          "profesor": "FEDERICO VALLE OCHOA",
-          "creditos": "2",
-          "horario": "17:00-18:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "LEN-12751-COMUNIC. PROFESIONAL PARA DER.",
-          "profesor": "FEDERICO VALLE OCHOA",
-          "creditos": "2",
-          "horario": "18:00-19:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "GABRIELA MEDINA HERNANDEZ": {
-    "link": "https://www.misprofesores.com/profesores/Gabriela-Hern\u00e1ndez_15600",
-    "general": 7.3936,
-    "n": 94,
-    "grupos": {
-      "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.",
-          "profesor": "GABRIELA MEDINA HERNANDEZ",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "LEN-12753-COMUNIC. PROFESIONAL PARA ACT.",
-          "profesor": "GABRIELA MEDINA HERNANDEZ",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RH306",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        }
-      ]
-    }
-  },
-  "HECTOR JIMENEZ LANDIN": {
-    "grupos": {
-      "LEN-12755-COMUN. PROFESIONAL PARA C. POL": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12755-COMUN. PROFESIONAL PARA C. POL",
-          "profesor": "HECTOR JIMENEZ LANDIN",
-          "creditos": "2",
-          "horario": "16:00-17:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH202",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "12:30"
         }
       ]
     }
   },
   "CARLOS MIGUEL VALDOVINOS CHAVEZ": {
     "grupos": {
+      "LEN-12756-COMUN. PROF. PARA C.P Y E.F.": [
+        {
+          "grupo": "001",
+          "nombre": "LEN-12756-COMUN. PROF. PARA C.P Y E.F.",
+          "profesor": "CARLOS MIGUEL VALDOVINOS CHAVEZ",
+          "creditos": "2",
+          "horario": "09:00-10:00",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:00"
+        }
+      ],
       "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN": [
         {
           "grupo": "001",
@@ -17674,145 +17022,10 @@ let profesores={
           "dias": [
             "LU"
           ],
-          "salon": "RH204",
+          "salon": "RHASHAK",
           "campus": "RIO HONDO",
           "inicio": "07:00",
           "fin": "08:00"
-        }
-      ],
-      "LEN-12766-COM. PROFES. PARA ING. EN NEG.": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12766-COM. PROFES. PARA ING. EN NEG.",
-          "profesor": "CARLOS MIGUEL VALDOVINOS CHAVEZ",
-          "creditos": "2",
-          "horario": "19:00-20:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:00"
-        }
-      ]
-    }
-  },
-  "JORGE NEME SANCHEZ": {
-    "link": "https://www.misprofesores.com/profesores/JORGE-NEME-SANCHEZ_172075",
-    "general": 5.5,
-    "n": 2,
-    "grupos": {
-      "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN": [
-        {
-          "grupo": "002",
-          "nombre": "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN",
-          "profesor": "JORGE NEME SANCHEZ",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH213",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
-        }
-      ],
-      "LEN-12759-COMUNIC. PROFES. PARA MAT. APL": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12759-COMUNIC. PROFES. PARA MAT. APL",
-          "profesor": "JORGE NEME SANCHEZ",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH208",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        }
-      ]
-    }
-  },
-  "GEORGE BOONE FERNANDEZ": {
-    "grupos": {
-      "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN": [
-        {
-          "grupo": "003",
-          "nombre": "LEN-12757-COMUNIC. PROFES. PARA DIR. FIN",
-          "profesor": "GEORGE BOONE FERNANDEZ",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "MI"
-          ],
-          "salon": "RH204",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        }
-      ]
-    }
-  },
-  "OCTAVIO ORTEGA VELIO MEJIA": {
-    "grupos": {
-      "LEN-12758-COMUNIC. PROFESIONAL PARA ECON": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
-          "profesor": "OCTAVIO ORTEGA VELIO MEJIA",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH201",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        }
-      ]
-    }
-  },
-  "EDUARDO JOSE PABLO MARTIN GARCIA CORREA": {
-    "grupos": {
-      "LEN-12758-COMUNIC. PROFESIONAL PARA ECON": [
-        {
-          "grupo": "003",
-          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
-          "profesor": "EDUARDO JOSE PABLO MARTIN GARCIA CORREA",
-          "creditos": "2",
-          "horario": "19:00-20:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RHACERV",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:00"
-        }
-      ]
-    }
-  },
-  "HUGO CORZO ZANABRIA": {
-    "grupos": {
-      "LEN-12758-COMUNIC. PROFESIONAL PARA ECON": [
-        {
-          "grupo": "004",
-          "nombre": "LEN-12758-COMUNIC. PROFESIONAL PARA ECON",
-          "profesor": "HUGO CORZO ZANABRIA",
-          "creditos": "2",
-          "horario": "19:00-20:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:00"
         }
       ]
     }
@@ -17827,46 +17040,12 @@ let profesores={
           "creditos": "2",
           "horario": "18:00-19:00",
           "dias": [
-            "JU"
+            "MA"
           ],
-          "salon": "RHASHAK",
+          "salon": "RHACERV",
           "campus": "RIO HONDO",
           "inicio": "18:00",
           "fin": "19:00"
-        }
-      ]
-    }
-  },
-  "INTI VARGAS MORENO": {
-    "grupos": {
-      "LEN-12764-COM. PROFES. PARA ING. EN COMP": [
-        {
-          "grupo": "001",
-          "nombre": "LEN-12764-COM. PROFES. PARA ING. EN COMP",
-          "profesor": "INTI VARGAS MORENO",
-          "creditos": "2",
-          "horario": "07:00-08:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "PF107",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "LEN-12764-COM. PROFES. PARA ING. EN COMP",
-          "profesor": "INTI VARGAS MORENO",
-          "creditos": "2",
-          "horario": "08:00-09:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHB-5",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:00"
         }
       ]
     }
@@ -17884,81 +17063,140 @@ let profesores={
           "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "MAT-11100-MATEMATICAS, I": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-11100-MATEMATICAS, I",
-          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
-          "creditos": "9",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH301",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         },
         {
           "grupo": "002",
-          "nombre": "MAT-11100-MATEMATICAS, I",
+          "nombre": "MAT-10101-MET. CUANTITATIVOS PARA DER.",
           "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "LYSETTE FELIX FELIX": {
+    "link": "https://www.misprofesores.com/profesores/Lysette-F\u00e9lix-F\u00e9lix_109682",
+    "general": 7.9167,
+    "n": 12,
+    "grupos": {
+      "MAT-11100-MATEMATICAS, I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-11100-MATEMATICAS, I",
+          "profesor": "LYSETTE FELIX FELIX",
           "creditos": "9",
-          "horario": "08:00-09:30",
+          "horario": "11:00-12:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-12220-CALCULO EN UNA VARIABLE": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
+          "profesor": "LYSETTE FELIX FELIX",
+          "creditos": "9",
+          "horario": "11:00-12:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
         }
       ],
       "MAT-12250-CALCULO APLICADO": [
         {
           "grupo": "001",
           "nombre": "MAT-12250-CALCULO APLICADO",
-          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
+          "profesor": "LYSETTE FELIX FELIX",
           "creditos": "9",
-          "horario": "08:00-09:30",
+          "horario": "09:00-10:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
-        }
-      ],
-      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
-          "profesor": "YOLANDA ISABEL PRETELIN MU\u00d1OZ DE COTE",
-          "creditos": "4",
-          "horario": "10:00-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
         }
       ]
     }
@@ -17970,25 +17208,25 @@ let profesores={
     "grupos": {
       "MAT-11100-MATEMATICAS, I": [
         {
-          "grupo": "003",
+          "grupo": "002",
           "nombre": "MAT-11100-MATEMATICAS, I",
           "profesor": "RITA EUGENIA MALDONADO LOZANO",
           "creditos": "9",
-          "horario": "10:00-11:30",
+          "horario": "12:30-14:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
       "MAT-12220-CALCULO EN UNA VARIABLE": [
         {
-          "grupo": "004",
+          "grupo": "002",
           "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
           "profesor": "RITA EUGENIA MALDONADO LOZANO",
           "creditos": "9",
@@ -17998,8 +17236,8 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:30",
           "fin": "14:00"
         }
@@ -18016,327 +17254,201 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
         }
       ]
     }
   },
-  "LYSETTE FELIX FELIX": {
-    "link": "https://www.misprofesores.com/profesores/Lysette-F\u00e9lix-F\u00e9lix_109682",
-    "general": 7.9167,
-    "n": 12,
+  "SHARON MAGALI VALVERDE ESPARZA": {
+    "link": "https://www.misprofesores.com/profesores/Sharon-Magali-Valverde-Esparza_78713",
+    "general": 8.2564,
+    "n": 39,
     "grupos": {
       "MAT-11100-MATEMATICAS, I": [
         {
-          "grupo": "004",
+          "grupo": "003",
           "nombre": "MAT-11100-MATEMATICAS, I",
-          "profesor": "LYSETTE FELIX FELIX",
+          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
           "creditos": "9",
-          "horario": "11:30-13:00",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "MAT-11101-MATEMATICAS, II": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-11101-MATEMATICAS, II",
+          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
+          "creditos": "9",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
+        }
+      ],
+      "MAT-12101-CALCULO, II": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-12101-CALCULO, II",
+          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
+          "creditos": "9",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
         }
       ],
       "MAT-12220-CALCULO EN UNA VARIABLE": [
         {
-          "grupo": "002",
+          "grupo": "003",
           "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "LYSETTE FELIX FELIX",
+          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
           "creditos": "9",
-          "horario": "09:30-11:00",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ],
-      "MAT-12250-CALCULO APLICADO": [
+      "MAT-12221-CALCULO EN VARIAS VARIABLES": [
         {
           "grupo": "003",
-          "nombre": "MAT-12250-CALCULO APLICADO",
-          "profesor": "LYSETTE FELIX FELIX",
+          "nombre": "MAT-12221-CALCULO EN VARIAS VARIABLES",
+          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
           "creditos": "9",
-          "horario": "11:30-13:00",
+          "horario": "18:00-19:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ]
-    }
-  },
-  "HERICA SANCHEZ LARIOS": {
-    "link": "https://www.misprofesores.com/profesores/Herica-Sanchez-Larios_40771",
-    "general": 7.5517,
-    "n": 29,
-    "grupos": {
-      "MAT-11101-MATEMATICAS, II": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-11101-MATEMATICAS, II",
-          "profesor": "HERICA SANCHEZ LARIOS",
-          "creditos": "9",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-11310-MATEMATICAS, III": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-11310-MATEMATICAS, III",
-          "profesor": "HERICA SANCHEZ LARIOS",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-12310-ALGEBRA MATRICIAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
-          "profesor": "HERICA SANCHEZ LARIOS",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-12350-ALGEBRA LINEAL APLICADA": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
-          "profesor": "HERICA SANCHEZ LARIOS",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ]
-    }
-  },
-  "SOFIA ROSE MARTINEZ ALBERGA": {
-    "link": "https://www.misprofesores.com/profesores/Sofia-Rose-Martinez-Alberga_198857",
-    "general": 0.0,
-    "n": 0,
-    "grupos": {
-      "MAT-11101-MATEMATICAS, II": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-11101-MATEMATICAS, II",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "9",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-11310-MATEMATICAS, III": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-11310-MATEMATICAS, III",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-12310-ALGEBRA MATRICIAL": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-12350-ALGEBRA LINEAL APLICADA": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-12351-ALGEBRA LINEAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12351-ALGEBRA LINEAL",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "4",
-          "horario": "12:00-14:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "MAT-12351-ALGEBRA LINEAL",
-          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
-          "creditos": "4",
-          "horario": "12:00-14:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
         }
       ]
     }
   },
   "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS": {
     "grupos": {
-      "MAT-11101-MATEMATICAS, II": [
+      "MAT-11100-MATEMATICAS, I": [
         {
-          "grupo": "003",
-          "nombre": "MAT-11101-MATEMATICAS, II",
+          "grupo": "004",
+          "nombre": "MAT-11100-MATEMATICAS, I",
           "profesor": "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS",
           "creditos": "9",
-          "horario": "08:30-10:00",
+          "horario": "07:30-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
+        }
+      ],
+      "MAT-11101-MATEMATICAS, II": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-11101-MATEMATICAS, II",
+          "profesor": "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS",
+          "creditos": "9",
+          "horario": "10:00-11:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "MAT-12101-CALCULO, II": [
         {
-          "grupo": "001",
+          "grupo": "004",
           "nombre": "MAT-12101-CALCULO, II",
           "profesor": "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS",
           "creditos": "9",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ],
       "MAT-12220-CALCULO EN UNA VARIABLE": [
         {
-          "grupo": "001",
+          "grupo": "004",
           "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
           "profesor": "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS",
           "creditos": "9",
-          "horario": "07:00-08:30",
+          "horario": "07:30-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
         }
       ],
       "MAT-12221-CALCULO EN VARIAS VARIABLES": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "MAT-12221-CALCULO EN VARIAS VARIABLES",
           "profesor": "FRANCISCO FERNANDO NORE\u00d1A VILLARIAS",
           "creditos": "9",
-          "horario": "08:30-10:00",
+          "horario": "10:00-11:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "11:30"
         }
       ]
     }
@@ -18348,171 +17460,222 @@ let profesores={
     "grupos": {
       "MAT-11101-MATEMATICAS, II": [
         {
-          "grupo": "004",
+          "grupo": "006",
           "nombre": "MAT-11101-MATEMATICAS, II",
           "profesor": "LEOBARDO FERNANDEZ ROMAN",
           "creditos": "9",
-          "horario": "09:00-10:30",
+          "horario": "07:30-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
         }
       ],
       "MAT-12101-CALCULO, II": [
         {
-          "grupo": "002",
+          "grupo": "006",
           "nombre": "MAT-12101-CALCULO, II",
           "profesor": "LEOBARDO FERNANDEZ ROMAN",
           "creditos": "9",
-          "horario": "09:00-10:30",
+          "horario": "07:30-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-12201-CALCULO MULTIVARIADO": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
-          "profesor": "LEOBARDO FERNANDEZ ROMAN",
-          "creditos": "9",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
         }
       ],
       "MAT-12221-CALCULO EN VARIAS VARIABLES": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "MAT-12221-CALCULO EN VARIAS VARIABLES",
           "profesor": "LEOBARDO FERNANDEZ ROMAN",
           "creditos": "9",
-          "horario": "09:00-10:30",
+          "horario": "07:30-09:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
         }
       ],
-      "MAT-14102-CALCULO DIF. E INT., III": [
+      "MAT-14281-MATEMATICAS DISCRETAS": [
         {
-          "grupo": "002",
-          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "grupo": "005",
+          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
           "profesor": "LEOBARDO FERNANDEZ ROMAN",
-          "creditos": "8",
-          "horario": "07:00-08:30",
+          "creditos": "6",
+          "horario": "07:30-09:00",
           "dias": [
-            "LU",
-            "MI",
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
+        }
+      ],
+      "MAT-14301-ALGEBRA SUPERIOR, II": [
+        {
+          "grupo": "005",
+          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
+          "profesor": "LEOBARDO FERNANDEZ ROMAN",
+          "creditos": "6",
+          "horario": "07:30-09:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
         }
       ]
     }
   },
-  "SHARON MAGALI VALVERDE ESPARZA": {
-    "link": "https://www.misprofesores.com/profesores/Sharon-Magali-Valverde-Esparza_78713",
-    "general": 8.2564,
-    "n": 39,
+  "SOFIA ROSE MARTINEZ ALBERGA": {
+    "link": "https://www.misprofesores.com/profesores/Sofia-Rose-Martinez-Alberga_198857",
+    "general": 0.0,
+    "n": 0,
     "grupos": {
-      "MAT-11101-MATEMATICAS, II": [
+      "MAT-11310-MATEMATICAS, III": [
         {
-          "grupo": "005",
-          "nombre": "MAT-11101-MATEMATICAS, II",
-          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
-          "creditos": "9",
-          "horario": "17:30-19:00",
+          "grupo": "001",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
+          "creditos": "8",
+          "horario": "10:00-12:00",
           "dias": [
-            "LU",
-            "MI",
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ],
-      "MAT-12101-CALCULO, II": [
+      "MAT-12310-ALGEBRA MATRICIAL": [
         {
-          "grupo": "003",
-          "nombre": "MAT-12101-CALCULO, II",
-          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
-          "creditos": "9",
-          "horario": "17:30-19:00",
+          "grupo": "001",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
+          "creditos": "8",
+          "horario": "10:00-12:00",
           "dias": [
-            "LU",
-            "MI",
-            "VI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
         }
       ],
-      "MAT-12220-CALCULO EN UNA VARIABLE": [
+      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
         {
-          "grupo": "006",
-          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
-          "creditos": "9",
-          "horario": "16:00-17:30",
+          "grupo": "001",
+          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
+          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
+          "creditos": "4",
+          "horario": "12:00-14:00",
           "dias": [
-            "LU",
-            "MI",
-            "VI"
+            "JU"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
-      "MAT-12221-CALCULO EN VARIAS VARIABLES": [
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
         {
-          "grupo": "003",
-          "nombre": "MAT-12221-CALCULO EN VARIAS VARIABLES",
-          "profesor": "SHARON MAGALI VALVERDE ESPARZA",
-          "creditos": "9",
-          "horario": "17:30-19:00",
+          "grupo": "001",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "SOFIA ROSE MARTINEZ ALBERGA",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "HERICA SANCHEZ LARIOS": {
+    "link": "https://www.misprofesores.com/profesores/Herica-Sanchez-Larios_40771",
+    "general": 7.5517,
+    "n": 29,
+    "grupos": {
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "HERICA SANCHEZ LARIOS",
+          "creditos": "8",
+          "horario": "17:30-19:30",
           "dias": [
             "LU",
-            "MI",
-            "VI"
+            "MI"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "17:30",
-          "fin": "19:00"
+          "fin": "19:30"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "HERICA SANCHEZ LARIOS",
+          "creditos": "8",
+          "horario": "17:30-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:30"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "HERICA SANCHEZ LARIOS",
+          "creditos": "8",
+          "horario": "17:30-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:30"
         }
       ]
     }
@@ -18528,15 +17691,15 @@ let profesores={
           "nombre": "MAT-11310-MATEMATICAS, III",
           "profesor": "ALEJANDRO RIOS HERREJON",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "18:00-20:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
         }
       ],
       "MAT-12310-ALGEBRA MATRICIAL": [
@@ -18545,15 +17708,15 @@ let profesores={
           "nombre": "MAT-12310-ALGEBRA MATRICIAL",
           "profesor": "ALEJANDRO RIOS HERREJON",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "18:00-20:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
         }
       ],
       "MAT-12350-ALGEBRA LINEAL APLICADA": [
@@ -18562,15 +17725,299 @@ let profesores={
           "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
           "profesor": "ALEJANDRO RIOS HERREJON",
           "creditos": "8",
-          "horario": "16:00-18:00",
+          "horario": "18:00-20:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ]
+    }
+  },
+  "JOSE PABLO OLIVARES PRETELIN": {
+    "link": "https://www.misprofesores.com/profesores/Jose-Pablo-Olivares-Pretelin_78777",
+    "general": 8.9,
+    "n": 10,
+    "grupos": {
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "JOSE PABLO OLIVARES PRETELIN",
+          "creditos": "8",
+          "horario": "17:00-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "JOSE PABLO OLIVARES PRETELIN",
+          "creditos": "8",
+          "horario": "17:00-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "JOSE PABLO OLIVARES PRETELIN",
+          "creditos": "8",
+          "horario": "17:00-19:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "JOEL ZAMORA RAMOS": {
+    "link": "https://www.misprofesores.com/profesores/Joel-Zamora-Ramos_15284",
+    "general": 7.34,
+    "n": 100,
+    "grupos": {
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "005",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "JOEL ZAMORA RAMOS",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "005",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "JOEL ZAMORA RAMOS",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "005",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "JOEL ZAMORA RAMOS",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "JOEL ZAMORA RAMOS",
+          "creditos": "8",
+          "horario": "12:00-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "SERGIO IVAN ARROYO GILES": {
+    "link": "https://www.misprofesores.com/profesores/Sergio-Ivan-Arroyo-Giles_189130",
+    "general": 10.0,
+    "n": 1,
+    "grupos": {
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "SERGIO IVAN ARROYO GILES",
+          "creditos": "8",
+          "horario": "18:00-20:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "SERGIO IVAN ARROYO GILES",
+          "creditos": "8",
+          "horario": "18:00-20:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "SERGIO IVAN ARROYO GILES",
+          "creditos": "8",
+          "horario": "18:00-20:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "SERGIO IVAN ARROYO GILES",
+          "creditos": "8",
+          "horario": "18:00-20:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ]
+    }
+  },
+  "RAYBEL ANDRES GARCIA ANCONA": {
+    "link": "https://www.misprofesores.com/profesores/Raybel-Garc\u00eda-Ancona_103192",
+    "general": 6.8,
+    "n": 25,
+    "grupos": {
+      "MAT-11310-MATEMATICAS, III": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-11310-MATEMATICAS, III",
+          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
+          "creditos": "8",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "MAT-12200-CALCULO UNIVARIADO": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
+          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
+          "creditos": "9",
+          "horario": "07:30-09:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:30",
+          "fin": "09:00"
+        }
+      ],
+      "MAT-12310-ALGEBRA MATRICIAL": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-12310-ALGEBRA MATRICIAL",
+          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
+          "creditos": "8",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
+        }
+      ],
+      "MAT-12350-ALGEBRA LINEAL APLICADA": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-12350-ALGEBRA LINEAL APLICADA",
+          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
+          "creditos": "8",
+          "horario": "07:00-09:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "09:00"
         }
       ]
     }
@@ -18586,34 +18033,16 @@ let profesores={
           "nombre": "MAT-12102-CALCULO, III",
           "profesor": "JOSE DEL NI\u00d1O JESUS CAMPERO PARDO",
           "creditos": "9",
-          "horario": "09:00-10:30",
+          "horario": "12:00-13:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-12201-CALCULO MULTIVARIADO": [
-        {
-          "grupo": "005",
-          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
-          "profesor": "JOSE DEL NI\u00d1O JESUS CAMPERO PARDO",
-          "creditos": "9",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
         }
       ],
       "MAT-14101-CALCULO DIF. E INT., II": [
@@ -18622,346 +18051,16 @@ let profesores={
           "nombre": "MAT-14101-CALCULO DIF. E INT., II",
           "profesor": "JOSE DEL NI\u00d1O JESUS CAMPERO PARDO",
           "creditos": "8",
-          "horario": "09:00-10:30",
+          "horario": "12:00-13:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-14102-CALCULO DIF. E INT., III": [
-        {
-          "grupo": "005",
-          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
-          "profesor": "JOSE DEL NI\u00d1O JESUS CAMPERO PARDO",
-          "creditos": "8",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "MARTINA ROQUERO ROS": {
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "MARTINA ROQUERO ROS",
-          "creditos": "9",
-          "horario": "09:00-10:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-12220-CALCULO EN UNA VARIABLE": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "MARTINA ROQUERO ROS",
-          "creditos": "9",
-          "horario": "11:00-12:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
-        }
-      ]
-    }
-  },
-  "RAYBEL ANDRES GARCIA ANCONA": {
-    "link": "https://www.misprofesores.com/profesores/Raybel-Garc\u00eda-Ancona_103192",
-    "general": 6.8,
-    "n": 25,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
-          "creditos": "9",
-          "horario": "09:00-10:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-12201-CALCULO MULTIVARIADO": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
-          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
-          "creditos": "9",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ],
-      "MAT-14102-CALCULO DIF. E INT., III": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
-          "profesor": "RAYBEL ANDRES GARCIA ANCONA",
-          "creditos": "8",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        }
-      ]
-    }
-  },
-  "MAIRA MADRIZ MENDOZA": {
-    "link": "https://www.misprofesores.com/profesores/Maira-Madriz-Mendoza_67451",
-    "general": 7.2407,
-    "n": 54,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "MAIRA MADRIZ MENDOZA",
-          "creditos": "9",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "MAT-14280-PENSAMIENTO MATEMATICO": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
-          "profesor": "MAIRA MADRIZ MENDOZA",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
-        }
-      ],
-      "MAT-14300-ALGEBRA SUPERIOR, I": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "MAIRA MADRIZ MENDOZA",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "CESAR LUIS GARCIA GARCIA": {
-    "link": "https://www.misprofesores.com/profesores/C\u00e9sar-Luis-Garc\u00eda-Garc\u00eda_10701",
-    "general": 7.1667,
-    "n": 60,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "004",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "CESAR LUIS GARCIA GARCIA",
-          "creditos": "9",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "MAT-24100-PRINCIPIOS DE ANALISIS REAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24100-PRINCIPIOS DE ANALISIS REAL",
-          "profesor": "CESAR LUIS GARCIA GARCIA",
-          "creditos": "6",
-          "horario": "11:00-12:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
-        }
-      ],
-      "MAT-24101-ANALISIS REAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24101-ANALISIS REAL",
-          "profesor": "CESAR LUIS GARCIA GARCIA",
-          "creditos": "6",
-          "horario": "09:00-10:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ],
-      "MAT-24110-ANALISIS MATEMATICO, I": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24110-ANALISIS MATEMATICO, I",
-          "profesor": "CESAR LUIS GARCIA GARCIA",
-          "creditos": "6",
-          "horario": "11:00-12:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
-        }
-      ],
-      "MAT-24111-ANALISIS MATEMATICO II": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24111-ANALISIS MATEMATICO II",
-          "profesor": "CESAR LUIS GARCIA GARCIA",
-          "creditos": "6",
-          "horario": "09:00-10:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:30"
-        }
-      ]
-    }
-  },
-  "ANA BELEN AVILEZ GARCIA": {
-    "link": "https://www.misprofesores.com/profesores/Ana-Belen-Avilez-Garc\u00eda_199729",
-    "general": 2.0,
-    "n": 1,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "006",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "ANA BELEN AVILEZ GARCIA",
-          "creditos": "9",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "MAT-14281-MATEMATICAS DISCRETAS": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
-          "profesor": "ANA BELEN AVILEZ GARCIA",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
-        }
-      ],
-      "MAT-14301-ALGEBRA SUPERIOR, II": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
-          "profesor": "ANA BELEN AVILEZ GARCIA",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
         }
       ]
     }
@@ -18973,44 +18072,8 @@ let profesores={
     "grupos": {
       "MAT-12200-CALCULO UNIVARIADO": [
         {
-          "grupo": "007",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "VLADIMIR CAETANO DE OLIVEIRA CONTRERAS",
-          "creditos": "9",
-          "horario": "12:00-13:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        }
-      ],
-      "MAT-12201-CALCULO MULTIVARIADO": [
-        {
-          "grupo": "004",
-          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
-          "profesor": "VLADIMIR CAETANO DE OLIVEIRA CONTRERAS",
-          "creditos": "9",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ],
-      "MAT-12202-CALCULO VECTORIAL": [
-        {
           "grupo": "001",
-          "nombre": "MAT-12202-CALCULO VECTORIAL",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
           "profesor": "VLADIMIR CAETANO DE OLIVEIRA CONTRERAS",
           "creditos": "9",
           "horario": "08:00-09:30",
@@ -19019,143 +18082,46 @@ let profesores={
             "MI",
             "VI"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:00",
           "fin": "09:30"
         }
       ],
-      "MAT-14102-CALCULO DIF. E INT., III": [
+      "MAT-12201-CALCULO MULTIVARIADO": [
         {
           "grupo": "004",
-          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
           "profesor": "VLADIMIR CAETANO DE OLIVEIRA CONTRERAS",
-          "creditos": "8",
-          "horario": "10:00-11:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        }
-      ]
-    }
-  },
-  "ZEFERINO PARADA GARCIA": {
-    "link": "https://www.misprofesores.com/profesores/Zeferino-Parada-Garc\u00eda_10698",
-    "general": 5.9318,
-    "n": 44,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "008",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "ZEFERINO PARADA GARCIA",
           "creditos": "9",
-          "horario": "12:30-14:00",
+          "horario": "09:30-11:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
         }
       ],
-      "MAT-14390-MATEMATICA COMPUTACIONAL": [
+      "MAT-12202-CALCULO VECTORIAL": [
         {
           "grupo": "001",
-          "nombre": "MAT-14390-MATEMATICA COMPUTACIONAL",
-          "profesor": "ZEFERINO PARADA GARCIA",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "MAT-14400-CALCULO  NUMERICO,I": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-14400-CALCULO  NUMERICO,I",
-          "profesor": "ZEFERINO PARADA GARCIA",
-          "creditos": "8",
-          "horario": "10:00-12:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        }
-      ],
-      "MAT-24406-ANALISIS NUMERICO I": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24406-ANALISIS NUMERICO I",
-          "profesor": "ZEFERINO PARADA GARCIA",
-          "creditos": "8",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ]
-    }
-  },
-  "GERARDO GONZALEZ ROBERT": {
-    "link": "https://www.misprofesores.com/profesores/Gerardo-Gonzales-Robert_56603",
-    "general": 7.2308,
-    "n": 13,
-    "grupos": {
-      "MAT-12200-CALCULO UNIVARIADO": [
-        {
-          "grupo": "009",
-          "nombre": "MAT-12200-CALCULO UNIVARIADO",
-          "profesor": "GERARDO GONZALEZ ROBERT",
+          "nombre": "MAT-12202-CALCULO VECTORIAL",
+          "profesor": "VLADIMIR CAETANO DE OLIVEIRA CONTRERAS",
           "creditos": "9",
-          "horario": "16:00-17:30",
+          "horario": "11:00-12:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "010",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "GERARDO GONZALEZ ROBERT",
-          "creditos": "6",
-          "horario": "12:30-14:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
         }
       ]
     }
@@ -19167,73 +18133,271 @@ let profesores={
     "grupos": {
       "MAT-12200-CALCULO UNIVARIADO": [
         {
-          "grupo": "010",
+          "grupo": "002",
           "nombre": "MAT-12200-CALCULO UNIVARIADO",
           "profesor": "LUCIA RAMIREZ DAVID",
           "creditos": "9",
-          "horario": "16:00-17:30",
+          "horario": "09:30-11:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "MAT-12201-CALCULO MULTIVARIADO": [
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        },
         {
-          "grupo": "006",
-          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "grupo": "005",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
           "profesor": "LUCIA RAMIREZ DAVID",
           "creditos": "9",
-          "horario": "12:00-13:30",
+          "horario": "11:00-12:30",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
         }
       ],
-      "MAT-14102-CALCULO DIF. E INT., III": [
+      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
         {
-          "grupo": "006",
-          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "grupo": "002",
+          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
           "profesor": "LUCIA RAMIREZ DAVID",
-          "creditos": "8",
-          "horario": "12:00-13:30",
+          "creditos": "4",
+          "horario": "16:00-18:00",
           "dias": [
-            "LU",
-            "MI",
-            "VI"
+            "LU"
           ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ],
       "MAT-14250-GEOMETRIA VECTORIAL": [
         {
-          "grupo": "011",
+          "grupo": "004",
           "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
           "profesor": "LUCIA RAMIREZ DAVID",
           "creditos": "6",
-          "horario": "17:30-19:00",
+          "horario": "12:00-13:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ]
+    }
+  },
+  "ANA BELEN AVILEZ GARCIA": {
+    "link": "https://www.misprofesores.com/profesores/Ana-Belen-Avilez-Garc\u00eda_199729",
+    "general": 2.0,
+    "n": 1,
+    "grupos": {
+      "MAT-12200-CALCULO UNIVARIADO": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
+          "profesor": "ANA BELEN AVILEZ GARCIA",
+          "creditos": "9",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "MAT-14281-MATEMATICAS DISCRETAS": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
+          "profesor": "ANA BELEN AVILEZ GARCIA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH310",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "MAT-14301-ALGEBRA SUPERIOR, II": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
+          "profesor": "ANA BELEN AVILEZ GARCIA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ]
+    }
+  },
+  "MAIRA MADRIZ MENDOZA": {
+    "link": "https://www.misprofesores.com/profesores/Maira-Madriz-Mendoza_67451",
+    "general": 7.2407,
+    "n": 54,
+    "grupos": {
+      "MAT-12200-CALCULO UNIVARIADO": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
+          "profesor": "MAIRA MADRIZ MENDOZA",
+          "creditos": "9",
+          "horario": "11:00-12:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "MAIRA MADRIZ MENDOZA",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ]
+    }
+  },
+  "ANGEL PEREZ JUAREZ": {
+    "link": "https://www.misprofesores.com/profesores/Angel-Perez-Juarez_18387",
+    "general": 6.3051,
+    "n": 118,
+    "grupos": {
+      "MAT-12200-CALCULO UNIVARIADO": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
+          "profesor": "ANGEL PEREZ JUAREZ",
+          "creditos": "9",
+          "horario": "12:30-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "MAT-14281-MATEMATICAS DISCRETAS": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
+          "profesor": "ANGEL PEREZ JUAREZ",
+          "creditos": "6",
+          "horario": "11:00-12:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-14301-ALGEBRA SUPERIOR, II": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
+          "profesor": "ANGEL PEREZ JUAREZ",
+          "creditos": "6",
+          "horario": "11:00-12:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ]
+    }
+  },
+  "JORGE MONROY JIMENEZ": {
+    "link": "https://www.misprofesores.com/profesores/Jorge-Monroy-Jimenez_77450",
+    "general": 7.5,
+    "n": 44,
+    "grupos": {
+      "MAT-12200-CALCULO UNIVARIADO": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-12200-CALCULO UNIVARIADO",
+          "profesor": "JORGE MONROY JIMENEZ",
+          "creditos": "9",
+          "horario": "07:00-08:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "MAT-14250-GEOMETRIA VECTORIAL": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
+          "profesor": "JORGE MONROY JIMENEZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
@@ -19245,38 +18409,172 @@ let profesores={
     "grupos": {
       "MAT-12201-CALCULO MULTIVARIADO": [
         {
-          "grupo": "003",
+          "grupo": "001",
           "nombre": "MAT-12201-CALCULO MULTIVARIADO",
           "profesor": "CARLOS RODOLFO BARRERA ANZALDO",
           "creditos": "9",
-          "horario": "08:00-09:30",
+          "horario": "09:30-11:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        }
+      ],
+      "MAT-14102-CALCULO DIF. E INT., III": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "profesor": "CARLOS RODOLFO BARRERA ANZALDO",
+          "creditos": "8",
+          "horario": "09:30-11:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        }
+      ]
+    }
+  },
+  "MARTINA ROQUERO ROS": {
+    "grupos": {
+      "MAT-12201-CALCULO MULTIVARIADO": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "profesor": "MARTINA ROQUERO ROS",
+          "creditos": "9",
+          "horario": "11:00-12:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-14102-CALCULO DIF. E INT., III": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "profesor": "MARTINA ROQUERO ROS",
+          "creditos": "8",
+          "horario": "11:00-12:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-24630-MATEM. APLICADAS A LA ECONOMIA": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-24630-MATEM. APLICADAS A LA ECONOMIA",
+          "profesor": "MARTINA ROQUERO ROS",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        }
+      ],
+      "MAT-24632-METODOS DINAMICOS PARA LA ECON": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-24632-METODOS DINAMICOS PARA LA ECON",
+          "profesor": "MARTINA ROQUERO ROS",
+          "creditos": "6",
+          "horario": "09:00-10:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "10:30"
+        }
+      ]
+    }
+  },
+  "JORGE RIVERA NORIEGA": {
+    "link": "https://www.misprofesores.com/profesores/Jorge-Rivera-Noriega_94017",
+    "general": 7.7917,
+    "n": 24,
+    "grupos": {
+      "MAT-12201-CALCULO MULTIVARIADO": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "profesor": "JORGE RIVERA NORIEGA",
+          "creditos": "9",
+          "horario": "11:30-13:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ],
       "MAT-14102-CALCULO DIF. E INT., III": [
         {
           "grupo": "003",
           "nombre": "MAT-14102-CALCULO DIF. E INT., III",
-          "profesor": "CARLOS RODOLFO BARRERA ANZALDO",
+          "profesor": "JORGE RIVERA NORIEGA",
           "creditos": "8",
-          "horario": "08:00-09:30",
+          "horario": "11:30-13:00",
           "dias": [
             "LU",
             "MI",
             "VI"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
+        }
+      ],
+      "MAT-14250-GEOMETRIA VECTORIAL": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
+          "profesor": "JORGE RIVERA NORIEGA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
         }
       ]
     }
@@ -19288,36 +18586,55 @@ let profesores={
     "grupos": {
       "MAT-12201-CALCULO MULTIVARIADO": [
         {
-          "grupo": "007",
+          "grupo": "005",
           "nombre": "MAT-12201-CALCULO MULTIVARIADO",
           "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
           "creditos": "9",
-          "horario": "16:00-17:30",
+          "horario": "12:30-14:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "MAT-12210-SIST. DINAMICOS": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-12210-SIST. DINAMICOS",
+          "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
+          "creditos": "6",
+          "horario": "16:30-18:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:30",
+          "fin": "18:00"
         }
       ],
       "MAT-14102-CALCULO DIF. E INT., III": [
         {
-          "grupo": "007",
+          "grupo": "006",
           "nombre": "MAT-14102-CALCULO DIF. E INT., III",
           "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
           "creditos": "8",
-          "horario": "16:00-17:30",
+          "horario": "12:30-14:00",
           "dias": [
             "LU",
-            "MI"
+            "MI",
+            "VI"
           ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ],
       "MAT-14400-CALCULO  NUMERICO,I": [
@@ -19330,15 +18647,32 @@ let profesores={
           "dias": [
             "JU"
           ],
-          "salon": "RH311",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ],
+      "MAT-24210-SISTEMAS DINAMICOS,I": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-24210-SISTEMAS DINAMICOS,I",
+          "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
+          "creditos": "6",
+          "horario": "16:30-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:30",
           "fin": "18:00"
         }
       ],
       "MAT-24407-ANALISIS NUMERICO II": [
         {
-          "grupo": "001",
+          "grupo": "002",
           "nombre": "MAT-24407-ANALISIS NUMERICO II",
           "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
           "creditos": "6",
@@ -19346,25 +18680,131 @@ let profesores={
           "dias": [
             "MA"
           ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "18:00"
         }
+      ]
+    }
+  },
+  "GERARDO GONZALEZ ROBERT": {
+    "link": "https://www.misprofesores.com/profesores/Gerardo-Gonzales-Robert_56603",
+    "general": 7.2308,
+    "n": 13,
+    "grupos": {
+      "MAT-12201-CALCULO MULTIVARIADO": [
+        {
+          "grupo": "006",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "profesor": "GERARDO GONZALEZ ROBERT",
+          "creditos": "9",
+          "horario": "08:00-09:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        }
       ],
-      "MAT-24431-OPTIMIZACION NUMERICA, I": [
+      "MAT-14102-CALCULO DIF. E INT., III": [
         {
           "grupo": "001",
-          "nombre": "MAT-24431-OPTIMIZACION NUMERICA, I",
-          "profesor": "JUAN CARLOS AGUILAR VILLEGAS",
+          "nombre": "MAT-14102-CALCULO DIF. E INT., III",
+          "profesor": "GERARDO GONZALEZ ROBERT",
           "creditos": "8",
-          "horario": "18:00-20:00",
+          "horario": "08:00-09:30",
           "dias": [
-            "MA"
+            "LU",
+            "MI",
+            "VI"
           ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        }
+      ],
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "GERARDO GONZALEZ ROBERT",
+          "creditos": "8",
+          "horario": "16:00-18:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
+        }
+      ]
+    }
+  },
+  "JUAN ORENDAIN ALMADA": {
+    "grupos": {
+      "MAT-12201-CALCULO MULTIVARIADO": [
+        {
+          "grupo": "007",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "profesor": "JUAN ORENDAIN ALMADA",
+          "creditos": "9",
+          "horario": "17:00-18:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "18:30"
+        }
+      ]
+    }
+  },
+  "MAYA DENTI OCHOA": {
+    "grupos": {
+      "MAT-12201-CALCULO MULTIVARIADO": [
+        {
+          "grupo": "008",
+          "nombre": "MAT-12201-CALCULO MULTIVARIADO",
+          "profesor": "MAYA DENTI OCHOA",
+          "creditos": "9",
+          "horario": "17:00-18:30",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "17:00",
+          "fin": "18:30"
+        }
+      ],
+      "MAT-12221-CALCULO EN VARIAS VARIABLES": [
+        {
+          "grupo": "004",
+          "nombre": "MAT-12221-CALCULO EN VARIAS VARIABLES",
+          "profesor": "MAYA DENTI OCHOA",
+          "creditos": "9",
+          "horario": "18:30-20:00",
+          "dias": [
+            "LU",
+            "MI",
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
           "fin": "20:00"
         }
       ]
@@ -19386,14 +18826,16 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
-        },
+        }
+      ],
+      "MAT-24121-ANALISIS COMPLEJO": [
         {
-          "grupo": "002",
-          "nombre": "MAT-12210-SIST. DINAMICOS",
+          "grupo": "001",
+          "nombre": "MAT-24121-ANALISIS COMPLEJO",
           "profesor": "JOAO PEDRO LEITAO DA CRUZ MORAIS",
           "creditos": "6",
           "horario": "12:00-13:30",
@@ -19401,8 +18843,8 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
         }
@@ -19418,276 +18860,85 @@ let profesores={
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:30"
-        },
+        }
+      ]
+    }
+  },
+  "MAYRA NU\u00d1EZ LOPEZ": {
+    "link": "https://www.misprofesores.com/profesores/Mayra-Nu\u00f1ez-L\u00f3pez_100352",
+    "general": 9.3333,
+    "n": 18,
+    "grupos": {
+      "MAT-12210-SIST. DINAMICOS": [
         {
           "grupo": "002",
-          "nombre": "MAT-24210-SISTEMAS DINAMICOS,I",
-          "profesor": "JOAO PEDRO LEITAO DA CRUZ MORAIS",
+          "nombre": "MAT-12210-SIST. DINAMICOS",
+          "profesor": "MAYRA NU\u00d1EZ LOPEZ",
           "creditos": "6",
           "horario": "12:00-13:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
           "fin": "13:30"
-        }
-      ]
-    }
-  },
-  "CONNOR FOX JACKMAN": {
-    "grupos": {
-      "MAT-12210-SIST. DINAMICOS": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-12210-SIST. DINAMICOS",
-          "profesor": "CONNOR FOX JACKMAN",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ],
-      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
-          "profesor": "CONNOR FOX JACKMAN",
-          "creditos": "8",
-          "horario": "11:00-13:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "13:00"
         }
       ],
       "MAT-24210-SISTEMAS DINAMICOS,I": [
         {
-          "grupo": "003",
-          "nombre": "MAT-24210-SISTEMAS DINAMICOS,I",
-          "profesor": "CONNOR FOX JACKMAN",
-          "creditos": "6",
-          "horario": "16:00-17:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "17:30"
-        }
-      ]
-    }
-  },
-  "ABIMAEL JAVIER BENGOCHEA CRUZ": {
-    "link": "https://www.misprofesores.com/profesores/Abimael-Javier-Bengochea-Cruz_91291",
-    "general": 6.2121,
-    "n": 33,
-    "grupos": {
-      "MAT-12220-CALCULO EN UNA VARIABLE": [
-        {
-          "grupo": "005",
-          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
-          "creditos": "9",
-          "horario": "11:30-13:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "11:30",
-          "fin": "13:00"
-        }
-      ],
-      "MAT-24220-ECUACIONES DIF. PARCIALES (OP)": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24220-ECUACIONES DIF. PARCIALES (OP)",
-          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
-          "creditos": "6",
-          "horario": "16:00-18:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHB-2",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:30"
-        }
-      ],
-      "MAT-24630-MATEM. APLICADAS A LA ECONOMIA": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24630-MATEM. APLICADAS A LA ECONOMIA",
-          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
-        }
-      ],
-      "MAT-24632-METODOS DINAMICOS PARA LA ECON": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24632-METODOS DINAMICOS PARA LA ECON",
-          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
-          "creditos": "6",
-          "horario": "09:30-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "09:30",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "JORGE RIVERA NORIEGA": {
-    "link": "https://www.misprofesores.com/profesores/Jorge-Rivera-Noriega_94017",
-    "general": 7.7917,
-    "n": 24,
-    "grupos": {
-      "MAT-12220-CALCULO EN UNA VARIABLE": [
-        {
-          "grupo": "007",
-          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "JORGE RIVERA NORIEGA",
-          "creditos": "9",
-          "horario": "17:00-18:30",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "17:00",
-          "fin": "18:30"
-        }
-      ],
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "013",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "JORGE RIVERA NORIEGA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH104",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MAYA DENTI OCHOA": {
-    "grupos": {
-      "MAT-12220-CALCULO EN UNA VARIABLE": [
-        {
-          "grupo": "008",
-          "nombre": "MAT-12220-CALCULO EN UNA VARIABLE",
-          "profesor": "MAYA DENTI OCHOA",
-          "creditos": "9",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI",
-            "VI"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "JOEL ZAMORA RAMOS": {
-    "link": "https://www.misprofesores.com/profesores/Joel-Zamora-Ramos_15284",
-    "general": 7.34,
-    "n": 100,
-    "grupos": {
-      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
-          "profesor": "JOEL ZAMORA RAMOS",
-          "creditos": "4",
-          "horario": "09:00-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ],
-      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
-        {
           "grupo": "002",
-          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
-          "profesor": "JOEL ZAMORA RAMOS",
-          "creditos": "8",
-          "horario": "10:00-12:00",
+          "nombre": "MAT-24210-SISTEMAS DINAMICOS,I",
+          "profesor": "MAYRA NU\u00d1EZ LOPEZ",
+          "creditos": "6",
+          "horario": "12:00-13:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
-          "profesor": "JOEL ZAMORA RAMOS",
-          "creditos": "8",
-          "horario": "12:00-14:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:00",
-          "fin": "14:00"
+          "fin": "13:30"
+        }
+      ],
+      "MAT-24500-INVESTIGACION DE OPER.,I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24500-INVESTIGACION DE OPER.,I",
+          "profesor": "MAYRA NU\u00d1EZ LOPEZ",
+          "creditos": "6",
+          "horario": "08:30-10:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:30"
+        }
+      ],
+      "MAT-24505-INVESTIGACION DE OPERACIONES I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24505-INVESTIGACION DE OPERACIONES I",
+          "profesor": "MAYRA NU\u00d1EZ LOPEZ",
+          "creditos": "8",
+          "horario": "08:30-10:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:30"
         }
       ]
     }
@@ -19697,386 +18948,78 @@ let profesores={
     "general": 8.3846,
     "n": 26,
     "grupos": {
-      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
+      "MAT-12351-ALGEBRA LINEAL": [
         {
-          "grupo": "003",
-          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
+          "grupo": "001",
+          "nombre": "MAT-12351-ALGEBRA LINEAL",
           "profesor": "IRMA BEATRIZ RUMBOS PELLICER",
           "creditos": "4",
-          "horario": "12:00-14:00",
+          "horario": "11:30-13:00",
           "dias": [
             "MA"
           ],
-          "salon": "RH303",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:30",
+          "fin": "13:00"
         }
       ]
     }
   },
-  "CONCEPCION RUIZ RUIZ FUNES": {
-    "link": "https://www.misprofesores.com/profesores/concepcion-ruiz-ruiz-funes_17986",
-    "general": 8.8602,
-    "n": 93,
+  "ANA PAULINA FIGUEROA GUTIERREZ": {
+    "link": "https://www.misprofesores.com/profesores/Ana-Paulina-Figueroa-Gutierrez_47292",
+    "general": 6.3896,
+    "n": 77,
     "grupos": {
-      "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL": [
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
         {
-          "grupo": "004",
-          "nombre": "MAT-12349-PRINCIPIOS DE ALGEBRA LINEAL",
-          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
-          "creditos": "4",
-          "horario": "16:30-17:30",
+          "grupo": "002",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "ANA PAULINA FIGUEROA GUTIERREZ",
+          "creditos": "8",
+          "horario": "12:00-14:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "16:30",
-          "fin": "17:30"
-        }
-      ],
-      "MAT-14280-PENSAMIENTO MATEMATICO": [
-        {
-          "grupo": "007",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
-          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "14:00"
         }
       ],
       "MAT-14281-MATEMATICAS DISCRETAS": [
         {
-          "grupo": "002",
+          "grupo": "001",
           "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
-          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
+          "profesor": "ANA PAULINA FIGUEROA GUTIERREZ",
           "creditos": "6",
-          "horario": "19:00-20:30",
+          "horario": "10:30-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ],
-      "MAT-14300-ALGEBRA SUPERIOR, I": [
-        {
-          "grupo": "007",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:00"
         }
       ],
       "MAT-14301-ALGEBRA SUPERIOR, II": [
         {
-          "grupo": "002",
-          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
-          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
-          "creditos": "6",
-          "horario": "19:00-20:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "19:00",
-          "fin": "20:30"
-        }
-      ]
-    }
-  },
-  "ANGEL PEREZ JUAREZ": {
-    "link": "https://www.misprofesores.com/profesores/Angel-Perez-Juarez_18387",
-    "general": 6.3051,
-    "n": 118,
-    "grupos": {
-      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
-        {
-          "grupo": "004",
-          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
-          "profesor": "ANGEL PEREZ JUAREZ",
-          "creditos": "8",
-          "horario": "12:00-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ],
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
           "grupo": "001",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "ANGEL PEREZ JUAREZ",
-          "creditos": "6",
-          "horario": "07:00-08:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:30"
-        },
-        {
-          "grupo": "003",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "ANGEL PEREZ JUAREZ",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH111",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ]
-    }
-  },
-  "MARISOL VILLANUEVA CASTILLO": {
-    "grupos": {
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "MARISOL VILLANUEVA CASTILLO",
-          "creditos": "6",
-          "horario": "08:00-09:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH307",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "09:30"
-        },
-        {
-          "grupo": "007",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "MARISOL VILLANUEVA CASTILLO",
-          "creditos": "6",
-          "horario": "10:00-11:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:30"
-        },
-        {
-          "grupo": "009",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "MARISOL VILLANUEVA CASTILLO",
-          "creditos": "6",
-          "horario": "12:00-13:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH209",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        }
-      ]
-    }
-  },
-  "JUAN ORENDAIN ALMADA": {
-    "grupos": {
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "004",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "JUAN ORENDAIN ALMADA",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "MAT-14280-PENSAMIENTO MATEMATICO": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
-          "profesor": "JUAN ORENDAIN ALMADA",
+          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
+          "profesor": "ANA PAULINA FIGUEROA GUTIERREZ",
           "creditos": "6",
           "horario": "10:30-12:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:30",
           "fin": "12:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
-          "profesor": "JUAN ORENDAIN ALMADA",
-          "creditos": "6",
-          "horario": "12:30-14:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ],
-      "MAT-14300-ALGEBRA SUPERIOR, I": [
-        {
-          "grupo": "003",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "JUAN ORENDAIN ALMADA",
-          "creditos": "6",
-          "horario": "10:30-12:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "005",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "JUAN ORENDAIN ALMADA",
-          "creditos": "6",
-          "horario": "12:30-14:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "JORGE MONROY JIMENEZ": {
-    "link": "https://www.misprofesores.com/profesores/Jorge-Monroy-Jimenez_77450",
-    "general": 7.5,
-    "n": 44,
-    "grupos": {
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "008",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "JORGE MONROY JIMENEZ",
-          "creditos": "6",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "MAT-24630-MATEM. APLICADAS A LA ECONOMIA": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-24630-MATEM. APLICADAS A LA ECONOMIA",
-          "profesor": "JORGE MONROY JIMENEZ",
-          "creditos": "6",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ],
-      "MAT-24632-METODOS DINAMICOS PARA LA ECON": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-24632-METODOS DINAMICOS PARA LA ECON",
-          "profesor": "JORGE MONROY JIMENEZ",
-          "creditos": "6",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RHSA3",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ]
-    }
-  },
-  "JOSE PABLO OLIVARES PRETELIN": {
-    "link": "https://www.misprofesores.com/profesores/Jose-Pablo-Olivares-Pretelin_78777",
-    "general": 8.9,
-    "n": 10,
-    "grupos": {
-      "MAT-14250-GEOMETRIA VECTORIAL": [
-        {
-          "grupo": "012",
-          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
-          "profesor": "JOSE PABLO OLIVARES PRETELIN",
-          "creditos": "6",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
         }
       ]
     }
@@ -20086,24 +19029,26 @@ let profesores={
     "general": 6.7037,
     "n": 27,
     "grupos": {
-      "MAT-14280-PENSAMIENTO MATEMATICO": [
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
         {
-          "grupo": "004",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
+          "grupo": "003",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
           "profesor": "EDITH MIREYA VARGAS GARCIA",
-          "creditos": "6",
-          "horario": "12:00-13:30",
+          "creditos": "8",
+          "horario": "17:30-19:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        },
+          "salon": "",
+          "campus": "",
+          "inicio": "17:30",
+          "fin": "19:30"
+        }
+      ],
+      "MAT-14280-PENSAMIENTO MATEMATICO": [
         {
-          "grupo": "006",
+          "grupo": "004",
           "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
           "profesor": "EDITH MIREYA VARGAS GARCIA",
           "creditos": "6",
@@ -20112,8 +19057,8 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
@@ -20124,202 +19069,427 @@ let profesores={
           "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
           "profesor": "EDITH MIREYA VARGAS GARCIA",
           "creditos": "6",
-          "horario": "12:00-13:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        },
-        {
-          "grupo": "006",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "EDITH MIREYA VARGAS GARCIA",
-          "creditos": "6",
           "horario": "16:00-17:30",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "16:00",
           "fin": "17:30"
         }
-      ],
-      "MAT-24500-INVESTIGACION DE OPER.,I": [
+      ]
+    }
+  },
+  "CONCEPCION RUIZ RUIZ FUNES": {
+    "link": "https://www.misprofesores.com/profesores/concepcion-ruiz-ruiz-funes_17986",
+    "general": 8.8602,
+    "n": 93,
+    "grupos": {
+      "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)": [
         {
-          "grupo": "001",
-          "nombre": "MAT-24500-INVESTIGACION DE OPER.,I",
-          "profesor": "EDITH MIREYA VARGAS GARCIA",
+          "grupo": "005",
+          "nombre": "MAT-14201-ALGEB. LINEAL, I (GEO ANA. II)",
+          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
+          "creditos": "8",
+          "horario": "16:30-18:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:30",
+          "fin": "18:30"
+        }
+      ],
+      "MAT-14281-MATEMATICAS DISCRETAS": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
+          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
           "creditos": "6",
           "horario": "18:30-20:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH107",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "18:30",
+          "fin": "20:00"
+        }
+      ],
+      "MAT-14301-ALGEBRA SUPERIOR, II": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
+          "profesor": "CONCEPCION RUIZ RUIZ FUNES",
+          "creditos": "6",
+          "horario": "18:30-20:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "18:30",
           "fin": "20:00"
         }
       ]
     }
   },
-  "SERGIO IVAN ARROYO GILES": {
-    "link": "https://www.misprofesores.com/profesores/Sergio-Ivan-Arroyo-Giles_189130",
-    "general": 10.0,
-    "n": 1,
+  "MARISOL VILLANUEVA CASTILLO": {
     "grupos": {
-      "MAT-14280-PENSAMIENTO MATEMATICO": [
-        {
-          "grupo": "008",
-          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
-          "profesor": "SERGIO IVAN ARROYO GILES",
-          "creditos": "6",
-          "horario": "18:00-19:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
-        }
-      ],
-      "MAT-14281-MATEMATICAS DISCRETAS": [
+      "MAT-14250-GEOMETRIA VECTORIAL": [
         {
           "grupo": "001",
-          "nombre": "MAT-14281-MATEMATICAS DISCRETAS",
-          "profesor": "SERGIO IVAN ARROYO GILES",
+          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
+          "profesor": "MARISOL VILLANUEVA CASTILLO",
           "creditos": "6",
-          "horario": "18:00-19:30",
+          "horario": "11:00-12:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "11:00",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-14280-PENSAMIENTO MATEMATICO": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
+          "profesor": "MARISOL VILLANUEVA CASTILLO",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ],
       "MAT-14300-ALGEBRA SUPERIOR, I": [
         {
-          "grupo": "008",
-          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
-          "profesor": "SERGIO IVAN ARROYO GILES",
-          "creditos": "6",
-          "horario": "18:00-19:30",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH105",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
-        }
-      ],
-      "MAT-14301-ALGEBRA SUPERIOR, II": [
-        {
           "grupo": "001",
-          "nombre": "MAT-14301-ALGEBRA SUPERIOR, II",
-          "profesor": "SERGIO IVAN ARROYO GILES",
+          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
+          "profesor": "MARISOL VILLANUEVA CASTILLO",
           "creditos": "6",
-          "horario": "18:00-19:30",
+          "horario": "08:30-10:00",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH302",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "19:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
         }
       ]
     }
   },
-  "RUBEN ALEJANDRO MARTINEZ AVENDA\u00d1O": {
-    "link": "https://www.misprofesores.com/profesores/Rub\u00e9n-Alejandro-Mart\u00ednez-Avenda\u00f1o_107915",
-    "general": 8.6522,
-    "n": 23,
+  "ZEFERINO PARADA GARCIA": {
+    "link": "https://www.misprofesores.com/profesores/Zeferino-Parada-Garc\u00eda_10698",
+    "general": 5.9318,
+    "n": 44,
     "grupos": {
+      "MAT-14250-GEOMETRIA VECTORIAL": [
+        {
+          "grupo": "005",
+          "nombre": "MAT-14250-GEOMETRIA VECTORIAL",
+          "profesor": "ZEFERINO PARADA GARCIA",
+          "creditos": "6",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "MAT-14390-MATEMATICA COMPUTACIONAL": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14390-MATEMATICA COMPUTACIONAL",
+          "profesor": "ZEFERINO PARADA GARCIA",
+          "creditos": "8",
+          "horario": "10:30-12:30",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:30"
+        }
+      ],
+      "MAT-14400-CALCULO  NUMERICO,I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-14400-CALCULO  NUMERICO,I",
+          "profesor": "ZEFERINO PARADA GARCIA",
+          "creditos": "8",
+          "horario": "10:00-12:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:00",
+          "fin": "12:00"
+        }
+      ],
+      "MAT-24406-ANALISIS NUMERICO I": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-24406-ANALISIS NUMERICO I",
+          "profesor": "ZEFERINO PARADA GARCIA",
+          "creditos": "8",
+          "horario": "10:30-12:30",
+          "dias": [
+            "LU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "10:30",
+          "fin": "12:30"
+        }
+      ]
+    }
+  },
+  "SANTIAGO HERNANDEZ CORNEJO": {
+    "link": "https://www.misprofesores.com/profesores/Fernando-Cornejo_113575",
+    "general": 0.0,
+    "n": 0,
+    "grupos": {
+      "MAT-14280-PENSAMIENTO MATEMATICO": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
+          "profesor": "SANTIAGO HERNANDEZ CORNEJO",
+          "creditos": "6",
+          "horario": "09:30-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        }
+      ],
+      "MAT-14300-ALGEBRA SUPERIOR, I": [
+        {
+          "grupo": "002",
+          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
+          "profesor": "SANTIAGO HERNANDEZ CORNEJO",
+          "creditos": "6",
+          "horario": "09:30-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        }
+      ]
+    }
+  },
+  "CONNOR FOX JACKMAN": {
+    "grupos": {
+      "MAT-14280-PENSAMIENTO MATEMATICO": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-14280-PENSAMIENTO MATEMATICO",
+          "profesor": "CONNOR FOX JACKMAN",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
+      "MAT-14300-ALGEBRA SUPERIOR, I": [
+        {
+          "grupo": "003",
+          "nombre": "MAT-14300-ALGEBRA SUPERIOR, I",
+          "profesor": "CONNOR FOX JACKMAN",
+          "creditos": "6",
+          "horario": "12:00-13:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ],
       "MAT-14310-ALG. LINEAL, II (ALG. LINEAL)": [
         {
           "grupo": "001",
           "nombre": "MAT-14310-ALG. LINEAL, II (ALG. LINEAL)",
-          "profesor": "RUBEN ALEJANDRO MARTINEZ AVENDA\u00d1O",
+          "profesor": "CONNOR FOX JACKMAN",
           "creditos": "8",
-          "horario": "12:00-14:00",
+          "horario": "16:00-18:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "PF101",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ],
-      "MAT-24100-PRINCIPIOS DE ANALISIS REAL": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-24100-PRINCIPIOS DE ANALISIS REAL",
-          "profesor": "RUBEN ALEJANDRO MARTINEZ AVENDA\u00d1O",
-          "creditos": "6",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
-        }
-      ],
-      "MAT-24110-ANALISIS MATEMATICO, I": [
-        {
-          "grupo": "002",
-          "nombre": "MAT-24110-ANALISIS MATEMATICO, I",
-          "profesor": "RUBEN ALEJANDRO MARTINEZ AVENDA\u00d1O",
-          "creditos": "6",
-          "horario": "10:30-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "PF105",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
   },
-  "ERNESTO PEREZ CHAVELA": {
-    "link": "https://www.misprofesores.com/profesores/Ernesto-P\u00e9rez-Chavela_74856",
-    "general": 6.5152,
+  "CESAR LUIS GARCIA GARCIA": {
+    "link": "https://www.misprofesores.com/profesores/C\u00e9sar-Luis-Garc\u00eda-Garc\u00eda_10701",
+    "general": 7.1667,
+    "n": 60,
+    "grupos": {
+      "MAT-24100-PRINCIPIOS DE ANALISIS REAL": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24100-PRINCIPIOS DE ANALISIS REAL",
+          "profesor": "CESAR LUIS GARCIA GARCIA",
+          "creditos": "6",
+          "horario": "08:00-09:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        }
+      ],
+      "MAT-24101-ANALISIS REAL": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24101-ANALISIS REAL",
+          "profesor": "CESAR LUIS GARCIA GARCIA",
+          "creditos": "6",
+          "horario": "12:30-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ],
+      "MAT-24102-ANALISIS AVANZADO": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24102-ANALISIS AVANZADO",
+          "profesor": "CESAR LUIS GARCIA GARCIA",
+          "creditos": "6",
+          "horario": "09:30-11:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:30",
+          "fin": "11:00"
+        }
+      ],
+      "MAT-24110-ANALISIS MATEMATICO, I": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24110-ANALISIS MATEMATICO, I",
+          "profesor": "CESAR LUIS GARCIA GARCIA",
+          "creditos": "6",
+          "horario": "08:00-09:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
+        }
+      ],
+      "MAT-24111-ANALISIS MATEMATICO II": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24111-ANALISIS MATEMATICO II",
+          "profesor": "CESAR LUIS GARCIA GARCIA",
+          "creditos": "6",
+          "horario": "12:30-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "ABIMAEL JAVIER BENGOCHEA CRUZ": {
+    "link": "https://www.misprofesores.com/profesores/Abimael-Javier-Bengochea-Cruz_91291",
+    "general": 6.2121,
     "n": 33,
     "grupos": {
       "MAT-24211-SISTEMAS DINAMICOS,II": [
         {
           "grupo": "001",
           "nombre": "MAT-24211-SISTEMAS DINAMICOS,II",
-          "profesor": "ERNESTO PEREZ CHAVELA",
+          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
           "creditos": "6",
           "horario": "08:30-10:00",
           "dias": [
-            "LU",
-            "MI"
+            "MA",
+            "JU"
           ],
-          "salon": "RH308",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "MAT-24220-ECUACIONES DIF. PARCIALES (OP)": [
+        {
+          "grupo": "001",
+          "nombre": "MAT-24220-ECUACIONES DIF. PARCIALES (OP)",
+          "profesor": "ABIMAEL JAVIER BENGOCHEA CRUZ",
+          "creditos": "6",
+          "horario": "08:30-10:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
           "inicio": "08:30",
           "fin": "10:00"
         }
@@ -20328,37 +19498,21 @@ let profesores={
   },
   "HARRY FERNANDO OVIEDO LEON": {
     "grupos": {
-      "MAT-24410-PROGRAMACION LINEAL": [
-        {
-          "grupo": "001",
-          "nombre": "MAT-24410-PROGRAMACION LINEAL",
-          "profesor": "HARRY FERNANDO OVIEDO LEON",
-          "creditos": "6",
-          "horario": "08:30-10:00",
-          "dias": [
-            "MA"
-          ],
-          "salon": "RHCC302",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
       "MAT-24430-ANALISIS APLICADO, I": [
         {
           "grupo": "001",
           "nombre": "MAT-24430-ANALISIS APLICADO, I",
           "profesor": "HARRY FERNANDO OVIEDO LEON",
           "creditos": "6",
-          "horario": "11:00-12:30",
+          "horario": "08:00-09:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
+          "salon": "",
+          "campus": "",
+          "inicio": "08:00",
+          "fin": "09:30"
         }
       ],
       "MAT-24433-OPTIMIZACION NUMERICA I": [
@@ -20367,313 +19521,15 @@ let profesores={
           "nombre": "MAT-24433-OPTIMIZACION NUMERICA I",
           "profesor": "HARRY FERNANDO OVIEDO LEON",
           "creditos": "6",
-          "horario": "11:00-12:30",
+          "horario": "08:00-09:30",
           "dias": [
-            "MA",
-            "JU"
+            "LU",
+            "MI"
           ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "11:00",
-          "fin": "12:30"
-        }
-      ]
-    }
-  },
-  "DIEGO ALEXIS MARTINEZ VELASCO": {
-    "grupos": {
-      "SDI-11120-ELEMENTOS DE FISICA-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-11120-ELEMENTOS DE FISICA-LAB",
-          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
-          "creditos": "10",
-          "horario": "08:00-10:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHLFIEL",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "08:00",
-          "fin": "10:00"
-        }
-      ],
-      "SDI-12515-SE\u00d1ALES Y SISTEMAS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-12515-SE\u00d1ALES Y SISTEMAS-LAB",
-          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
-          "creditos": "8",
-          "horario": "07:00-09:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLSIST",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        }
-      ],
-      "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB",
-          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
-          "creditos": "7",
-          "horario": "09:00-10:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHLFIEL",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
-          "fin": "10:00"
-        }
-      ],
-      "SDI-17506-SE\u00d1ALES Y SISTEMAS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-17506-SE\u00d1ALES Y SISTEMAS-LAB",
-          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
-          "creditos": "7",
-          "horario": "07:00-08:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLSIST",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "08:00"
-        }
-      ]
-    }
-  },
-  "ANTE SALCEDO GONZALEZ": {
-    "link": "https://www.misprofesores.com/profesores/Ante-Salcedo-Gonz\u00e1lez_10874",
-    "general": 6.8621,
-    "n": 29,
-    "grupos": {
-      "SDI-11120-ELEMENTOS DE FISICA": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-11120-ELEMENTOS DE FISICA",
-          "profesor": "ANTE SALCEDO GONZALEZ",
-          "creditos": "10",
-          "horario": "08:00-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "08:00",
-          "fin": "10:00"
-        }
-      ],
-      "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
-          "profesor": "ANTE SALCEDO GONZALEZ",
-          "creditos": "7",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
-          "profesor": "ANTE SALCEDO GONZALEZ",
-          "creditos": "7",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        },
-        {
-          "grupo": "003",
-          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
-          "profesor": "ANTE SALCEDO GONZALEZ",
-          "creditos": "7",
-          "horario": "08:30-10:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "08:30",
-          "fin": "10:00"
-        }
-      ],
-      "SDI-17524-DINAMICA DE SISTEMAS PARA NEGO": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-17524-DINAMICA DE SISTEMAS PARA NEGO",
-          "profesor": "ANTE SALCEDO GONZALEZ",
-          "creditos": "4",
-          "horario": "10:00-11:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RHLI2",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "MARIO ANDRES AGUILAR ORDU\u00d1A": {
-    "grupos": {
-      "SDI-11221-ELEMENTOS DE ELECTRONICA-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-11221-ELEMENTOS DE ELECTRONICA-LAB",
-          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
-          "creditos": "10",
-          "horario": "10:00-12:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLFIEL",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        }
-      ],
-      "SDI-11322-CIRCUITOS LOGICOS-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-11322-CIRCUITOS LOGICOS-LAB",
-          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
-          "creditos": "10",
-          "horario": "12:00-14:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLFIEL",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "14:00"
-        }
-      ],
-      "SDI-11322-CIRCUITOS LOGICOS": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-11322-CIRCUITOS LOGICOS",
-          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
-          "creditos": "10",
-          "horario": "16:00-18:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH304",
-          "campus": "RIO HONDO",
-          "inicio": "16:00",
-          "fin": "18:00"
-        }
-      ],
-      "SDI-17510-ELECTRONICA ANALOGICA-LAB": [
-        {
-          "grupo": "001L",
-          "nombre": "SDI-17510-ELECTRONICA ANALOGICA-LAB",
-          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
-          "creditos": "7",
-          "horario": "10:00-11:00",
-          "dias": [
-            "VI"
-          ],
-          "salon": "RHLFIEL",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "11:00"
-        }
-      ]
-    }
-  },
-  "RAFAEL CISNEROS MONTOYA": {
-    "link": "https://www.misprofesores.com/profesores/Rafael-Cisneros-Montoya_129147",
-    "general": 7.0,
-    "n": 2,
-    "grupos": {
-      "SDI-11221-ELEMENTOS DE ELECTRONICA": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-11221-ELEMENTOS DE ELECTRONICA",
-          "profesor": "RAFAEL CISNEROS MONTOYA",
-          "creditos": "10",
-          "horario": "17:30-19:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "PF108",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:30"
-        }
-      ],
-      "SDI-17401-ELECTRONICA DIGITAL": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-17401-ELECTRONICA DIGITAL",
-          "profesor": "RAFAEL CISNEROS MONTOYA",
-          "creditos": "7",
-          "horario": "12:00-13:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        },
-        {
-          "grupo": "002",
-          "nombre": "SDI-17401-ELECTRONICA DIGITAL",
-          "profesor": "RAFAEL CISNEROS MONTOYA",
-          "creditos": "7",
-          "horario": "12:00-13:30",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "12:00",
-          "fin": "13:30"
-        }
-      ],
-      "SDI-17510-ELECTRONICA ANALOGICA": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-17510-ELECTRONICA ANALOGICA",
-          "profesor": "RAFAEL CISNEROS MONTOYA",
-          "creditos": "7",
-          "horario": "17:30-19:00",
-          "dias": [
-            "MA",
-            "JU"
-          ],
-          "salon": "RH205",
-          "campus": "RIO HONDO",
-          "inicio": "17:30",
-          "fin": "19:00"
+          "fin": "09:30"
         }
       ]
     }
@@ -20683,54 +19539,21 @@ let profesores={
     "general": 7.0,
     "n": 4,
     "grupos": {
-      "SDI-11911-ROBOTICA": [
+      "SDI-11561-PRINCIPIOS DE MECATRONICA": [
         {
           "grupo": "001",
-          "nombre": "SDI-11911-ROBOTICA",
+          "nombre": "SDI-11561-PRINCIPIOS DE MECATRONICA",
           "profesor": "JOSE GUADALUPE ROMERO VELAZQUEZ",
-          "creditos": "6",
-          "horario": "18:00-21:00",
-          "dias": [
-            "LU"
-          ],
-          "salon": "RH314",
-          "campus": "RIO HONDO",
-          "inicio": "18:00",
-          "fin": "21:00"
-        }
-      ],
-      "SDI-14105-INTRODUCCION A LA INGENIERIA": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-14105-INTRODUCCION A LA INGENIERIA",
-          "profesor": "JOSE GUADALUPE ROMERO VELAZQUEZ",
-          "creditos": "6",
-          "horario": "12:30-14:00",
+          "creditos": "10",
+          "horario": "16:00-18:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
-        }
-      ],
-      "SDI-17112-INTRODUCCION A LA INGENIERIA": [
-        {
-          "grupo": "001",
-          "nombre": "SDI-17112-INTRODUCCION A LA INGENIERIA",
-          "profesor": "JOSE GUADALUPE ROMERO VELAZQUEZ",
-          "creditos": "7",
-          "horario": "12:30-14:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH316",
-          "campus": "RIO HONDO",
-          "inicio": "12:30",
-          "fin": "14:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "18:00"
         }
       ]
     }
@@ -20740,27 +19563,27 @@ let profesores={
     "general": 2.25,
     "n": 4,
     "grupos": {
-      "SDI-12515-SE\u00d1ALES Y SISTEMAS": [
+      "SDI-11671-TEORIA DE CONTROL": [
         {
           "grupo": "001",
-          "nombre": "SDI-12515-SE\u00d1ALES Y SISTEMAS",
+          "nombre": "SDI-11671-TEORIA DE CONTROL",
           "profesor": "ROMEO SALVADOR ORTEGA MARTINEZ",
-          "creditos": "8",
+          "creditos": "6",
           "horario": "12:30-14:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHLI2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:30",
           "fin": "14:00"
         }
       ],
-      "SDI-17506-SE\u00d1ALES Y SISTEMAS": [
+      "SDI-17612-TEOR\u00cdA DE CONTROL": [
         {
           "grupo": "001",
-          "nombre": "SDI-17506-SE\u00d1ALES Y SISTEMAS",
+          "nombre": "SDI-17612-TEOR\u00cdA DE CONTROL",
           "profesor": "ROMEO SALVADOR ORTEGA MARTINEZ",
           "creditos": "7",
           "horario": "12:30-14:00",
@@ -20768,10 +19591,80 @@ let profesores={
             "LU",
             "MI"
           ],
-          "salon": "RHLI2",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "12:30",
           "fin": "14:00"
+        }
+      ]
+    }
+  },
+  "MAURICIO ALBERTO ORTEGA RUIZ": {
+    "grupos": {
+      "SDI-12625-PROCESAMIENTO DIGITAL DE SENAL-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-12625-PROCESAMIENTO DIGITAL DE SENAL-LAB",
+          "profesor": "MAURICIO ALBERTO ORTEGA RUIZ",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "SDI-12625-PROCESAMIENTO DIGITAL DE SENAL": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-12625-PROCESAMIENTO DIGITAL DE SENAL",
+          "profesor": "MAURICIO ALBERTO ORTEGA RUIZ",
+          "creditos": "8",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
+        }
+      ],
+      "SDI-17603-PROCESAM. DIGITAL DE SE\u00d1ALES-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17603-PROCESAM. DIGITAL DE SE\u00d1ALES-LAB",
+          "profesor": "MAURICIO ALBERTO ORTEGA RUIZ",
+          "creditos": "7",
+          "horario": "09:00-10:00",
+          "dias": [
+            "JU"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "09:00",
+          "fin": "10:00"
+        }
+      ],
+      "SDI-17603-PROCESAM. DIGITAL DE SE\u00d1ALES": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17603-PROCESAM. DIGITAL DE SE\u00d1ALES",
+          "profesor": "MAURICIO ALBERTO ORTEGA RUIZ",
+          "creditos": "7",
+          "horario": "07:00-08:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "07:00",
+          "fin": "08:30"
         }
       ]
     }
@@ -20784,28 +19677,30 @@ let profesores={
           "nombre": "SDI-13760-REDES DE COMPUTADORAS-LAB",
           "profesor": "ALEJANDRO EDGAR ZACATENCO SANTOS",
           "creditos": "10",
-          "horario": "07:00-09:00",
-          "dias": [
-            "JU"
-          ],
-          "salon": "RHLREDE",
-          "campus": "RIO HONDO",
-          "inicio": "07:00",
-          "fin": "09:00"
-        },
-        {
-          "grupo": "002L",
-          "nombre": "SDI-13760-REDES DE COMPUTADORAS-LAB",
-          "profesor": "ALEJANDRO EDGAR ZACATENCO SANTOS",
-          "creditos": "10",
-          "horario": "10:00-12:00",
+          "horario": "09:00-11:00",
           "dias": [
             "VI"
           ],
-          "salon": "RHLREDE",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
+        }
+      ],
+      "SDI-17602-REDES COM E INTERN D/LAS COSAS-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17602-REDES COM E INTERN D/LAS COSAS-LAB",
+          "profesor": "ALEJANDRO EDGAR ZACATENCO SANTOS",
+          "creditos": "8",
+          "horario": "09:00-11:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "09:00",
+          "fin": "11:00"
         }
       ]
     }
@@ -20821,68 +19716,148 @@ let profesores={
           "nombre": "SDI-13760-REDES DE COMPUTADORAS",
           "profesor": "FRANCISCO JAVIER DEL OLMO HERNANDEZ",
           "creditos": "10",
-          "horario": "10:00-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        },
-        {
-          "grupo": "002",
-          "nombre": "SDI-13760-REDES DE COMPUTADORAS",
-          "profesor": "FRANCISCO JAVIER DEL OLMO HERNANDEZ",
-          "creditos": "10",
-          "horario": "10:00-12:00",
-          "dias": [
-            "LU",
-            "MI"
-          ],
-          "salon": "RH211",
-          "campus": "RIO HONDO",
-          "inicio": "10:00",
-          "fin": "12:00"
-        }
-      ]
-    }
-  },
-  "FEDERICO JOSE KUHLMANN RODRIGUEZ": {
-    "link": "https://www.misprofesores.com/profesores/Federico-Jos\u00e9-Kuhlmann-Rodr\u00edguez_10875",
-    "general": 6.7895,
-    "n": 38,
-    "grupos": {
-      "SDI-17112-INTRODUCCION A LA INGENIERIA": [
-        {
-          "grupo": "002",
-          "nombre": "SDI-17112-INTRODUCCION A LA INGENIERIA",
-          "profesor": "FEDERICO JOSE KUHLMANN RODRIGUEZ",
-          "creditos": "7",
-          "horario": "10:30-12:00",
+          "horario": "12:30-14:30",
           "dias": [
             "MA",
             "JU"
           ],
-          "salon": "RH305",
-          "campus": "RIO HONDO",
-          "inicio": "10:30",
-          "fin": "12:00"
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:30"
+        }
+      ],
+      "SDI-17602-REDES COM E INTERN D/LAS COSAS": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17602-REDES COM E INTERN D/LAS COSAS",
+          "profesor": "FRANCISCO JAVIER DEL OLMO HERNANDEZ",
+          "creditos": "8",
+          "horario": "12:30-14:00",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:30",
+          "fin": "14:00"
         }
       ]
     }
   },
-  "MARIA OFELIA RODRIGUEZ DURAN": {
-    "link": "https://www.misprofesores.com/profesores/MARIA-OFELIA-RODRIGUEZ-DURAN_159927",
-    "general": 6.0,
-    "n": 1,
+  "SERGIO HERNANDEZ SANCHEZ": {
+    "grupos": {
+      "SDI-15816-SEMINARIO DE TITULACION": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-15816-SEMINARIO DE TITULACION",
+          "profesor": "SERGIO HERNANDEZ SANCHEZ",
+          "creditos": "4",
+          "horario": "18:00-20:00",
+          "dias": [
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "20:00"
+        }
+      ],
+      "SDI-17401-ELECTRONICA DIGITAL-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17401-ELECTRONICA DIGITAL-LAB",
+          "profesor": "SERGIO HERNANDEZ SANCHEZ",
+          "creditos": "7",
+          "horario": "13:00-14:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLFIEL",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
+          "fin": "14:00"
+        }
+      ],
+      "SDI-17710-ROBOTICA MOVIL INTELIGENTE": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17710-ROBOTICA MOVIL INTELIGENTE",
+          "profesor": "SERGIO HERNANDEZ SANCHEZ",
+          "creditos": "6",
+          "horario": "16:00-19:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLFIEL",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "19:00"
+        }
+      ]
+    }
+  },
+  "FRANCISCO JAVIER VILLA LOPEZ": {
+    "link": "https://www.misprofesores.com/profesores/FRANCISCO-JAVIER-VILLA-LOPEZ_159928",
+    "general": 5.5,
+    "n": 2,
+    "grupos": {
+      "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB",
+          "profesor": "FRANCISCO JAVIER VILLA LOPEZ",
+          "creditos": "7",
+          "horario": "07:00-08:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLFIEL",
+          "campus": "RIO HONDO",
+          "inicio": "07:00",
+          "fin": "08:00"
+        }
+      ],
+      "SDI-17609-SISTEMAS CIBER-FISICOS-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17609-SISTEMAS CIBER-FISICOS-LAB",
+          "profesor": "FRANCISCO JAVIER VILLA LOPEZ",
+          "creditos": "7",
+          "horario": "17:00-18:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "17:00",
+          "fin": "18:00"
+        }
+      ]
+    }
+  },
+  "DIEGO ALEXIS MARTINEZ VELASCO": {
     "grupos": {
       "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB": [
         {
           "grupo": "002L",
           "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB",
-          "profesor": "MARIA OFELIA RODRIGUEZ DURAN",
+          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
+          "creditos": "7",
+          "horario": "08:30-09:30",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLFIEL",
+          "campus": "RIO HONDO",
+          "inicio": "08:30",
+          "fin": "09:30"
+        },
+        {
+          "grupo": "003L",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB",
+          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
           "creditos": "7",
           "horario": "07:00-08:00",
           "dias": [
@@ -20894,15 +19869,15 @@ let profesores={
           "fin": "08:00"
         },
         {
-          "grupo": "003L",
+          "grupo": "004L",
           "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS-LAB",
-          "profesor": "MARIA OFELIA RODRIGUEZ DURAN",
+          "profesor": "DIEGO ALEXIS MARTINEZ VELASCO",
           "creditos": "7",
           "horario": "08:00-09:00",
           "dias": [
             "JU"
           ],
-          "salon": "RHLSIST",
+          "salon": "RHLFIEL",
           "campus": "RIO HONDO",
           "inicio": "08:00",
           "fin": "09:00"
@@ -20910,59 +19885,244 @@ let profesores={
       ]
     }
   },
-  "SERGIO HERNANDEZ SANCHEZ": {
+  "ANTE SALCEDO GONZALEZ": {
+    "link": "https://www.misprofesores.com/profesores/Ante-Salcedo-Gonz\u00e1lez_10874",
+    "general": 6.8621,
+    "n": 29,
     "grupos": {
-      "SDI-17401-ELECTRONICA DIGITAL-LAB": [
+      "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS": [
         {
-          "grupo": "001L",
-          "nombre": "SDI-17401-ELECTRONICA DIGITAL-LAB",
-          "profesor": "SERGIO HERNANDEZ SANCHEZ",
+          "grupo": "001",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
+          "profesor": "ANTE SALCEDO GONZALEZ",
           "creditos": "7",
-          "horario": "09:00-10:00",
+          "horario": "08:30-10:00",
           "dias": [
-            "VI"
+            "LU",
+            "MI"
           ],
-          "salon": "RHLSIST",
-          "campus": "RIO HONDO",
-          "inicio": "09:00",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
           "fin": "10:00"
         },
         {
-          "grupo": "002L",
-          "nombre": "SDI-17401-ELECTRONICA DIGITAL-LAB",
-          "profesor": "SERGIO HERNANDEZ SANCHEZ",
+          "grupo": "002",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
+          "profesor": "ANTE SALCEDO GONZALEZ",
           "creditos": "7",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ],
+      "SDI-17524-DINAMICA DE SISTEMAS PARA NEGO": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17524-DINAMICA DE SISTEMAS PARA NEGO",
+          "profesor": "ANTE SALCEDO GONZALEZ",
+          "creditos": "4",
           "horario": "10:00-11:00",
           "dias": [
+            "MA",
             "JU"
           ],
-          "salon": "RHLSIST",
-          "campus": "RIO HONDO",
+          "salon": "",
+          "campus": "",
           "inicio": "10:00",
           "fin": "11:00"
         }
       ]
     }
   },
-  "RAFAEL GREGORIO GAMBOA HIRALES": {
-    "link": "https://www.misprofesores.com/profesores/Rafael-Gregorio-Gamboa-Hirales_10855",
-    "general": 7.0333,
-    "n": 30,
+  "MARIA OFELIA RODRIGUEZ DURAN": {
+    "link": "https://www.misprofesores.com/profesores/MARIA-OFELIA-RODRIGUEZ-DURAN_159927",
+    "general": 6.0,
+    "n": 1,
     "grupos": {
-      "SDI-24810-SISTS.DE COMERCIO ELECTRONICO": [
+      "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS": [
         {
-          "grupo": "001",
-          "nombre": "SDI-24810-SISTS.DE COMERCIO ELECTRONICO",
-          "profesor": "RAFAEL GREGORIO GAMBOA HIRALES",
-          "creditos": "8",
-          "horario": "12:00-14:00",
+          "grupo": "003",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
+          "profesor": "MARIA OFELIA RODRIGUEZ DURAN",
+          "creditos": "7",
+          "horario": "08:30-10:00",
           "dias": [
             "LU",
             "MI"
           ],
-          "salon": "RHPACE",
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        },
+        {
+          "grupo": "004",
+          "nombre": "SDI-17306-ESTAT, ELECTRICIDAD Y MAGNETIS",
+          "profesor": "MARIA OFELIA RODRIGUEZ DURAN",
+          "creditos": "7",
+          "horario": "08:30-10:00",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "08:30",
+          "fin": "10:00"
+        }
+      ]
+    }
+  },
+  "RAFAEL CISNEROS MONTOYA": {
+    "link": "https://www.misprofesores.com/profesores/Rafael-Cisneros-Montoya_129147",
+    "general": 7.0,
+    "n": 2,
+    "grupos": {
+      "SDI-17401-ELECTRONICA DIGITAL": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17401-ELECTRONICA DIGITAL",
+          "profesor": "RAFAEL CISNEROS MONTOYA",
+          "creditos": "7",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "SDI-17504-SIST DIGITA Y DISE\u00d1O DE PROCES": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17504-SIST DIGITA Y DISE\u00d1O DE PROCES",
+          "profesor": "RAFAEL CISNEROS MONTOYA",
+          "creditos": "7",
+          "horario": "12:00-13:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "12:00",
+          "fin": "13:30"
+        }
+      ]
+    }
+  },
+  "BRUNO ALEJANDRO ORSATTI SANCHEZ": {
+    "grupos": {
+      "SDI-17504-SIST DIGITA Y DISE\u00d1O DE PROCES-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17504-SIST DIGITA Y DISE\u00d1O DE PROCES-LAB",
+          "profesor": "BRUNO ALEJANDRO ORSATTI SANCHEZ",
+          "creditos": "7",
+          "horario": "10:00-11:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "10:00",
+          "fin": "11:00"
+        }
+      ],
+      "SDI-17609-SISTEMAS CIBER-FISICOS": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17609-SISTEMAS CIBER-FISICOS",
+          "profesor": "BRUNO ALEJANDRO ORSATTI SANCHEZ",
+          "creditos": "7",
+          "horario": "16:00-17:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "SDI-17711-FUNDAMENTOS DE BIOMEDICA": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17711-FUNDAMENTOS DE BIOMEDICA",
+          "profesor": "BRUNO ALEJANDRO ORSATTI SANCHEZ",
+          "creditos": "6",
+          "horario": "18:00-19:30",
+          "dias": [
+            "LU",
+            "MI"
+          ],
+          "salon": "",
+          "campus": "",
+          "inicio": "18:00",
+          "fin": "19:30"
+        }
+      ]
+    }
+  },
+  "MARIO ANDRES AGUILAR ORDU\u00d1A": {
+    "grupos": {
+      "SDI-17604-ELECTRONICA AVANZADA-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17604-ELECTRONICA AVANZADA-LAB",
+          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
+          "creditos": "7",
+          "horario": "12:00-13:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLFIEL",
           "campus": "RIO HONDO",
           "inicio": "12:00",
+          "fin": "13:00"
+        }
+      ],
+      "SDI-17604-ELECTRONICA AVANZADA": [
+        {
+          "grupo": "001",
+          "nombre": "SDI-17604-ELECTRONICA AVANZADA",
+          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
+          "creditos": "7",
+          "horario": "16:00-17:30",
+          "dias": [
+            "MA",
+            "JU"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "16:00",
+          "fin": "17:30"
+        }
+      ],
+      "SDI-17612-TEOR\u00cdA DE CONTROL-LAB": [
+        {
+          "grupo": "001L",
+          "nombre": "SDI-17612-TEOR\u00cdA DE CONTROL-LAB",
+          "profesor": "MARIO ANDRES AGUILAR ORDU\u00d1A",
+          "creditos": "7",
+          "horario": "13:00-14:00",
+          "dias": [
+            "VI"
+          ],
+          "salon": "RHLSIST",
+          "campus": "RIO HONDO",
+          "inicio": "13:00",
           "fin": "14:00"
         }
       ]
@@ -20972,7 +20132,6 @@ let profesores={
 let mejoresPorDepto={
   "ACTUARIA Y SEGUROS": [
     "DAVID RUELAS RODRIGUEZ",
-    "GERARDO HERNANDEZ DEL VALLE",
     "MIGUEL ANGEL AVILA DEL BOSQUE",
     "MARIA DE LOS ANGELES YA\u00d1EZ ACOSTA",
     "MARIA MERCEDES GREGORIO DOMINGUEZ",
@@ -20980,89 +20139,83 @@ let mejoresPorDepto={
     "ERIKA GEORGINA CHAVEZ PIEDRA BUENA",
     "JOSE DAVID SANTOS SALAZAR",
     "HUGO CUEVAS BRAVO",
-    "PEDRO DANIEL TREJO SOLIS"
+    "PEDRO DANIEL TREJO SOLIS",
+    "ERNESTO ANTONIO GOMEZ VELAZQUEZ"
   ],
   "ADMINISTRACION": [
-    "MARIANA CONTRERAS AREVALO",
     "FELIPE BRUGUES RODRIGUEZ",
     "JOSE JAVIER MEDRANO PEREZ",
-    "ADRIAN RUBLI ORNELAS",
     "HUGO ALEJANDRO GARDU\u00d1O ARREDONDO",
     "PEDRO ANGEL GARCIA ARES",
-    "JULIO SERRANO ESPINOSA",
     "JANKO HERNANDEZ CORTES",
+    "ANTONIO VIVANCO CASAMADRID",
     "LUIS MARTIN ARCINIEGA RUIZ DE ESPARZA",
-    "JUAN JOSE FERNANDEZ DURAN"
+    "DANIELA RUIZ MASSIEU SALINAS",
+    "JUAN JOSE FERNANDEZ DURAN",
+    "FRANCO ZECCHETTO TOLEDO"
   ],
   "CTRO DE ESTUDIO DEL BIENESTAR": [
     "MARGARITA TARRAGONA SAEZ"
   ],
-  "LENGUAS (CLE)": [
-    "MARCELA RABADAN GALLARDO",
-    "JOSE ANTONIO ZARATE CHAVIRA",
-    "NORMA ARACELY AVILA MIRANDA",
-    "REBECCA SOTO BUSTAMANTE",
-    "ERIKA DEYANIRA BELTRAN TRENADO"
-  ],
   "COMPUTACION": [
     "JUAN SALVADOR MARMOL YAHYA",
-    "PAULINA BUSTOS ARELLANO",
+    "ALEXANDER PERELMAN ARCQ",
     "JOSE OCTAVIO GUTIERREZ GARCIA",
+    "WILMER EFREN PEREIRA GONZALEZ",
     "EDGAR FRANCISCO ROMAN RANGEL",
     "XOCHITL CHAVARRIA CRUZ",
     "ANA EUGENIA DIAZ ROSI\u00d1OL",
     "MONICA ZAVALA ESTRADA",
     "TERESITA SOLA TREJO",
-    "SILVIA RIOS MAGOS",
-    "CARLOS ANTONIO ZOZAYA GOROSTIZA"
+    "SILVIA RIOS MAGOS"
   ],
   "CONTABILIDAD": [
     "MANUEL TAMEZ ZENDEJAS",
     "VICTOR MANUEL FERNANDEZ GONZALEZ ANGULO",
     "MARCELA GONZALEZ MARTINEZ",
-    "ROSA ELENA MIRANDA SANSORES",
     "MARCELA PORTE PETIT ANDUAGA",
     "ETHEL SARAHAIM RAMIREZ MORALES",
     "ROSA MARIA ATHIE RUBIO",
     "MARIA LUISA GRUNBERGER STERN",
     "VIRGINIA KALIS LETAYF",
-    "JUAN FERNANDO CALDERON CABELLO"
+    "ANNAPAOLA LLANAS MEJIA",
+    "CLAUDIA EMILIA DE LEON PEREZ"
   ],
   "CIENCIA POLITICA": [
-    "PETER MATTHEW  HILLS",
     "FELIPE CURCO COBOS",
     "JESUS ALEJANDRO MORENO ALVAREZ",
+    "VIDAL FERNANDO ROMERO LEON",
     "ERIC MAGAR MEURS",
     "ALEXANDRA URIBE COUGHLAN",
     "ADRIAN LUCARDI",
-    "EMILIO GUTIERREZ FERNANDEZ",
     "ALBERTO SIMPSER MONDLAK",
     "JEFFREY ALLEN WELDON",
-    "DENISE EUGENIA DRESSER GUERRA"
+    "DENISE EUGENIA DRESSER GUERRA",
+    "ALEXA ARIANNE GONZALEZ HOLDEN"
   ],
   "DERECHO": [
-    "MARIANA AGUILAR AGUILAR",
     "JOSE LUIS CABALLERO RODRIGUEZ",
-    "DENISE MEJAN GANEM",
     "ANA MARIA ZORRILLA NORIEGA",
     "JORGE LUIS ZAPATA MEJIA",
     "EDUARDO ERASMO OSORNIO GARCIA",
     "JAVIER LAYNEZ POTISEK",
-    "JOSE OMAR HERNANDEZ SALGADO",
+    "MARIO MU\u00d1OZ ORTEGA SAAVEDRA",
     "IRVIN ARTURO CASTILLO CESAREO",
-    "FRANCO ALBERTO DEL VALLE PRADO"
+    "FRANCO ALBERTO DEL VALLE PRADO",
+    "AMRITA BAHRI",
+    "EDUARDO MAGALLON MURGUIA"
   ],
   "ECONOMIA": [
+    "DAVID LAMB DE VALDES",
     "SOFIA CORONA VERDUZCO",
+    "LOUIS ZALTZMAN KORNHAUSER",
     "CHRISTINA CORNEJO VAN LUIT",
-    "RAFAEL GUERRA CABRERA",
     "BARBARA CARRILLO FLORES",
-    "MIGUEL MESSMACHER LINARTAS",
     "MENEY DE LA PEZA GANDARA",
+    "MIGUEL MESSMACHER LINARTAS",
     "SHAUN DAVID MCRAE",
     "MICHELLE AVATANEO TRUQUI",
-    "CLAUDIA ABURTO RANCA\u00d1O",
-    "CHRISTIANE FABREGA CHIMALI"
+    "CLAUDIA ABURTO RANCA\u00d1O"
   ],
   "ESTUDIOS GENERALES": [
     "GERARDO ZORRILLA RAMOS",
@@ -21083,69 +20236,68 @@ let mejoresPorDepto={
     "NATALIA SALTALAMACCHIA ZICCARDI",
     "MARIA JOSE URZUA VALVERDE",
     "GABRIEL GOODLIFFE",
+    "FILIBERTO VICTOR KERBER PALMA",
     "ATHANASIOS  HRISTOULAS",
-    "GISELA ADRIANA CARMONA RODRIGUEZ",
-    "ANA LUCIA GUERRERO AGUILAR",
-    "ANGEL/RABIH RAYES EL-KANTAR"
+    "ANA LUCIA GUERRERO AGUILAR"
   ],
   "ESTADISTICA": [
     "WEIFENG JIN",
     "GUSTAVO ALVAREZ PELAEZ",
     "DANTE GABRIEL CAMPOS SALIDO",
-    "BRAULIO PI\u00d1A AMAROS",
     "MARTIN MAGRIS",
+    "JOSE MATUK VILLAZON",
     "JORGE FRANCISCO DE LA VEGA GONGORA",
     "SIMON LUNAGOMEZ CORIA",
-    "JOSE EZEQUIEL SOTO SANCHEZ",
     "ERICK MIER MORENO",
-    "ENRIQUE CUERVO GUZMAN"
+    "ENRIQUE CUERVO GUZMAN",
+    "FELIPE JAVIER MEDINA AGUAYO"
   ],
   "ING. INDUSTRIAL Y OPERACIONES": [
     "ELIAS HERIBERTO ARIAS NAVA",
     "GRACIELA GUADALUPE DEL CARMEN DIAZ ARGOMEDO",
+    "MIGUEL FRANCISCO DE LASCURAIN MORHAN",
     "LUIS EDUARDO URBAN RIVERO",
     "LUIS ANTONIO MONCAYO MARTINEZ",
     "GUILLERMO ABDEL MUSIK ASALI",
     "SERGIO ROMERO HERNANDEZ",
     "ALEJANDRO TERAN SOMOHANO",
     "ALEJANDRO TERAN CASTELLANOS",
-    "BRUNO ALEJANDRO ORSATTI SANCHEZ",
     "ANDRES JOSE RODRIGUEZ TORRES"
   ],
   "LENGUAS (LEN)": [
     "MIGUEL ANGEL HERNANDEZ ACOSTA",
+    "MARCELA RABADAN GALLARDO",
     "CLAUDIA SOLEDAD SAAVEDRA MENDEZ",
     "DIANA LUCIA ALVAREZ MACIAS",
     "SAMARI PAULINA GARCIA Y COLOME GONGORA",
-    "MARIA GABRIELA  MAZZUCHINO",
-    "MANUEL ADRIAN CHAVEZ PEREZ",
     "GABRIEL ASTEY WOOD",
-    "FEDERICO AUGUSTO GUZMAN RUBIO",
     "JESUS ADRIAN FERNANDEZ REYES",
-    "FEDERICO VALLE OCHOA"
+    "MARIA DE LAS MERCEDES ANTONIA RODRIGUEZ ABASCAL",
+    "PAULINA MORALES LOPEZ SANTIBA\u00d1EZ",
+    "SANDRA LORENA VILLALOBOS OROZCO"
   ],
   "MATEMATICAS": [
     "ALEJANDRO RIOS HERREJON",
-    "CARLOS RODOLFO BARRERA ANZALDO",
     "SERGIO IVAN ARROYO GILES",
+    "CARLOS RODOLFO BARRERA ANZALDO",
+    "MAYRA NU\u00d1EZ LOPEZ",
     "JOSE PABLO OLIVARES PRETELIN",
     "CONCEPCION RUIZ RUIZ FUNES",
     "JOAO PEDRO LEITAO DA CRUZ MORAIS",
-    "RUBEN ALEJANDRO MARTINEZ AVENDA\u00d1O",
     "IRMA BEATRIZ RUMBOS PELLICER",
     "LUCIA RAMIREZ DAVID",
     "LEOBARDO FERNANDEZ ROMAN"
   ],
   "SISTEMAS DIGITALES": [
     "FRANCISCO JAVIER DEL OLMO HERNANDEZ",
-    "RAFAEL GREGORIO GAMBOA HIRALES",
-    "RAFAEL CISNEROS MONTOYA",
     "JOSE GUADALUPE ROMERO VELAZQUEZ",
+    "RAFAEL CISNEROS MONTOYA",
     "ANTE SALCEDO GONZALEZ",
-    "FEDERICO JOSE KUHLMANN RODRIGUEZ",
     "MARIA OFELIA RODRIGUEZ DURAN",
+    "FRANCISCO JAVIER VILLA LOPEZ",
     "ROMEO SALVADOR ORTEGA MARTINEZ",
-    "DIEGO ALEXIS MARTINEZ VELASCO",
-    "MARIO ANDRES AGUILAR ORDU\u00d1A"
+    "MAURICIO ALBERTO ORTEGA RUIZ",
+    "ALEJANDRO EDGAR ZACATENCO SANTOS",
+    "SERGIO HERNANDEZ SANCHEZ"
   ]
 };
